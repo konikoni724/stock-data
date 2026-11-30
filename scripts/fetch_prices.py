@@ -33,6 +33,10 @@ MARKET_TICKERS = {
     # 東証グロース市場250指数そのものはYahooに無いため、連動ETF（2516）で値動きを代用
     "growth250_etf": "2516.T",
     "nikkei_futures": "NIY=F",  # 日経平均先物（CME・円建て）。夜間の動きの目安
+    # アジア株（日本時間の日中に動いている。前引け・大引けの回で「アジアの様子」に使う）
+    "asia_shanghai": "000001.SS",   # 上海総合指数
+    "asia_hangseng": "^HSI",        # 香港ハンセン指数
+    "asia_kospi": "^KS11",          # 韓国KOSPI
     # 業種の流れ（TOPIX-17業種に連動するNEXT FUNDSのETFで代用）と、比べる基準のTOPIX（連動ETF 1306）
     "topix_etf": "1306.T",
     "sector_1617_foods": "1617.T",
