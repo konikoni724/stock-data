@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -57,13 +58,30 @@ JGB_URL = "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
 errors: list[str] = []
 
 
-def read_tickers() -> list[str]:
-    codes = []
-    for line in (ROOT / "tickers.txt").read_text(encoding="utf-8").splitlines():
-        line = line.split("#", 1)[0].strip()
-        if re.fullmatch(r"[0-9A-Z]{4}", line):
-            codes.append(line)
-    return codes
+DAYTRADE_HEADER = "# デイトレ監視リスト"
+
+
+def read_tickers() -> tuple[list[str], list[str]]:
+    """tickers.txt を読む。「# デイトレ監視リスト」の見出しより下はデイトレ用の銘柄。
+    戻り値：（ウォッチ銘柄, デイトレ監視リストの銘柄）"""
+    watch: list[str] = []
+    daytrade: list[str] = []
+    target = watch
+    for raw in (ROOT / "tickers.txt").read_text(encoding="utf-8").splitlines():
+        if raw.strip().startswith(DAYTRADE_HEADER):
+            target = daytrade
+            continue
+        line = raw.split("#", 1)[0].strip()
+        if re.fullmatch(r"[0-9A-Z]{4}", line) and line not in watch and line not in daytrade:
+            target.append(line)
+    return watch, daytrade
+
+
+def extra_codes() -> list[str]:
+    """手動実行のときに渡されたコード（環境変数 EXTRA_CODES。カンマ・空白区切り）。
+    レポート係が最新のデイトレ監視リストを渡すのに使う。"""
+    raw = os.environ.get("EXTRA_CODES", "")
+    return [c for c in re.split(r"[\s,、]+", raw.upper()) if re.fullmatch(r"[0-9A-Z]{4}", c)][:30]
 
 
 def normalize(df: pd.DataFrame) -> pd.DataFrame:
@@ -227,15 +245,26 @@ def main() -> int:
     latest: dict = {"updated_at_jst": now.strftime("%Y-%m-%d %H:%M"), "stocks": {},
                     "market": {}, "ranking": [], "errors": []}
 
-    codes = read_tickers()
+    codes, daytrade = read_tickers()
+    for c in extra_codes():
+        if c not in codes and c not in daytrade:
+            daytrade.append(c)
+    daytrade = [c for c in daytrade if c not in codes]
     ranking = fetch_ranking()
     latest["ranking"] = ranking[:30]
-    picks = [r["code"] for r in ranking if r["eligible"] and r["code"] not in codes][:5]
+    picks = [r["code"] for r in ranking
+             if r["eligible"] and r["code"] not in codes and r["code"] not in daytrade][:5]
+    latest["daytrade_codes"] = daytrade
 
-    for code in codes + picks:
-        info = save(fetch_stock(code), DAILY / f"{code}.csv")
+    for code in codes + daytrade + picks:
+        try:
+            info = save(fetch_stock(code), DAILY / f"{code}.csv")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{code}: {e}")
+            info = None
         if info:
-            info["source_list"] = "watch" if code in codes else "ranking"
+            info["source_list"] = ("watch" if code in codes
+                                   else "daytrade" if code in daytrade else "ranking")
             latest["stocks"][code] = info
 
     for name, symbol in MARKET_TICKERS.items():

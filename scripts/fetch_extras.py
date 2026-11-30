@@ -408,7 +408,16 @@ def main() -> int:
                  "calendar": {}, "filings": {}, "supply": {}, "earnings_schedule": {},
                  "key_events": [], "errors": []}
 
-    for code, name in names.items():
+    # デイトレ監視リストの銘柄は軽くする（日足・適時開示のタイトル・決算日だけ）。
+    # ウォッチ銘柄・ランキング銘柄はこれまでどおり全部（業績・開示本文・ニュース）取る。
+    latest = json.loads((DATA / "latest.json").read_text(encoding="utf-8"))
+    daytrade = {c for c, v in latest.get("stocks", {}).items() if v.get("source_list") == "daytrade"}
+    out["daytrade_codes"] = sorted(daytrade)
+    full = [c for c in names if c not in daytrade]
+    light = [c for c in names if c in daytrade]
+
+    for code in full:
+        name = names[code]
         out["fundamentals"][code] = fundamentals(code)
         try:
             out["disclosures"][code] = disclosures(code)
@@ -418,10 +427,17 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             errors.append(f"{code} disclosures: {e}")
         try:
-            out["news"][code] = stock_news(code, name)
+            out["news"][code] = stock_news(code, names[code])
         except Exception as e:  # noqa: BLE001
             errors.append(f"{code} news: {e}")
         time.sleep(1)
+
+    for code in light:
+        try:
+            out["disclosures"][code] = disclosures(code)
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{code} disclosures: {e}")
+        time.sleep(0.5)
 
     for key, q in {
         "japan_market": "日経平均 株式市場 when:1d",
