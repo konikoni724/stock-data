@@ -37,6 +37,10 @@ MARKET_TICKERS = {
     "asia_shanghai": "000001.SS",   # 上海総合指数
     "asia_hangseng": "^HSI",        # 香港ハンセン指数
     "asia_kospi": "^KS11",          # 韓国KOSPI
+    # 商品（ニューヨークの先物。日本時間の朝に前夜の値が確定）
+    "copper": "HG=F",               # 銅（COMEX、ドル/ポンド）。電線・非鉄株の目安
+    "wti": "CL=F",                  # 原油WTI（ドル/バレル）
+    "brent": "BZ=F",                # 原油ブレント（ドル/バレル）
     # 業種の流れ（TOPIX-17業種に連動するNEXT FUNDSのETFで代用）と、比べる基準のTOPIX（連動ETF 1306）
     "topix_etf": "1306.T",
     "sector_1617_foods": "1617.T",
