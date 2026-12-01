@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-02T07:20:19+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "フジクラ、反発でボリンジャーバンド-1σを捉える",
+          "summary": "11月26日の安値2,014.5円から反発し、-1σを上抜けば25日線3,088円が視野と分析。",
+          "published": "2026-12-01",
+          "source_name": "フィスコ（みんかぶ掲載）",
+          "url": "https://s.minkabu.jp/news/4675487",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "古河電工、SMBC日興の目標株価引き下げと株価反発を報道",
+          "summary": "SMBC日興は投資判断「強気」を維持し、目標株価を7,300円から3,800円に引き下げたと報じた。",
+          "published": "2026-11-30",
+          "source_name": "note（kabuya）",
+          "url": "https://note.com/kabuya/n/neca5a1b64ad5",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": [
+        "https://shikiho.toyokeizai.net/news/0/966084（本文の取得に失敗。閲覧環境エラー表示のため、公開日・本文を検証できず）"
+      ]
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "JX金属、12月積み銅建値を5万円引き上げ",
+          "summary": "銅建値を1トン203万円に改定。海外銅相場の反発と円安ドル高を反映した。",
+          "published": "2026-12-01",
+          "source_name": "日刊産業新聞",
+          "url": "https://www.japanmetal.com/news-h20261201151770.html",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "https://www.nikkinonline.com/article/442853（会員限定記事。続きを読むにはログインが必要なため対象外）"
+      ]
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "news",
+          "headline": "ルネサス、缶や卵をつかむロボットハンドを展示",
+          "summary": "RZ/V2Hの画像認識と力触覚センサー制御を組み合わせたハンドを展示。",
+          "published": "2026-11-30",
+          "source_name": "MONOist（アイティメディア）",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news044.html",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "三菱重工業、レーティング据え置き・目標株価引き下げ",
+          "summary": "日系大手証券は「やや強気」を維持し、目標株価を5,000円から3,700円へ引き下げた。",
+          "published": "2026-12-01",
+          "source_name": "アイフィス株予報（Yahoo!ファイナンス）",
+          "url": "https://finance.yahoo.co.jp/news/detail/7d6525d6f1a44680f0f81712312501b91e602c69",
+          "tone": "悪材料"
+        },
+        {
+          "type": "analyst",
+          "headline": "三菱重工業を買い推奨、成長事業に期待",
+          "summary": "楽天証券の窪田氏は買いを推奨。受注残高やエネルギー・防衛・宇宙事業の成長期待を挙げた。",
+          "published": "2026-12-01",
+          "source_name": "トウシル（楽天証券）",
+          "url": "https://media.rakuten-sec.net/articles/-/54181?category=3minutes",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "PPIH、新業態「ロビン・フッド」北新宿店を開業へ",
+          "summary": "12月1日、Olympic北新宿店を転換した関東1号店を開業。惣菜約260種、商品約3万点。",
+          "published": "2026-11-30",
+          "source_name": "BigGoファイナンス",
+          "url": "https://finance.biggo.jp/news/8bb24272-86d9-4271-8d2d-aba264b8bf36",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "自己株式の取得状況（11月18日～30日）",
+          "summary": "11月18～30日に普通株1,614万6,200株を約514.6億円で取得。上限7,000万株・2,000億円。",
+          "published": "2026-12-01",
+          "source_name": "三菱UFJフィナンシャル・グループ",
+          "url": "https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261201-001_ja.pdf",
+          "tone": "中立"
+        },
+        {
+          "type": "industry",
+          "headline": "米長期金利上昇を受け銀行株が堅調、日銀総裁講演に注目",
+          "summary": "11月30日、米長期金利上昇を背景に銀行株は買い優勢。日銀総裁講演も注目された。",
+          "published": "2026-11-30",
+          "source_name": "松井証券マーケット情報（MINKABU PRESS）",
+          "url": "https://finance.matsui.co.jp/news/644390/index",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "パナソニック ホールディングス株式会社 人事異動について",
+          "summary": "パナソニックHDが人事異動を公表。詳細は同社リリースのPDFに掲載。",
+          "published": "2026-12-01",
+          "source_name": "パナソニック ホールディングス",
+          "url": "https://news.panasonic.com/jp/press/jn261201-2",
+          "tone": "中立"
+        },
+        {
+          "type": "industry",
+          "headline": "古河電など電線株が頑強、米コヒレント急騰し光デバイス関連株に見直し買い",
+          "summary": "米コヒレント株高を受け光デバイス関連に見直し買い。記事はフジクラなど電線株の物色も記載。",
+          "published": "2026-11-30",
+          "source_name": "株探（MINKABU PRESS）",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202611300376",
+          "tone": "好材料"
+        },
+        {
+          "type": "news",
+          "headline": "12月1日の東京市場：パナソニックHDも買われた",
+          "summary": "日経平均が4日続伸した12月1日、記事はパナソニックHDも買われたと記載。",
+          "published": "2026-12-01",
+          "source_name": "株探ニュース",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612011147",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "楽天G、情報漏えいによる財務負担は短期的には限定的＝S＆P",
+          "summary": "S＆Pは楽天証券の顧客情報漏えいによる短期的な財務負担は限定的との見方。信用への影響や追加費用の把握には時間を要するとした。",
+          "published": "2026-11-30",
+          "source_name": "ロイター",
+          "url": "https://www.reuters.com/jp/business/WMEGUHVZXNIX5K347VLFMD3D6Y-2026-11-30/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": [
+        "https://www.nikkei.com/article/DGXZQOFL011EZ0R01C26A2000000/（会員限定記事のため内容を採用せず）"
+      ]
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [
+        {
+          "type": "other",
+          "headline": "三井金属グループ初の「TNFDレポート」を開示",
+          "summary": "事業と自然の関係、自然関連リスク・機会、取組方針をまとめたグループ初のTNFDレポートを公開。",
+          "published": "2026-12-01",
+          "source_name": "三井金属株式会社",
+          "url": "https://www.mitsui-kinzoku.com/news_a/?itemid=2019&dispmid=1073&TabModule819=0",
+          "tone": "中立"
+        },
+        {
+          "type": "other",
+          "headline": "埼玉県自然学習センター・北本自然観察公園のネーミングライツを取得",
+          "summary": "両施設の愛称を「三井金属北本自然観察公園」とし、自然環境保全や環境教育の理解促進を支援。",
+          "published": "2026-12-01",
+          "source_name": "三井金属株式会社",
+          "url": "https://www.mitsui-kinzoku.com/news_a/?itemid=2020&dispmid=1073&TabModule819=0",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日経平均は小幅安で始まり、AI・半導体株はまちまち",
+      "summary": "12月1日、日経平均は前日高の反動で0.04%安で寄り付き。AI・半導体株は一進一退だった。",
+      "published": "2026-12-01",
+      "source_name": "ロイター",
+      "url": "https://www.reuters.com/jp/markets/japan/SNVTRPHFIFJNVHG67NPDDJNI4E-2026-12-01/"
+    },
+    {
+      "headline": "米株はAI株主導で反発、S&P500は0.8%高",
+      "summary": "12月1日、S&P500は0.8%、ナスダックは1.3%上昇。米金利上昇懸念でダウは0.2%高にとどまった。",
+      "published": "2026-12-01",
+      "source_name": "AP通信（LancasterOnline掲載）",
+      "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-recover-more-of-their-losses-as-wall-streets-winning-streak/article_ce5b8a77-4bad-51a3-9f3e-3db8d7a6ae1a.html"
+    },
+    {
+      "headline": "植田総裁、次回会合を含め適切に判断すると発言",
+      "summary": "植田総裁は物価上振れリスクを警戒し、次回会合を含め適切に政策判断すると表明。12月利上げ観測が強まった。",
+      "published": "2026-11-29",
+      "source_name": "ロイター",
+      "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-04",
+      "event": "米国11月雇用統計（雇用情勢）発表",
+      "source_name": "米労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "米国7～9月期の生産性・単位労働コスト改定値発表",
+      "source_name": "米労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "米国10月の国際貿易統計発表",
+      "source_name": "米経済分析局（BEA）",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "FOMC会合（12月8～9日、政策声明は12月10日日本時間公表予定）",
+      "source_name": "米連邦準備制度理事会（FRB）",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "errors": []
+}
