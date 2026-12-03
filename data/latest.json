@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-04 08:19",
+  "updated_at_jst": "2026-12-04 08:45",
   "stocks": {
     "5803": {
       "date": "2026-12-03",
@@ -11,16 +11,6 @@
       "prev_close": 2400.5,
       "source_list": "watch"
     },
-    "5801": {
-      "date": "2026-12-03",
-      "close": 2273.5,
-      "open": 2077.0,
-      "high": 2359.0,
-      "low": 2077.0,
-      "volume": 89131400.0,
-      "prev_close": 2107.0,
-      "source_list": "watch"
-    },
     "9009": {
       "date": "2026-12-03",
       "close": 1623.5,
@@ -29,6 +19,16 @@
       "low": 1614.5,
       "volume": 2248800.0,
       "prev_close": 1629.5,
+      "source_list": "watch"
+    },
+    "5801": {
+      "date": "2026-12-03",
+      "close": 2273.5,
+      "open": 2077.0,
+      "high": 2359.0,
+      "low": 2077.0,
+      "volume": 89131400.0,
+      "prev_close": 2107.0,
       "source_list": "watch"
     },
     "5802": {
@@ -274,7 +274,7 @@
     },
     "usdjpy": {
       "date": "2026-12-03",
-      "close": 160.89,
+      "close": 160.88,
       "open": 160.85,
       "high": 160.93,
       "low": 160.82,
@@ -310,11 +310,11 @@
     },
     "nikkei_futures": {
       "date": "2026-12-03",
-      "close": 61805.0,
+      "close": 61725.0,
       "open": 61850.0,
       "high": 61850.0,
-      "low": 61780.0,
-      "volume": 12.0,
+      "low": 61685.0,
+      "volume": 79.0,
       "prev_close": 61150.0
     },
     "asia_shanghai": {
@@ -346,29 +346,29 @@
     },
     "copper": {
       "date": "2026-12-03",
-      "close": 5.68,
+      "close": 5.67,
       "open": 5.69,
       "high": 5.69,
-      "low": 5.68,
-      "volume": 47.0,
+      "low": 5.67,
+      "volume": 86.0,
       "prev_close": 5.59
     },
     "wti": {
       "date": "2026-12-03",
-      "close": 84.43,
+      "close": 84.37,
       "open": 84.39,
       "high": 84.58,
-      "low": 84.39,
-      "volume": 426.0,
+      "low": 84.34,
+      "volume": 653.0,
       "prev_close": 86.99
     },
     "brent": {
       "date": "2026-12-03",
       "close": 90.15,
-      "open": 92.85,
-      "high": 93.02,
-      "low": 90.03,
-      "volume": 20468.0,
+      "open": 90.15,
+      "high": 90.15,
+      "low": 90.15,
+      "volume": 9.0,
       "prev_close": 95.33
     },
     "topix_etf": {
@@ -752,16 +752,8 @@
     }
   ],
   "errors": [],
-  "hold_codes": [
-    "5803",
-    "5801",
-    "9009"
-  ],
-  "names": {
-    "5803": "フジクラ",
-    "5801": "古河電工",
-    "9009": "京成電鉄"
-  },
+  "hold_codes": [],
+  "names": {},
   "daytrade_codes": [
     "3402",
     "2502",
