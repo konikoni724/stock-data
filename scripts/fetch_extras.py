@@ -39,6 +39,8 @@ def names_and_codes() -> dict[str, str]:
         if m:
             names[m.group(1)] = re.sub(r"[（(].*", "", m.group(2)).strip()
     latest = json.loads((DATA / "latest.json").read_text(encoding="utf-8"))
+    for code, nm in (latest.get("names") or {}).items():
+        names.setdefault(code, nm)
     rank_names = {r["code"]: r["name"].replace("　", " ") for r in latest.get("ranking", [])}
     for code in latest.get("stocks", {}):
         names.setdefault(code, rank_names.get(code, code))

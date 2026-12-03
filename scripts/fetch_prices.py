@@ -85,11 +85,28 @@ def read_tickers() -> tuple[list[str], list[str]]:
     return watch, daytrade
 
 
+def env_pairs(name: str) -> list[tuple[str, str]]:
+    """手動実行のときに渡されたコード（環境変数。カンマ区切り。「9009:京成電鉄」のように名前を付けてもよい）。"""
+    out: list[tuple[str, str]] = []
+    for part in re.split(r"[,、]+", os.environ.get(name, "")):
+        m = re.match(r"\s*([0-9A-Za-z]{4})\s*(?:[:：]\s*(.+?))?\s*$", part)
+        if m and m.group(1).upper() not in [c for c, _ in out]:
+            out.append((m.group(1).upper(), (m.group(2) or "").strip()))
+    return out[:30]
+
+
+def env_codes(name: str) -> list[str]:
+    return [c for c, _ in env_pairs(name)]
+
+
 def extra_codes() -> list[str]:
-    """手動実行のときに渡されたコード（環境変数 EXTRA_CODES。カンマ・空白区切り）。
-    レポート係が最新のデイトレ監視リストを渡すのに使う。"""
-    raw = os.environ.get("EXTRA_CODES", "")
-    return [c for c in re.split(r"[\s,、]+", raw.upper()) if re.fullmatch(r"[0-9A-Z]{4}", c)][:30]
+    """EXTRA_CODES：レポート係が渡す最新のデイトレ監視リスト（日足などだけ軽く取る）。"""
+    return env_codes("EXTRA_CODES")
+
+
+def hold_codes() -> list[str]:
+    """HOLD_CODES：レポート係がトレード記録から読んで渡す保有株（ニュースまでフルに取る）。"""
+    return env_codes("HOLD_CODES")
 
 
 def normalize(df: pd.DataFrame) -> pd.DataFrame:
@@ -254,6 +271,10 @@ def main() -> int:
                     "market": {}, "ranking": [], "errors": []}
 
     codes, daytrade = read_tickers()
+    held = hold_codes()
+    codes = held + [c for c in codes if c not in held]
+    latest["hold_codes"] = held
+    latest["names"] = {c: n for c, n in env_pairs("HOLD_CODES") + env_pairs("EXTRA_CODES") if n}
     for c in extra_codes():
         if c not in codes and c not in daytrade:
             daytrade.append(c)

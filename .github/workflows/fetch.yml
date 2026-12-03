@@ -12,6 +12,10 @@ on:
     - cron: "13 7 * * 1-5"    # 平日 16:13 JST
   workflow_dispatch:
     inputs:
+      hold_codes:
+        description: "保有株のコード（トレード記録の保有中。カンマ区切り。ニュースまでフルに取る）"
+        required: false
+        default: ""
       extra_codes:
         description: "追加で日足を取るコード（デイトレ監視リスト。カンマ区切り）"
         required: false
@@ -41,6 +45,7 @@ jobs:
       - name: 株価を取得
         env:
           EXTRA_CODES: ${{ github.event.inputs.extra_codes }}
+          HOLD_CODES: ${{ github.event.inputs.hold_codes }}
         run: python scripts/fetch_prices.py
 
       - name: 業績・開示・ニュースを取得
