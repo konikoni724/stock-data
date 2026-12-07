@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-08 08:00",
+  "updated_at_jst": "2026-12-08 08:19",
   "stocks": {
     "5803": {
       "date": "2026-12-07",
@@ -11,16 +11,6 @@
       "prev_close": 2468.0,
       "source_list": "watch"
     },
-    "9009": {
-      "date": "2026-12-07",
-      "close": 1615.0,
-      "open": 1616.5,
-      "high": 1623.0,
-      "low": 1590.5,
-      "volume": 1780900.0,
-      "prev_close": 1616.5,
-      "source_list": "watch"
-    },
     "5801": {
       "date": "2026-12-07",
       "close": 2004.0,
@@ -29,6 +19,46 @@
       "low": 1955.0,
       "volume": 53325600.0,
       "prev_close": 2107.5,
+      "source_list": "watch"
+    },
+    "5408": {
+      "date": "2026-12-07",
+      "close": 500.0,
+      "open": 497.0,
+      "high": 501.0,
+      "low": 494.0,
+      "volume": 211800.0,
+      "prev_close": 493.0,
+      "source_list": "watch"
+    },
+    "9519": {
+      "date": "2026-12-07",
+      "close": 621.0,
+      "open": 620.0,
+      "high": 630.0,
+      "low": 619.0,
+      "volume": 715700.0,
+      "prev_close": 626.0,
+      "source_list": "watch"
+    },
+    "7261": {
+      "date": "2026-12-07",
+      "close": 1053.0,
+      "open": 1040.0,
+      "high": 1056.5,
+      "low": 1036.5,
+      "volume": 7282700.0,
+      "prev_close": 1034.5,
+      "source_list": "watch"
+    },
+    "9009": {
+      "date": "2026-12-07",
+      "close": 1615.0,
+      "open": 1616.5,
+      "high": 1623.0,
+      "low": 1590.5,
+      "volume": 1780900.0,
+      "prev_close": 1616.5,
       "source_list": "watch"
     },
     "5802": {
@@ -273,10 +303,10 @@
       "prev_close": 61609.9
     },
     "usdjpy": {
-      "date": "2026-12-08",
-      "close": 160.33,
+      "date": "2026-12-07",
+      "close": 160.36,
       "open": 160.32,
-      "high": 160.36,
+      "high": 160.38,
       "low": 160.29,
       "volume": 0.0,
       "prev_close": 160.93
@@ -310,11 +340,11 @@
     },
     "nikkei_futures": {
       "date": "2026-12-07",
-      "close": 59015.0,
+      "close": 59050.0,
       "open": 60220.0,
       "high": 60775.0,
       "low": 58935.0,
-      "volume": 21948.0,
+      "volume": 14.0,
       "prev_close": 60150.0
     },
     "asia_shanghai": {
@@ -346,29 +376,29 @@
     },
     "copper": {
       "date": "2026-12-07",
-      "close": 5.58,
+      "close": 5.57,
       "open": 5.65,
-      "high": 5.71,
-      "low": 5.54,
-      "volume": 39055.0,
+      "high": 5.57,
+      "low": 5.56,
+      "volume": 172.0,
       "prev_close": 5.58
     },
     "wti": {
       "date": "2026-12-07",
       "close": 81.23,
       "open": 83.37,
-      "high": 84.86,
-      "low": 81.19,
-      "volume": 199472.0,
+      "high": 81.33,
+      "low": 81.17,
+      "volume": 236.0,
       "prev_close": 83.15
     },
     "brent": {
       "date": "2026-12-07",
-      "close": 89.44,
-      "open": 91.56,
-      "high": 93.48,
-      "low": 89.43,
-      "volume": 28048.0,
+      "close": 89.49,
+      "open": 89.52,
+      "high": 89.52,
+      "low": 89.46,
+      "volume": 15.0,
       "prev_close": 91.63
     },
     "topix_etf": {
@@ -752,8 +782,20 @@
     }
   ],
   "errors": [],
-  "hold_codes": [],
-  "names": {},
+  "hold_codes": [
+    "5803",
+    "5801",
+    "5408",
+    "9519",
+    "7261"
+  ],
+  "names": {
+    "5803": "フジクラ",
+    "5801": "古河電工",
+    "5408": "中山製鋼所",
+    "9519": "レノバ",
+    "7261": "マツダ"
+  },
   "daytrade_codes": [
     "3402",
     "2502",
