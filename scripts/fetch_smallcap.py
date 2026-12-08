@@ -79,7 +79,8 @@ def floor_tick(price: float) -> float:
 
 
 # ---------- シミュレーション ----------
-def simulate(bars: pd.DataFrame, prev_close: float) -> dict | None:
+def simulate(bars: pd.DataFrame, prev_close: float, buy: float | None = None,
+             take: float = TAKE) -> dict | None:
     """1銘柄・1日分の5分足（indexは足の始まりの時刻、前場だけ）から仮の注文を判定する。"""
     hhmm = bars.index.strftime("%H:%M")
     opening = bars[(hhmm >= "09:00") & (hhmm < "09:30")]
@@ -87,10 +88,11 @@ def simulate(bars: pd.DataFrame, prev_close: float) -> dict | None:
         return None
     p930 = float(bars[hhmm == "09:25"]["Close"].iloc[-1])
     rng = float(opening["High"].max() - opening["Low"].min())
-    buy = floor_tick(p930 - rng / 2)
+    if buy is None:
+        buy = floor_tick(p930 - rng / 2)
     if buy <= 0:
         return None
-    target, trig, lim = buy + TAKE, buy - TRIGGER, buy - LIMIT
+    target, trig, lim = buy + take, buy - TRIGGER, buy - LIMIT
     floor_price = prev_close - price_limit(prev_close)
     turnover = float((opening["Close"] * opening["Volume"]).sum()) / 1e8
     res = {"price930": p930, "buy": buy, "target": target, "stop_trigger": trig,
