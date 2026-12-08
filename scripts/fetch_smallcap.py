@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import io
 import math
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -38,7 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "smallcap" / "observations.csv"
 JST = timezone(timedelta(hours=9))
 UA = {"User-Agent": "Mozilla/5.0"}
-JPX_LIST = "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xls"
+JPX_PAGE = "https://www.jpx.co.jp/markets/statistics-equities/misc/01.html"
 TARGET_MARKETS = {"グロース（内国株式）": "グロース", "スタンダード（内国株式）": "スタンダード"}
 TOP_N = 5
 TAKE = 30      # 利確の幅（円）
@@ -152,7 +153,14 @@ def simulate(bars: pd.DataFrame, prev_close: float) -> dict | None:
 
 # ---------- データ取得 ----------
 def load_universe() -> pd.DataFrame:
-    r = requests.get(JPX_LIST, headers=UA, timeout=60)
+    # 一覧ファイルの名前（.xls/.xlsx）や置き場所が変わることがあるので、案内ページからリンクを探す
+    page = requests.get(JPX_PAGE, headers=UA, timeout=60)
+    page.raise_for_status()
+    m = re.search(r'href="([^"]*data_j\.xlsx?)"', page.text)
+    if not m:
+        raise RuntimeError("JPXの上場銘柄一覧のリンクが見つかりませんでした")
+    url = requests.compat.urljoin(JPX_PAGE, m.group(1))
+    r = requests.get(url, headers=UA, timeout=60)
     r.raise_for_status()
     df = pd.read_excel(io.BytesIO(r.content), dtype={"コード": str})
     df = df[df["市場・商品区分"].isin(TARGET_MARKETS)]

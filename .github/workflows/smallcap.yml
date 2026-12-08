@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: ライブラリのインストール
-        run: pip install --quiet "yfinance>=0.2.50" pandas requests xlrd
+        run: pip install --quiet "yfinance>=0.2.50" pandas requests xlrd openpyxl
 
       - name: 観察データを作る
         run: python scripts/fetch_smallcap.py ${{ github.event.inputs.mode == 'backfill' && 'backfill' || '' }}
