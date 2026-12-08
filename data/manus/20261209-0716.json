@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-09T07:16:36+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "フジクラ大幅続落、AI関連株安で電線株の下げ目立つ",
+          "summary": "米AI関連株安を背景に電線株が下落率上位となり、フジクラも大幅続落した。",
+          "published": "2026-12-07",
+          "source_name": "財経新聞（フィスコ配信）",
+          "url": "https://www.zaikei.co.jp/sp/article/20261207/880934.html",
+          "tone": "悪材料"
+        },
+        {
+          "type": "industry",
+          "headline": "日本のデータセンター向け光ファイバー市場：AIデータセンター拡大",
+          "summary": "市場レポートはAIデータセンター需要拡大と、フジクラのハイパースケール顧客向け光ケーブル需要・受注を紹介。",
+          "published": "2026-12-08",
+          "source_name": "CNET Japan（KDマーケットインサイツ発表）",
+          "url": "https://japan.cnet.com/release/31230979/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": [
+        "フジクラ公式IRニュース一覧（https://www.fujikura.co.jp/ir/news/）：本文を取得できず、期間内の適時開示・業績予想修正の有無を確認できず。"
+      ]
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "日本のデータセンター向け光ファイバー市場レポートを公表",
+          "summary": "AI・クラウドで光接続需要が拡大。レポートは古河電工のVSFF関連投資も業界動向として紹介。",
+          "published": "2026-12-08",
+          "source_name": "CNET Japan（KDマーケットインサイツ発表）",
+          "url": "https://japan.cnet.com/release/31230979/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "米系大手証券、住友電工の強気評価を継続、目標株価2,400円",
+          "summary": "12月4日付で強気評価を維持し、目標株価を2,400円とした。",
+          "published": "2026-12-07",
+          "source_name": "株予報（IFIS）",
+          "url": "https://kabuyoho.jp/sp/consNewsDetail?cat=3&nid=5802_20261204_rep_20261207_140504_3&page=1",
+          "tone": "好材料"
+        },
+        {
+          "type": "industry",
+          "headline": "日本のデータセンター向け光ファイバー市場：AI需要拡大",
+          "summary": "市場レポートはAI・クラウド向け光接続需要の拡大と、住友電工などの高付加価値分野への展開を紹介。",
+          "published": "2026-12-08",
+          "source_name": "CNET Japan（KDマーケットインサイツ発表）",
+          "url": "https://japan.cnet.com/release/31230979/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "AIXTRON、ルネサスからGaN製造装置の追加受注",
+          "summary": "AIXTRONがGaN装置を追加受注。初のG10-GaNクラスターを含み、AIデータセンター向け電力デバイスの増産を支援。",
+          "published": "2026-12-08",
+          "source_name": "EQS News（TradingView掲載）",
+          "url": "https://www.tradingview.com/news/eqs:0b25c9447094b:0-aixtron-supports-renesas-gan-expansion-with-g10-gan-cluster-to-address-growing-ai-data-center-demand/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "三菱UFJFG、強気継続も目標株価を3,900円に引き下げ",
+          "summary": "日系大手証券は買い判断を維持し、目標株価を4,500円から3,900円に引き下げた。",
+          "published": "2026-12-08",
+          "source_name": "アイフィス株予報（Yahoo!ファイナンス掲載）",
+          "url": "https://finance.yahoo.co.jp/news/detail/a671c3e1a53600f68dae09d7a2b59f346275621b",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "自己株式の取得状況に関するお知らせ",
+          "summary": "11月20～30日に普通株式4,627万6,400株を275億1,144万7,600円で取得した。",
+          "published": "2026-12-08",
+          "source_name": "東京海上ホールディングス（適時開示資料）",
+          "url": "https://tdnet-pdf.kabutan.jp/20261208/140120261208592975.pdf",
+          "tone": "中立"
+        },
+        {
+          "type": "analyst",
+          "headline": "東京海上HD、強気評価を継続、目標株価740円",
+          "summary": "日系大手証券は強気評価を維持し、目標株価を740円とした。",
+          "published": "2026-12-08",
+          "source_name": "IFIS株予報",
+          "url": "https://kabuyoho.ifis.co.jp/index.php?action=tp1&sa=consNewsDetail&nid=8766_20261208_rep_20261208_195512_73",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "パナソニック続落、テスラとスペースXの経営統合協議打ち切りが重荷",
+          "summary": "統合協議打ち切り後のテスラ株安を受け、テスラ向け供給企業の同社株も上値が重いとの見方。",
+          "published": "2026-12-08",
+          "source_name": "株探（フィスコ提供）",
+          "url": "https://s.kabutan.jp/news/n202612080830/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": [
+        "https://moneyworld.jp/news/detail?id=224348：検索結果で12月6日公開の業績予想上方修正記事と表示されたが、本文を取得できず内容未確認のため採用せず。"
+      ]
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "一部報道について",
+          "summary": "会員情報とされるデータが自社情報か、楽天証券の漏えいとの関連があるかを示す事実は未確認と説明。",
+          "published": "2026-12-07",
+          "source_name": "楽天グループ株式会社",
+          "url": "https://corp.rakuten.co.jp/news/press/2026/1207_01.html",
+          "tone": "中立"
+        },
+        {
+          "type": "analyst",
+          "headline": "楽天G、強気評価を継続、目標株価870円に引き下げ",
+          "summary": "日系大手証券はBuyを維持し、目標株価を900円から870円に引き下げた。",
+          "published": "2026-12-08",
+          "source_name": "アイフィス株予報（Yahoo!ファイナンス掲載）",
+          "url": "https://finance.yahoo.co.jp/news/detail/525db4867feb1dd65253da5fc636fbba0838c1ce",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日経平均、12月8日に反発し前日比0.65%高",
+      "summary": "日経平均は60,012.33円で終了し、388.97円高。AI関連株への懸念後退で半導体株などが上昇した。",
+      "published": "2026-12-08",
+      "source_name": "Yahoo!ファイナンス（指数データ）",
+      "url": "https://finance.yahoo.com/quote/%5EN225/"
+    },
+    {
+      "headline": "米ダウ、12月8日に4営業日ぶり反発",
+      "summary": "ダウは318.19ドル高、ナスダックは200.06ポイント高。ハイテク株が買われた一方、FRB決定への警戒も続いた。",
+      "published": "2026-12-09",
+      "source_name": "時事通信（Yahoo!ファイナンス掲載）",
+      "url": "https://finance.yahoo.co.jp/news/detail/d9d94e10ece966b7b5d7be2086081e7e19a894d9"
+    },
+    {
+      "headline": "日銀、12月利上げ方針も1月の連続利上げには慎重との報道",
+      "summary": "関係者は12月利上げを見込む一方、景気・消費への懸念から1月の追加利上げや大幅利上げには慎重と述べた。",
+      "published": "2026-12-07",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/boj-set-raise-rates-december-cautious-back-to-back-hike-sources-say-2026-12-07/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-09",
+      "event": "FOMC会合最終日・政策決定（経済見通し公表を伴う会合）",
+      "source_name": "米連邦準備制度理事会",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "日銀・11月マネーストック公表",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "日銀・11月企業物価指数公表",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "日銀・12月短観の概要および要旨公表",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "日銀・12月短観の包括データ公表",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "米11月生産者物価指数（PPI）公表",
+      "source_name": "米労働統計局",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    }
+  ],
+  "errors": []
+}
