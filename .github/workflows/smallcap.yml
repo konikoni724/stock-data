@@ -1,0 +1,50 @@
+name: 小型株デイトレ観察
+
+on:
+  schedule:
+    # 時刻はUTC。日本時間は+9時間。予約実行は30〜45分遅れることがある。
+    - cron: "21 7 * * 1-5"    # 平日 16:21 JST（大引けのあと）
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "today（今日の分）か backfill（5分足が残っている過去約60日分）"
+        required: false
+        default: "today"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-prices
+  cancel-in-progress: false
+
+jobs:
+  smallcap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ライブラリのインストール
+        run: pip install --quiet "yfinance>=0.2.50" pandas requests xlrd
+
+      - name: 観察データを作る
+        run: python scripts/fetch_smallcap.py ${{ github.event.inputs.mode == 'backfill' && 'backfill' || '' }}
+
+      - name: 変更を保存
+        if: always()
+        run: |
+          git config user.name "stock-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/smallcap
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "小型株観察 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+            git pull --rebase --quiet || true
+            git push
+          fi
