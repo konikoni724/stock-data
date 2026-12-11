@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-12-12T07:14:50+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "日経平均は997円安でスタート、イビデンや古河電工などが下落",
+          "summary": "12月11日の寄り付きでフジクラ株は前日比4.30%安。米株安とAI・半導体関連への懸念が市場の重しと報じられた。",
+          "published": "2026-12-11",
+          "source_name": "みんかぶ（フィスコ配信）",
+          "url": "https://minkabu.jp/news/4682708",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [
+        {
+          "type": "news",
+          "headline": "日経平均は997円安でスタート、イビデンや古河電工などが下落",
+          "summary": "12月11日の寄り付きで古河電工株が下落。米株安やAI投資懸念を背景に、非鉄金属など全業種が値下がりした。",
+          "published": "2026-12-11",
+          "source_name": "みんかぶ（フィスコ配信）",
+          "url": "https://minkabu.jp/news/4682708",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "日米株価急落、AI投資懸念とFRBのタカ派姿勢が焦点に",
+          "summary": "12月11日の日米株安について、AIデータセンター計画停止や半導体株への懸念、FRBの利上げ姿勢が背景と解説。",
+          "published": "2026-12-11",
+          "source_name": "野村證券 WealthStyle",
+          "url": "https://www.nomura.co.jp/wealthstyle/article/0984/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "株主優待制度の詳細に関するお知らせ",
+          "summary": "初回7,500円相当、翌年度以降2,500円相当。被災地特産品、防災グッズ、電子マネー等から選択できる。",
+          "published": "2026-12-09",
+          "source_name": "東京海上ホールディングス",
+          "url": "https://www.tokiomarinehd.com/newsroom/release/pdf/20261209.pdf",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "日米株価急落、AI投資懸念とFRBのタカ派姿勢が焦点に",
+          "summary": "12月11日の日米株安について、AIデータセンター計画停止や半導体株への懸念、FRBの利上げ姿勢が背景と解説。",
+          "published": "2026-12-11",
+          "source_name": "野村證券 WealthStyle",
+          "url": "https://www.nomura.co.jp/wealthstyle/article/0984/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "日経平均は997円安でスタート、イビデンや古河電工などが下落",
+          "summary": "12月11日の寄り付きでパナソニックHD株が下落。米株安、AI投資や半導体関連への懸念が市場の重しと報じられた。",
+          "published": "2026-12-11",
+          "source_name": "みんかぶ（フィスコ配信）",
+          "url": "https://minkabu.jp/news/4682708",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "レーティング日報【最上位を継続】 (12月11日)",
+          "summary": "みずほは買いを継続し目標株価を3,200円から2,100円に、日興は強気を継続し5,000円から2,500円に引き下げた。",
+          "published": "2026-12-11",
+          "source_name": "株探ニュース",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612111144",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日米株価急落、AI投資懸念とFRBのタカ派姿勢が焦点に",
+      "summary": "12月11日の日経平均は前日比2,200円超下落。米株も大幅安となり、AIデータセンター計画停止とFRBのタカ派姿勢が材料と解説。",
+      "published": "2026-12-11",
+      "source_name": "野村證券 WealthStyle",
+      "url": "https://www.nomura.co.jp/wealthstyle/article/0984/"
+    },
+    {
+      "headline": "米FOMCが0.25ポイント利上げ、2027年の追加利上げ見通し",
+      "summary": "12月9日までのFOMCで0.25ポイント利上げ。FRBは2027年に少なくとも0.50ポイントの追加利上げが必要との見通しを示した。",
+      "published": "2026-12-09",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/jp/markets/world-indices/7WHTDDNYSBPYJLRLGALABTRYDU-2026-12-09/"
+    },
+    {
+      "headline": "東京株式市場で全業種が値下がり、半導体・非鉄にも売り",
+      "summary": "12月11日の日経平均は寄り付きで997円安。銀行、非鉄金属など全業種が下落し、AI・半導体関連株も軟調と報じられた。",
+      "published": "2026-12-11",
+      "source_name": "みんかぶ（フィスコ配信）",
+      "url": "https://minkabu.jp/news/4682708"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "event": "日銀短観（12月）概要・要旨の公表予定。",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "米国11月Producer Price Index（PPI）発表予定。",
+      "source_name": "Federal Reserve Bank of New York（Economic Indicators Calendar）",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "日銀金融政策決定会合（初日、12月17～18日開催予定）。",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "日銀金融政策決定会合（最終日、金融政策に関する声明公表予定）。",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    }
+  ],
+  "errors": [
+    "指定期間は日本時間の実行日2026-12-12を含む直近4日（2026-12-09～12）。期間内に検証できた材料がない銘柄はitemsを空とした。",
+    "対象銘柄の2026-12-12～18の決算発表予定日は、確認できた公開情報がなくupcomingに含めていない。"
+  ]
+}
