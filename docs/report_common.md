@@ -85,3 +85,10 @@
 - 9009 京成電鉄は 2026/12/04 に損切りで売却済み（保有株ではない）。
 - 割安枠（2026/12/04買付・売る日 2027/02/03・逆指値は12/25まで）：5408 中山製鋼所 493円（損切り454円）、9519 レノバ 626円（損切り576円）、7261 マツダ 1,034.5円（損切り952円）。
 - 予備を使ったときは、レポートの最後に「記録が読めなかったため、前回の保有株情報を使いました」と1行書く。
+
+## 6. Muse・Manus の結果の読み方（2026-12-15追加。指示文の読み方より優先）
+
+- muse-data・manus-data ブランチは、git の fetch だけだと古い状態が返ってくることがある（12/15は7:15に保存済みのMuseの結果を、8:19のレポートが「12/13が最新」と判断した）。
+- だから、まず GitHub の API で一覧を読む：`gh api "repos/konikoni724/stock-data/contents/data/muse?ref=muse-data" --jq '.[].name'`（Manusは data/manus・ref=manus-data）。いちばん新しい `.json` を `gh api "repos/konikoni724/stock-data/contents/data/muse/ファイル名?ref=muse-data" --jq .content | base64 -d` で読む。
+- API が使えないときだけ、指示文どおり git の fetch で読む。その場合も `git -C /tmp/stock-data fetch origin muse-data:refs/remotes/origin/muse-data`（--depth を付けない）で取る。
+- 「届いていません」と書く前に、API と git の両方で確かめる。届いていないときは、確かめた時刻も添える（例：「8:25時点で12/13のものが最新」）。
