@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-16T07:15:00+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "結晶材料の大幅な増産に向けた設備投資を決定",
+          "summary": "結晶材料の増産に向けた固定資産取得を決定し、12月15日付で適時開示。",
+          "published": "2026-12-15",
+          "source_name": "JX金属 IR情報（公式）",
+          "url": "https://www.jx-nmm.com/ir/",
+          "tone": "好材料"
+        },
+        {
+          "type": "industry",
+          "headline": "日銀短観から見た2026年度業績見通し",
+          "summary": "分析は非鉄金属の売上・経常利益計画の上方修正を指摘。AI・DC部材需要などを要因に挙げる。",
+          "published": "2026-12-15",
+          "source_name": "第一ライフ資産運用経済研究所",
+          "url": "https://www.dlri.co.jp/report/macro/684549.html",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "シャープ亀山第2工場を850億円で取得へ",
+          "summary": "工場を850億円で取得する契約を締結。2027年4月譲渡予定で、電力半導体を軸に生産拠点化を計画。",
+          "published": "2026-12-15",
+          "source_name": "ルネサス（公式プレスリリース）",
+          "url": "https://www.renesas.com/en/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring",
+          "tone": "好材料"
+        },
+        {
+          "type": "industry",
+          "headline": "2028年以降のメモリー価格下落を予測",
+          "summary": "Omdia予測としてDRAM価格は2028年に12%、2029年にさらに30%下落見込み。",
+          "published": "2026-12-15",
+          "source_name": "Reuters",
+          "url": "https://www.reuters.com/jp/business/technology/TZG67W5ZDJIDRJ4C6CQIQ2KVCA-2026-12-15/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": [
+        "https://news.web.nhk/newsweb/na/nd-20261215de92084 — 記事本文が閲覧制限表示となったため利用せず"
+      ]
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [
+        {
+          "type": "news",
+          "headline": "店舗用エアコン向け冷媒漏えい検知サービスを開始へ",
+          "summary": "冷媒漏えいを24時間365日監視・自動診断するサービスを2027年2月から順次提供。",
+          "published": "2026-12-15",
+          "source_name": "三菱重工",
+          "url": "https://www.mhi.com/jp/news/26121502.html",
+          "tone": "中立"
+        },
+        {
+          "type": "analyst",
+          "headline": "強気評価を維持、目標株価を5,000円に引き下げ",
+          "summary": "日系大手証券は強気評価を維持し、目標株価を5,600円から5,000円へ引き下げ。",
+          "published": "2026-12-15",
+          "source_name": "IFIS株予報",
+          "url": "https://kabuyoho.jp/sp/consNewsDetail?cat=3&nid=7011_20261215_rep_20261215_195506_23&page=1",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "アナリスト平均目標株価は1,001円（12月16日時点）",
+          "summary": "みんかぶ集計は買い。強気買い6人、買い4人、中立5人で、平均目標株価は前週と同水準。",
+          "published": "2026-12-16",
+          "source_name": "みんかぶ",
+          "url": "https://minkabu.jp/stock/7532/analyst_consensus",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "アナリスト平均目標株価は3,825円、前週から低下",
+          "summary": "みんかぶ集計の平均目標株価は3,885円から3,825円へ低下。評価区分は買い。",
+          "published": "2026-12-16",
+          "source_name": "みんかぶ",
+          "url": "https://minkabu.jp/stock/8306/analyst_consensus",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "アナリスト平均目標株価は603円、前週から上昇",
+          "summary": "みんかぶ集計の平均目標株価は600円から603円へ上昇。評価区分は買い。",
+          "published": "2026-12-16",
+          "source_name": "みんかぶ",
+          "url": "https://minkabu.jp/stock/8766/analyst_consensus",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "2028年以降のメモリー価格下落を予測",
+          "summary": "Omdia予測としてDRAM価格は2028年に12%、2029年にさらに30%下落見込み。",
+          "published": "2026-12-15",
+          "source_name": "Reuters",
+          "url": "https://www.reuters.com/jp/business/technology/TZG67W5ZDJIDRJ4C6CQIQ2KVCA-2026-12-15/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "Investor Day 2026でBSOセクター成長戦略を発表",
+          "summary": "2027年4月に3社を一体運営するBSOを設置し、2029年度に調整後営業利益4,000億円以上を目指す。",
+          "published": "2026-12-14",
+          "source_name": "パナソニック ホールディングス（公式説明資料）",
+          "url": "https://holdings.panasonic/content/dam/holdings/jp/ja/corporate/investors/pdf/irday20261214_ceo_j.pdf",
+          "tone": "中立"
+        },
+        {
+          "type": "industry",
+          "headline": "電設資材・照明・換気・業務用空調を価格改定",
+          "summary": "原材料・製造・物流コスト上昇を理由に、対象製品を平均10〜20％値上げする。",
+          "published": "2026-12-15",
+          "source_name": "パナソニック ニュースルーム",
+          "url": "https://news.panasonic.com/jp/press/jn261215-1",
+          "tone": "中立"
+        },
+        {
+          "type": "news",
+          "headline": "北九州市と共助OSの共同実証に向け協定",
+          "summary": "地域課題と住民技能を結ぶ共助OSを共同検証し、2027年度に小規模実証開始を目指す。",
+          "published": "2026-12-15",
+          "source_name": "パナソニック ニュースルーム",
+          "url": "https://news.panasonic.com/jp/press/jn261215-2",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "第102期中間報告書を掲載",
+          "summary": "公式IRページに第102期中間報告書を12月15日付で掲載。",
+          "published": "2026-12-15",
+          "source_name": "三井金属 IRニュース（公式）",
+          "url": "https://www.mitsui-kinzoku.com/toushi/ir_news/?pno_1065=2&TabModule1202=0",
+          "tone": "中立"
+        },
+        {
+          "type": "industry",
+          "headline": "日銀短観から見た2026年度業績見通し",
+          "summary": "分析は非鉄金属の売上・経常利益計画の上方修正を指摘。AI・DC部材需要などを要因に挙げる。",
+          "published": "2026-12-15",
+          "source_name": "第一ライフ資産運用経済研究所",
+          "url": "https://www.dlri.co.jp/report/macro/684549.html",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "米株はまちまち、米10年債利回りが小幅低下",
+      "summary": "12月15日、ダウは0.79%安、S&P500は0.23%安、ナスダックは0.36%高。米PPI低下を受け10年債利回りは小幅低下。",
+      "published": "2026-12-15",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
+    },
+    {
+      "headline": "米株が小幅安、中央銀行会合を控え様子見",
+      "summary": "12月14日の米市場でS&P500は0.6%安、ナスダックは0.4%安。週内の中銀会合や決算を控えた。",
+      "published": "2026-12-14",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-17〜2026-12-18",
+      "event": "日本銀行 金融政策決定会合",
+      "published": "2026-12-11",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "event": "米国 輸出入物価指数（2026年11月分）公表予定（米東部時間8:30）",
+      "published": "2026-12-07",
+      "source_name": "米労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    }
+  ],
+  "errors": [
+    "調査は2026-12-16 07:15 JST時点。直近4日間のうち2026-12-16の日中に公表される情報は未確認。",
+    "一部の銘柄で期間内の公開ニュース・IR・アナリスト評価を公開URLで確認できず、itemsを空欄とした。",
+    "NHK記事は閲覧制限表示のため利用せず、fetch_failedに記録。個別アナリスト集計は情報元の公表値であり個社レポート原文ではない。",
+    "日本株指数の期間内変動、対象銘柄の決算発表日、FRBの今後1週間の政策イベントは確認できる予定情報がなかった。",
+    "Reutersの日銀見通し記事は本文を取得できず、当該記事に依存する情報は採用しなかった。"
+  ]
+}
