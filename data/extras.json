@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-17 07:34",
+  "updated_at_jst": "2026-12-17 08:20",
   "names": {
     "5803": "フジクラ",
     "9009": "京成電鉄",
@@ -22,6 +22,9 @@
     "8053": "住友商事",
     "7267": "ホンダ",
     "6326": "クボタ",
+    "5408": "中山製鋼所",
+    "9519": "レノバ",
+    "7261": "マツダ",
     "8136": "サンリオ",
     "3436": "ＳＵＭＣＯ",
     "9501": "東京電力ホールディングス",
@@ -156,7 +159,7 @@
       ]
     },
     "5802": {
-      "per": 14.426,
+      "per": 14.225,
       "per_forward": 6.515,
       "pbr": 1.5622,
       "dividend_yield_pct": 3.17,
@@ -198,7 +201,7 @@
       ]
     },
     "5016": {
-      "per": 10.7289,
+      "per": 10.442,
       "per_forward": null,
       "pbr": 2.418,
       "dividend_yield_pct": 1.96,
@@ -240,8 +243,8 @@
       ]
     },
     "6723": {
-      "per": 8.3723,
-      "per_forward": 9.4651,
+      "per": 8.4104,
+      "per_forward": 9.5978,
       "pbr": 1.7405,
       "dividend_yield_pct": 1.02,
       "market_cap": 5038387757056.0,
@@ -324,7 +327,7 @@
       ]
     },
     "7532": {
-      "per": 20.4759,
+      "per": 21.2051,
       "per_forward": 4.2006,
       "pbr": 3.0354,
       "dividend_yield_pct": 1.23,
@@ -366,7 +369,7 @@
       ]
     },
     "8306": {
-      "per": 12.2566,
+      "per": 11.9712,
       "per_forward": 19.2544,
       "pbr": 1.442,
       "dividend_yield_pct": 3.51,
@@ -404,6 +407,129 @@
           "revenue": null,
           "operating_income": null,
           "net_income": 746887000000.0
+        }
+      ]
+    },
+    "5408": {
+      "per": 9.1044,
+      "per_forward": null,
+      "pbr": 0.2394,
+      "dividend_yield_pct": 2.83,
+      "market_cap": 33046366208.0,
+      "quarterly": [
+        {
+          "period_end": "2026-09-30",
+          "revenue": null,
+          "operating_income": 272000000.0,
+          "net_income": 264000000.0
+        },
+        {
+          "period_end": "2026-06-30",
+          "revenue": null,
+          "operating_income": 639000000.0,
+          "net_income": 1912000000.0
+        },
+        {
+          "period_end": "2026-03-31",
+          "revenue": null,
+          "operating_income": 1694000000.0,
+          "net_income": 794000000.0
+        },
+        {
+          "period_end": "2025-12-31",
+          "revenue": null,
+          "operating_income": 198000000.0,
+          "net_income": -45000000.0
+        },
+        {
+          "period_end": "2025-09-30",
+          "revenue": null,
+          "operating_income": 1232000000.0,
+          "net_income": 631000000.0
+        }
+      ]
+    },
+    "9519": {
+      "per": 18.938,
+      "per_forward": 21.1229,
+      "pbr": 0.4562,
+      "dividend_yield_pct": 0.0,
+      "market_cap": 55839485952.0,
+      "next_earnings": [
+        "2027-02-04"
+      ],
+      "quarterly": [
+        {
+          "period_end": "2026-09-30",
+          "revenue": null,
+          "operating_income": 4556000000.0,
+          "net_income": 2865000000.0
+        },
+        {
+          "period_end": "2026-06-30",
+          "revenue": null,
+          "operating_income": 1019000000.0,
+          "net_income": 95000000.0
+        },
+        {
+          "period_end": "2026-03-31",
+          "revenue": null,
+          "operating_income": 208000000.0,
+          "net_income": -335000000.0
+        },
+        {
+          "period_end": "2025-12-31",
+          "revenue": null,
+          "operating_income": 2393000000.0,
+          "net_income": 320000000.0
+        },
+        {
+          "period_end": "2025-09-30",
+          "revenue": null,
+          "operating_income": 1413000000.0,
+          "net_income": 2461000000.0
+        }
+      ]
+    },
+    "7261": {
+      "per": 5.0623,
+      "per_forward": 3.6472,
+      "pbr": 0.3296,
+      "dividend_yield_pct": 5.31,
+      "market_cap": 630887284736.0,
+      "next_earnings": [
+        "2027-02-09"
+      ],
+      "quarterly": [
+        {
+          "period_end": "2026-03-31",
+          "revenue": null,
+          "operating_income": 74699000000.0,
+          "net_income": 49796000000.0
+        },
+        {
+          "period_end": "2025-12-31",
+          "revenue": null,
+          "operating_income": 30759000000.0,
+          "net_income": 30574000000.0
+        },
+        {
+          "period_end": "2025-09-30",
+          "revenue": null,
+          "operating_income": -7764000000.0,
+          "net_income": -3180000000.0
+        },
+        {
+          "period_end": "2025-06-30",
+          "revenue": null,
+          "operating_income": -46115000000.0,
+          "net_income": -42104000000.0
+        },
+        {
+          "period_end": "2025-03-31",
+          "revenue": null,
+          "operating_income": 37871000000.0,
+          "net_income": 23500000000.0
         }
       ]
     },
@@ -995,6 +1121,132 @@
         "time": "2026-07-07 10:00:00",
         "title": "2026年3月期 決算短信（連結）＜米国会計基準＞",
         "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260707588680.pdf"
+      }
+    ],
+    "5408": [
+      {
+        "time": "2026-11-05 13:00:00",
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105564967.pdf"
+      },
+      {
+        "time": "2026-11-05 13:00:00",
+        "title": "2026年度上期決算補足資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105564972.pdf"
+      },
+      {
+        "time": "2026-10-19 08:50:00",
+        "title": "（開示事項の経過）熱延工場の操業再開について",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261016552464.pdf"
+      },
+      {
+        "time": "2026-10-02 10:00:00",
+        "title": "第三者割当による新株式の発行及び自己株式の処分に係る払込完了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261002545013.pdf"
+      },
+      {
+        "time": "2026-09-28 15:30:00",
+        "title": "（開示事項の経過）熱延工場の操業再開の見通しについて",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260928541035.pdf"
+      },
+      {
+        "time": "2026-09-16 17:00:00",
+        "title": "熱延工場における火災発生に関するお知らせとお詫び",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260916537337.pdf"
+      },
+      {
+        "time": "2026-08-07 15:30:00",
+        "title": "2027年３月期　第１四半期決算短信[日本基準]（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514053.pdf"
+      },
+      {
+        "time": "2026-08-07 15:30:00",
+        "title": "阪和興業及びヨドコウとの資本業務提携契約の締結に伴う第三者割当による新株式発行及び自己株式の処分並びに主要株主及びその他の関係会社の異動",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260807514196.pdf"
+      }
+    ],
+    "9519": [
+      {
+        "time": "2026-12-10 16:15:00",
+        "title": "売出価格等の決定に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261208593248.pdf"
+      },
+      {
+        "time": "2026-12-02 15:30:00",
+        "title": "株式の売出しに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590343.pdf"
+      },
+      {
+        "time": "2026-12-02 15:30:00",
+        "title": "大和証券株式会社による株式会社レノバ（証券コード：9519）の株式の買付けに関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590347.pdf"
+      },
+      {
+        "time": "2026-11-24 17:00:00",
+        "title": "2026年10月売電量のお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261124585234.pdf"
+      },
+      {
+        "time": "2026-11-16 15:30:00",
+        "title": "財務上の特約が付されたグリーンシンジケートローン契約締結に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261116580850.pdf"
+      },
+      {
+        "time": "2026-11-12 09:00:00",
+        "title": "2027年3月期　第2四半期決算説明会資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261112574650.pdf"
+      },
+      {
+        "time": "2026-11-11 15:45:00",
+        "title": "2027年3月期第2四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261110571861.pdf"
+      },
+      {
+        "time": "2026-11-11 15:45:00",
+        "title": "2027年3月期　第2四半期決算補足資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261111573453.pdf"
+      }
+    ],
+    "7261": [
+      {
+        "time": "2026-11-09 13:30:00",
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565555.pdf"
+      },
+      {
+        "time": "2026-11-09 13:30:00",
+        "title": "2027年３月期 第２四半期決算 プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261105565596.pdf"
+      },
+      {
+        "time": "2026-08-06 15:00:00",
+        "title": "譲渡制限付株式報酬及び業績連動型譲渡制限付株式報酬としての自己株式の処分の払込完了に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260805510973.pdf"
+      },
+      {
+        "time": "2026-08-04 13:30:00",
+        "title": "2027年３月期 第1四半期決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730503923.pdf"
+      },
+      {
+        "time": "2026-08-04 13:30:00",
+        "title": "2027年３月期 第1四半期決算 プレゼンテーション資料",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260730503934.pdf"
+      },
+      {
+        "time": "2026-07-22 15:00:00",
+        "title": "譲渡制限付株式報酬及び業績連動型譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260722597162.pdf"
+      },
+      {
+        "time": "2026-06-29 15:30:00",
+        "title": "新規劣後特約付ローンによる資金調達及び既存劣後特約付ローンの期限前弁済に関するお知らせ",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260629582779.pdf"
+      },
+      {
+        "time": "2026-05-12 13:30:00",
+        "title": "2026年３月期 決算短信〔日本基準〕(連結)",
+        "url": "https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120260508520649.pdf"
       }
     ],
     "8136": [
@@ -1981,7 +2233,7 @@
         "title": "古河電工－ＳＢＩが目標株価引き下げ 事業別の評価倍率を見直し - TradingView",
         "source": "TradingView",
         "published_jst": "2026-12-15 10:04",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QkYwVUV6NDVhS3lnWHFDSDJjRjFMNmZSUkxocF94RjhMSG9WTVNjNlBfNUVFTHU2ZkU2ZENNbHdaM1JyWTNaa09ZSTlkTTloeW9TYzJDR21aQXpvbDZaRmIxUlBGeklpMXV2dl9JZnU?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96RmIzaDdXVU1sdlV2d21uVVFLSVZnTFVxOVY4aFJJZVNjWDhKaG1VNEtnajBTMmh1akxVallmOGFNZUNiRXpzeDN2bkR2dkVBTl9TNHViMFJkSnZhM0lDTnBTTmliVHNYMU9xVTQzbw?oc=5",
         "topic": "analyst"
       },
       {
@@ -2031,7 +2283,7 @@
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-14 15:31",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEpSX2R1MWpnYk1hNzZJM2tSZUpsVHFoeVpzX0diN0J4TjYxQllYNDBkUVhyNVRkX1RlWnpWLTc4UW9idzRLTDhicVJjcktmSUR3MXM5VXlwbnRRaGlReWNtUXlyOVhtejMwdUk0NUcwMGhqNndRX3lZdjBSVlA2VXh1Wk5mRXc?oc=5",
-        "topic": "analyst"
+        "topic": "business_risk"
       }
     ],
     "5802": [
@@ -2099,13 +2351,6 @@
         "topic": "general"
       },
       {
-        "title": "〔Market Flash〕まだ先とみられる半導体株の本格反転～東海東京 | 個別記事 | ニュース - トレーダーズ・ウェブ",
-        "source": "トレーダーズ・ウェブ",
-        "published_jst": "2026-12-15 12:40",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81Q08xS2NNTm9kU29kTEl4ZE1YY0FjZk1INGM4OVlsSXBhcUtldVhFQ0Z1M3J2RHQ4dUxFTVY5Y1FybEp3ejF3SzFDX3h0MjBqTktCYUxTUzhBUW9p?oc=5",
-        "topic": "general"
-      },
-      {
         "title": "AIの次を狙う「量子テクノロジー」、信託報酬0%の「楽天・ゼロ」…投信ライターが選ぶ12月前半の注目ファンド (Finasee) - Yahoo!ニュース",
         "source": "Yahoo!ニュース",
         "published_jst": "2026-12-15 11:44",
@@ -2124,7 +2369,7 @@
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-15 09:48",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeGFWZ2ZUMVRNaHRsX3BMVU9SYThMRlc0RXVvN2Z2ZlppZ0gtRXEtUEcxdkdvRlFFVDRic19uclg2NFBhS096TjNUb2wyZ2JTeGhLU2kySGJUblRhWExkUGpPd3pPdXN0dUVtSW45ZFR2UWdVRjdEdjlzSnNNOEc5NTIxTVlyajg?oc=5",
-        "topic": "analyst"
+        "topic": "general"
       },
       {
         "title": "『光電融合CPO・LPO白書2027』 発刊のお知らせ - ニコニコニュース",
@@ -2139,6 +2384,13 @@
         "published_jst": "2026-12-14 17:00",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBb1htWnZEeHNHS2o3LUUyS01DWW5yV3RIci1ZQVdKUC1CNUVGMEVkekpjd1ZTakMyNi05azRYZWRrSlV1ZjBwM3BueUpNY1VHaTFjcVhn?oc=5",
         "topic": "business_risk"
+      },
+      {
+        "title": "後場コメント No.2 イトクロ、古河電、住友電、フジクラ、ＪＣＲファーマ、東名(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-14 15:31",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEpSX2R1MWpnYk1hNzZJM2tSZUpsVHFoeVpzX0diN0J4TjYxQllYNDBkUVhyNVRkX1RlWnpWLTc4UW9idzRLTDhicVJjcktmSUR3MXM5VXlwbnRRaGlReWNtUXlyOVhtejMwdUk0NUcwMGhqNndRX3lZdjBSVlA2VXh1Wk5mRXc?oc=5",
+        "topic": "analyst"
       }
     ],
     "5016": [
@@ -2176,13 +2428,6 @@
         "published_jst": "2026-12-16 17:30",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsNWpQZVN2X0k3NHlpZFpQQjdTMmJfOF9qdC1KYU10WGplSkFHOTROUDVDUUlkSTFqeXkzeGViVFBWZk5fZlk0TDJjTThSOWNEbnViZ2Z5bjhBWm8wUmg2NU0yeTRZS1dMUHE0X0x5a2EzX0J6V3FOcXhOekxXZTA?oc=5",
         "topic": "analyst_earnings"
-      },
-      {
-        "title": "1200億円投資、InP基板生産能力10倍へ：工場ニュース - MONOist",
-        "source": "MONOist",
-        "published_jst": "2026-12-16 13:30",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zWnhMcTFMT2JYX3F5ZVRqc09aWkpmVHVVcGMwbVdJdmIzN0VVYWJlc1B2bmtJc0NTb3p6aUJBS0poUjZQbWZfM1F3b0g4YXRoT2FFWUVBQXpUSmxOUno5aUhySzBsa2pCdXhmVmxhVQ?oc=5",
-        "topic": "business_risk"
       },
       {
         "title": "本日の【業種】騰落ランキング ＝ 後場寄付 【上昇トップ】空運業 【下落トップ】医薬品 [12:33](株探ニュース) - Yahoo!ファイナンス",
@@ -2238,7 +2483,7 @@
         "source": "https://kabu-ir.com/",
         "published_jst": "2026-12-16 09:00",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtVWhfNzNNNzEydjdqLXc0b1RXa0xKZXdrUEFiWVFpb3ZPYm5vS1VZMVlhNnhqTHYwYnVpRFI4NVg5bHFlQ3F1S2lTNGp0UlREMTlIbw?oc=5",
-        "topic": "business_risk"
+        "topic": "analyst_earnings"
       },
       {
         "title": "前日に動いた銘柄 part2 楽待、NITTOKU、レセプショニストなど - ｄメニューニュース",
@@ -2246,9 +2491,30 @@
         "published_jst": "2026-12-16 07:32",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaklBUVhLSDRQNHFJWUpOdEo2ZTNzTDY4WE5CMTlaeTNxc3Fqd1kxTXl2cHo2NFc3VC1kYmlsZDhsQnhFZC0ySVVGSmxlUVFQVWdiYlBubXBGd0NOdGVldjNkUzZaMFlqaUlic2lVWndlZXFad1EzWng2bGdRc3NwRFVfZFFTNmhDZjB6T9IBjAFBVV95cUxPaklBUVhLSDRQNHFJWUpOdEo2ZTNzTDY4WE5CMTlaeTNxc3Fqd1kxTXl2cHo2NFc3VC1kYmlsZDhsQnhFZC0ySVVGSmxlUVFQVWdiYlBubXBGd0NOdGVldjNkUzZaMFlqaUlic2lVWndlZXFad1EzWng2bGdRc3NwRFVfZFFTNmhDZjB6Tw?oc=5",
         "topic": "analyst"
+      },
+      {
+        "title": "JX金属、光通信材料に1200億円 生産能力10倍へ - エコノミックニュース",
+        "source": "エコノミックニュース",
+        "published_jst": "2026-12-16 06:30",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1MM3pzeWdlb255SXNEeUlmYU42bDhYTUFnSUNRUWRNd1FZTUIxbFlOcGZpLV9GR2VmWW8yVVg4WHlGQQ?oc=5",
+        "topic": "business_risk"
       }
     ],
     "6723": [
+      {
+        "title": "櫻井亀山市長「心から歓迎」 ルネサス、シャープ亀山第2工場買収で（伊勢新聞） - Yahoo!ニュース",
+        "source": "Yahoo!ニュース",
+        "published_jst": "2026-12-17 08:03",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfbGFDSzBmaWJDQVNkaDAxN09jLTVLUjF3eUpsVDlsZ0lRRFBZR1prS3VfMDlmY1N2QUJPMkQ2bnpCb3lkNm9TQUgxU2wtSWpaRng3NFlZU1JyT1R3ZEZ0MlNBQjR5aW83WkV5S3I3WHpHTkVubHpkM0JRNGR2QWs?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "１６日の動意株＞シャープ(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:31",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkVtTFhWcFpMcHlrTlc5UlI4SkdTQjEyNmVoS19HN2pEelZlMkhpMm9zd0pQVWNzbTlxX1p3TldvX1AyTk1VRDJfZHhjdFEwdjk3WWh3ZDhya1A1Zm9CVDFLOWp5cnNIRV9memdUZkpUQmtBQlZSSG11cGF3WklOZ2taV2xQNzg?oc=5",
+        "topic": "general"
+      },
       {
         "title": "ルネサス、シャープ亀山工場を買収 - NNAアジア",
         "source": "NNAアジア",
@@ -2296,7 +2562,7 @@
         "source": "日本経済新聞",
         "published_jst": "2026-12-16 15:24",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcFVlWDNLS3pRbkpEMHE0T2ZPenpERDlqSnlWNG5lR2FRSm1JWnJmc2ptbnBSV2hZVVRHbHc1X1JIcE56V2NyT0JBeVp3VFJhOVd4OFNxVUNSYXJzU1ZlX2VaaDZHYnliRjVmOA?oc=5",
-        "topic": "general"
+        "topic": "analyst_earnings"
       },
       {
         "title": "きょうの気になる企業ニュース（2026/12/16）｜池田伸太郎 - note",
@@ -2339,20 +2605,6 @@
         "published_jst": "2026-12-16 05:00",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55X2F1OTBiQkhEam43b0RITGRCNUtZRHBGUE9xTnJlUVEtRW44clhJc2o4MDRFbzJEa0tQYWZ5RzRIRjdBLWM0MXNnM3hVdnBudUZ6YXhVeW9hcUl3X1E?oc=5",
         "topic": "business_risk"
-      },
-      {
-        "title": "亀山の第2工場 ルネサスが買収 シャープから - 沖縄タイムス社",
-        "source": "沖縄タイムス社",
-        "published_jst": "2026-12-16 03:57",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hZENRS1ZTa0lSaFdFQVFCUEF4X0ZleDZSMnJIdnRmVEpsRm9DU3ZBTEktSGVKYnZyMXV4TXNxdGNSR3dUWFY2c0xySGd6dE9SWk5NbjQ3Z3lmQzAyU3c?oc=5",
-        "topic": "business_risk"
-      },
-      {
-        "title": "前日に動いた銘柄 part1レーザーテック、ヤマトモビM、楽天銀行など - ｄメニューニュース",
-        "source": "ｄメニューニュース",
-        "published_jst": "2026-12-15 07:15",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTROYXNTaDRuVUdYal81aWxXZGNOR3ExejRxRVdUcF96SG5hckVZTDdfa2U0a0ladmNiRmdwbU1KbjJJZnoxR0dRU1VZVXRKckZmVEt5azF5ZVNCSHZSblBmRnYtTU8wS1BoRXE1SUNHZ3JnY2JkaWJIaVgyeF9CQXpmS3hjbUHSAYwBQVVfeXFMUEJzdnpIRU1JeE5zVldiUW8yR2h5MVRwc2xQLTBIWjdOLVNjaUV1X1BMbDU0YkJEeHVkVXdfeHJ2R3VCQzJRbkZSZEx2NkdIcVI3VlZ5U0Z4bk4taWduMWY3SXpDaVlMY1lZOThSdl9WdktseldjMHJLYmtCeFI3emtBdGFOX2dpU3puNWg?oc=5",
-        "topic": "analyst"
       }
     ],
     "7011": [
@@ -2571,18 +2823,18 @@
     ],
     "8306": [
       {
+        "title": "絶好調「SBI日本高配当」は買い？神ファンド「世界のベスト」に匹敵する日本の最強投信をついに発見 - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-17 07:10",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lak5tbTdObGloZjZzZmVvenNac2hROERaMFNGZ2pRNURMTG5IbDdpVXg1WldqOVlQSVlCb3NJMUpzc2RLTjlGNG1TRFN6S1QwdjJuNnM3Q25FVHN6UkE?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
         "title": "米大手、松尾研究所とも連携し、三菱UFJがAI活用を加速！ - マイナビニュース",
         "source": "マイナビニュース",
         "published_jst": "2026-12-17 07:00",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Yd2E3bkp5LWRuZlhVbFFrNUY4a0xSWU1zQmJNQmRZMWgzZTl3dlpvMDgxMF9famlOSU9pWV80VUo0bGdVd1ZpUHhLZk5RNDZYWWt3OFJnQUdqYVlTZkJyRlMzM25rbC04?oc=5",
         "topic": "business_risk"
-      },
-      {
-        "title": "三菱UFJ/マッコーリーグローバル・インフラ債券ファンド＜為替ヘッジなし＞(毎月決算型)【03312126】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 06:14",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nYzVfanF3V25HVk5PQ3U1MXZwbFpPZkE2Q21faVExRk9oNElNVGZSVFJ6YTFISkZUWXNKeC1LQXBxc0Jja1VzLXFqd1dta2FyZ1ZVZw?oc=5",
-        "topic": "general"
       },
       {
         "title": "資金調達200億円超の企業も…ディープテックはなぜ「VCの出資」だけでは育てられないのか - ビジネスジャーナル",
@@ -2592,6 +2844,20 @@
         "topic": "business_risk"
       },
       {
+        "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:27",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "三菱UFJ/マッコーリーグローバル・インフラ債券ファンド＜為替ヘッジなし＞(毎月決算型)【03312126】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:15",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nYzVfanF3V25HVk5PQ3U1MXZwbFpPZkE2Q21faVExRk9oNElNVGZSVFJ6YTFISkZUWXNKeC1LQXBxc0Jja1VzLXFqd1dta2FyZ1ZVZw?oc=5",
+        "topic": "general"
+      },
+      {
         "title": "三菱UFJ 純金ファンド【03311112】：基準価格・投資信託情報 - Yahoo!ファイナンス",
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-17 05:01",
@@ -2599,17 +2865,10 @@
         "topic": "general"
       },
       {
-        "title": "野村・大和・三菱UFJ・三井住友トラスト…資産運用10社の「稼ぐ力」を徹底比較！新NISAと株高の追い風でも埋まらない、世界との“絶対格差” | アセットマネジメント 巨額マネー運用の新序列 - ダイヤモンド・オンライン",
+        "title": "野村・大和・三菱UFJ・三井住友トラスト…資産運用10社の「稼ぐ力」を徹底比較！新NISAと株高の追い風でも埋まらない、世界との“絶対格差” - ダイヤモンド・オンライン",
         "source": "ダイヤモンド・オンライン",
         "published_jst": "2026-12-17 04:53",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pMXRuakRtNUd4ZUx0M1pqbFE3ZVA0SUd2a3p2dGJZaUZEWVFNS0NsbDRmeGZZMGZNcHo2TkVOQTYzek16Tlltd21Ra1I?oc=5",
-        "topic": "general"
-      },
-      {
-        "title": "eMAXIS Slim全世界株式(オール･カントリー)【0331418A】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 04:29",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BN1c3YjE1dGRjUzFOcHZ5cHM3U2Q2dkE2Mm1kZ3lVdUJCNi16ZDZ5LUlaaHB3V2NyVlpCTVdaRzBPVnBkT1ZxNDRhdWZrcnhvak9nQw?oc=5",
         "topic": "general"
       },
       {
@@ -2641,13 +2900,6 @@
         "topic": "business_risk"
       },
       {
-        "title": "eMAXIS Slim国内株式(日経平均)【03311182】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 03:00",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zdkVBRWpTSVZ3Y2YxbjVlS2RTTG5aZElFZGx6Vnd3Y1BJUk9KSVduckVyUnUxZWFtcFN4em5TbXJQcUUwanQ0c1FmMVRvMFNDdGR4cw?oc=5",
-        "topic": "analyst_earnings"
-      },
-      {
         "title": "“They Still Like It”: Morgan Stanley Cuts Micron’s Target to $1,080 From $1,200. Wall Street Is Converging on One Number - TIKR.com",
         "source": "TIKR.com",
         "published_jst": "2026-12-17 02:15",
@@ -2673,6 +2925,236 @@
         "source": "テレ東BIZ",
         "published_jst": "2026-12-16 18:51",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zUTY1aFVheGlMTkJBYWMteHl1c2RQQ2x5R3JrQVBPS3F1cnhsc085RTVubHJfanNoQnAxNWhpYk9FbG02dTZhN2Nmd2RrNjlDRWlFS3djdlVNV1NRXzJXajZuMnVLbm8?oc=5",
+        "topic": "business_risk"
+      }
+    ],
+    "5408": [
+      {
+        "title": "自社(自己株口)の保有銘柄一覧 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 08:04",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LX3VFSTkxMG5KTmhIdjV3SjFFYWF4ZmxlWGNHZmFSa2Q0YmhMY3VKUTdZQnE1R0Y3M0JXM2NDVVlvRndmVFBoM3hRUjlBV3hkLTY5cHV4OHhJRzVX?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "＜ヨドコウの経営戦略・田中栄一社長に聞く＞独立系の強みと技術力生かし既存事業強化。電炉材活用の新ブランド始動 - Yahoo!ニュース",
+        "source": "Yahoo!ニュース",
+        "published_jst": "2026-12-16 06:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aDJaYWs1SE80UU9sSDZ0a1JLcExWTmlISVlONUFRSTdJbjBxVTQ4Z0lScGZEYmdncWpHaHJuZW53OGdVdWs4ZFNNU01HSmhzUnhOajVfRjBhdC1JS21yc2N6bDFtcUwtZHAxRjAzbWZlLVE0U0VEZ1UwRTZEdWc?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "挑戦する企業／神戸製鋼所（7）大型買収で建機事業加速 - 日刊工業新聞",
+        "source": "日刊工業新聞",
+        "published_jst": "2026-12-16 05:00",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41UnVFNmJJMkJYTHFhVmJqTkJ4bmVmN2lUeTl6VndZN2JRaU9kZU45UExjZW44bk9aRjBNV3RFVDRjTTFKM25SOHdUQXVZbmZHWXNPLTJxVHg?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "中部鋼鈑(株)【5461】：株価・株式情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-15 17:52",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bzRYaEgyUFR0TDZBWngwWHVfZkhEcUNWSUpaODJ4T0lHQUtUZnMzam5kbF9KbVZmX1llQWZXMXlnVXhfVHA3eEw1eDZOOFREd1E?oc=5",
+        "topic": "general"
+      }
+    ],
+    "9519": [
+      {
+        "title": "レノボ・グループ（SEHK:992）のスポーツ動画提携に対し、投資家はどのように反応するか - Simply Wall St",
+        "source": "Simply Wall St",
+        "published_jst": "2026-12-17 05:11",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTFVLUczdW9FQUhuZFBrMXNTaHpZOWtGcnRfQVVuNENLWkdONGJteGhOR3lwZTI2dEJWUFhUYmdndEtBcWFMOERINGEwS2FRNDlVRHVXaUZfbDFISUJWSHdMRVo3YldqRWJYcWo3Ul81VjlZeGRFUU9ibC1HN3R4bGZaLWRqY2VENkhxXzM0UHZlSWPSAZgBQVVfeXFMT0FNTWh1c3hrUFpPblZLVWRkakd2ZEdzaWxLVTQ2X3F0SDBpWDdMZXFiR2pZZjllMEJpa2FWX3NKTGdBUGpjV0piZHJETExfcU9RcWp4TTNtY2JzUFo4RWtFWTl3bkN2cF9NLXFnRFlRS2VIUVZ3aFBHbkd3NmJVMHd3NGE1cFpTa0p6SVVxMGNwdEZ5Q1Y2eVk?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "アストリス・アドバイザリー・ジャパンがGSIクレオス（証券コード:8101）に関する2027年3月期第2四半期決算アップデートレポートを発行 - Infoseek",
+        "source": "Infoseek",
+        "published_jst": "2026-12-16 18:06",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nd0VFMm4wbTVPclI2Q1ZOUGRTLUNjM25VOTZvYjNEUjVUd3hpZG9ZdzZCY2pyOWtKUUlaQWNKampkYVJfdXFya2ppTHZVOXBpREJBSzBVUTFxOEVCUllWNlU0WEZVTGlwWTZnaGVrLUZkZw?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "レノボ、LLMを手元で動かす1.6Lの小型デスクトップPC、4台連結で3970億パラメータモデルの動作を検証 - IT Leaders",
+        "source": "IT Leaders",
+        "published_jst": "2026-12-16 10:01",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBITGJkZ1AtSUFYMm1ZeWRkV29YZDd6ajZaZ2FBSm0zNG9BYjlxN0dTSjB6RVd5U0lRZl9VWUdwQ1BtM2FOeEJmMDh5NEl6VnV3dGJj?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "東京瓦斯の保有銘柄一覧 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 08:04",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZVkVZbnhEdnJQaEhRY3NBQ2pVRUcwZVB2cld4QmtWN2lrUGZNakFuYmNnMldPeC1VOERJM3JSTGI5RTAwX1p2dkJNR3VoeU9mbklHMTFZc2dMRDg?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "木南陽介の保有銘柄一覧 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 08:04",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtUWh6emlfSnhZd3lScHJoZVpEd3hHdW1TNjRIeVZoVXg0bzJlMnQ3YjlkOUdYX2YySGFBMVNGcVN5TGdOd1cyZVhtSjNrOGk3NXdlNTN4Z3QzU0hR?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "アストリス・アドバイザリー・ジャパンがニップン（証券コード:2001）に関する2027年3月期第2四半期決算アップデートレポートを発行 - Infoseek",
+        "source": "Infoseek",
+        "published_jst": "2026-12-15 19:15",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBndHJldGNseTNzdUJiM0ROS3B6aHlNZ1JlbWdNdV85SDZDV0Fpd0dUU0RHM01WZUV2VG1EYllYTUMzLWtyVjVRUDJXSjFZTUQ5WHFya2gyTVZxNDdjWk82OW43YlV4MzluVTNpWTlrZm83QQ?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "レノボ、超小型AIデスクトップPC「ThinkCentre X Ultra」―約1,220億パラメータのLLMを稼働可能 (2026年12月15日掲載) - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-15 18:36",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92V1ROMzBGYWcweXRXTzBTSFZ6YVVmYmNYWkNDdEcyd2xZS21HRnpUTEtkQ2wwX01aaUJxcXpUOTdBY0Z0eWd4bnl6SHd2RmRtN0dScU1MbXdfWFMzakE?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "アストリス・アドバイザリー・ジャパン株式会社が古河機械金属株式会社（証券コード:5715）に関する2027年3月期第2四半期決算アップデートレポートを発行 - Infoseek",
+        "source": "Infoseek",
+        "published_jst": "2026-12-15 09:45",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nUGtrbEJjU3NsbzZnZExtcTVrSmxmN3kyNy1yamYzeGpsZ2x5emdqZ3hQaC04aXp3Wm1ybVpiZnpfUWZxakZpbVJFRTdvTWZsSGp1ZENqbVItUHhYR3hrMXlQa3JrS2YyTnNRU2tXTkhJUQ?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "アストリス・アドバイザリー・ジャパン株式会社が株式会社京都フィナンシャルグループ（証券コード:5844）に関する2027年3月期第2四半期決算アップデートレポートを発行 - Infoseek",
+        "source": "Infoseek",
+        "published_jst": "2026-12-14 23:10",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CUGU4ZXF3WUFBSVJaUTFDM3VwWjNrM3llRkdUX19jYWppZXVEYzJ2YVYyR3dpaTJXZG9UV0kxaVZZQjRTYzNtM2szQUZPb0cyR0p0N1VoTWhhVnItdGFTYlZ4WThtWUpqS2ZxbTFmZmtVdw?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "レノボ、ポップアップイベント「Lenovo IdeaPad Vibe『直感』MARKET」を開催 - PR TIMES",
+        "source": "PR TIMES",
+        "published_jst": "2026-12-14 13:00",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZcUNiWmtVUWhhOHJNRDRRb1RTbjhGa1U1akhkSkdLUUJoOWg5TzRKS0lGZzZtNHpKMERFMkN1ZHVXanRkd2VHVzFLWExtNUpjdTRWZm5mQ0dDLWlDNmxlM05LQlZMN2FVd3c?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "レノバ：大規模蓄電を着実に - https://c-eye.co.jp/",
+        "source": "https://c-eye.co.jp/",
+        "published_jst": "2026-12-13 17:39",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13Sjc2c21GVjkyZU5OdWh4NVpHWDg2Y25DbnkycGQyM3NYN0lXSm1SV2J1bHdjaklhcUFIcFFGQUpQcXlvRl96ZEIwc1I?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "信用残ランキング【売り残増加】 明和産、すかいらーく、レノバ - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-13 08:15",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zS3lTdWY2YmZTdzhELVRrZU10eVZOM2VGV2E1TlRMRU5QanlleWd2amFXOS1rT1pHWWV2U1hJVXBmaDlyWGhOZ3lyeDU5Y252bVN5YTdYZkZPaC1LVnNlSQ?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "CLSA、2027年の中国テック株に強気 Lenovo Groupを海外AIサプライチェーンの筆頭に選定、目標株価43.3香港ドル - BigGo ファイナンス",
+        "source": "BigGo ファイナンス",
+        "published_jst": "2026-12-09 12:36",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ubEgyak9pNlRkVHNrbXRCU2JmRnc5d2ZGQTlFdWk3cnFHaGVENlFLZ0ZiM2ZSeGdxUnZvWFM5QTBFTFpZa2ppVHYydklfWldFSnJFb1BOTkpjX0d6X0JrRVdDb1VIMXB1NjBvOXlpeHBZZG1Q?oc=5",
+        "topic": "analyst"
+      }
+    ],
+    "7261": [
+      {
+        "title": "【アナリスト予想】マツダ、27年3月期経常予想。対前週6.1%下降。(アイフィス株予報) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 22:46",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbFgtem0teE9zR0lYNDhGcFp2Q09XdXdWYUpuaUlYRldfWmUzN3otNDlrOW1RcXFhcGVIQVEtcFdrUXYxRlp4WXFkc1NPbjVNRkd4NExhSm93eDZ4a3hlZFUyT2wzdkplR1pXcUg0ZWRsbEFwVkt6aWQtLVRIRnZZalJrTnZxVEU?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "【アナリスト予想】ＳＵＢＡＲＵ、27年3月期経常予想。対前週0.2%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 22:46",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSlFKbUNxNFViNkdRUXJkWjVqVC1NN254WnVObjNxWlJfQ3Y0bFFOdjhjY0FDU1E5dThONWVRUUNrWi1ieVJaZkZycEhXazdIMmdlZUxQRGxvaHJSamJkaFZsRWFjQUs2Y3hPVmJMai1TRHZmLWlaZGJMa3J2Qk5DaGkyTWhhWjQ?oc=5",
+        "topic": "analyst"
+      },
+      {
+        "title": "北米マツダが「CX-30 2027年モデル」を正式発表、新しい18インチホイールやブラック内装を一部グレードに導入。 - つらつらとMAZDA",
+        "source": "つらつらとMAZDA",
+        "published_jst": "2026-12-16 20:28",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xZkY2YzFOWDllZnotdGE0VWNYeGs2clIyaGVWN2c1cGoyOVNLdG5YbWJHY0pzUDBBTjBfdTV6ckFHWk1lMVZFb0xUaVd6elFBODMxc2RSWXVFTTBVUG1MMUdiYldhR2xm?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "（まとめ）日経平均は一時1,300円超下落も後場下げ渋り、165円安の58,033円で大引け (2026年12月16日掲載) - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-16 19:45",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTeTgyZlNESHo1MS1oSzVKQ1NlRU54QkMxS3ExZ3p0ZEVOZWZWV2Z1Y2pmV04yU0stSnZCYVNyN0ZuNDc4OS1CVGp0RzhGTndBYkREdFYxSVIzNm12ZXc?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "シティ、主要市場での販売不振を理由にマツダ株を格下げ - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+        "published_jst": "2026-12-16 19:32",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBldnhuaFVxX0tFZ3pvRzNwbDNMMWZoZTJiVm9veWVyTjBCUUJ0bWctSUNEcFBUUGdMeXA5aERaTXBHajBQWlI5cEJWdm9jQ1hNZ0w1UFFkMkxQWElmdXBZeksxcEttSHlEdlkxcUJJSmFpR2dYVUZJ?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "【アナリスト評価】ＳＵＢＡＲＵ、レーティング中立を据置き、目標株価2,700円に引上げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 18:48",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOamlpNW01bEM3T3NUb0dCWGQ1X1RUc0c1MVcxZHQzMk9TU3Q1SS14cEwyWFhEU1BGX1FCUFBSU193ZlZrbUdjMUpyYnI3aU12LXFBZDZ3bzlJUEJKMllkcTlvLU1RRElaWUh0Yks3QzVjcWc4RnpnNXUxQkN0R1ZUSFNuaGVRS00?oc=5",
+        "topic": "analyst"
+      },
+      {
+        "title": "【アナリスト評価】マツダ、レーティング中立に引下げ、目標株価1,100円に引下げ（日系大手証券）(アイフィス株予報) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 18:45",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekJuNG4zLVlRcGlIZ0hPbXJudDFMVTVsV3lWN0w0T0FBV2FkZEJ4bjZuS0Z2akd4N1NRd2RtMjBNeVBXNmtxOWVXYW80RjlHc19Hb3llTWhmOXRjWVlNYWYyWmszdEFDcXdNWjZjT19HQUlvaWxqV283T2dXblFMTjllWDk0RFE?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "マツダ新「小さなSUV」発表！ 新色グリーン＆“250馬力”ターボ×4WDも用意、シートベンチレーションも備える「CX-30」米国モデルとは (2026年12月16日掲載) - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-16 17:10",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PYTFqd0JGMWRnMm1sZmh0QXlDX1ZOUGFOcEE3bWZTNnd4Q3BMVE42NXB3VXdUWDRnRVYxelN3VkpWY09KbW9ZUl9ETE1WU0tIdkMtYmNrQVJkWEtyVXc?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "【画像】マツダ新「小さなSUV」発表！ 新色グリーン＆“250馬力”ターボ×4WDも用意、シートベンチレーションも備える「CX-30」米国モデルとは - ライブドアニュース - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-16 17:10",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IN1NVMXRUbWlPYjVIaWZQQWF0Y3JYYTNTUzE3Q25Ya3M4YVFLX29KaGRJZFJCNVprTmZFZVFFTEJHb2xEYVFEMWpNUk1xMGtkU05TdVA1T1cydmFEUkxiYXV6ODNXdWhjU1NlVm9sXzVpTFRoUzhHUXN3YnM?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "レーティング日報【格下げ↓】 (12月16日)(株探ニュース) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-16 17:00",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOW05TFpMZURCUHFTZjJSc1JCT1dGQkF5MXY1RWZZN1QwbVA1OXE3QTNqTmpDN1BhNlRqc2lwdFlmbHBtNnhGQTU4dTZJZFQ1bGFvVXBmem5Gbkx5MUl1ZDN2UmFVY3RkOWFmQTFNMWxvZm5EMXhGelJQMVJvTl9maFZpRHBvY1k?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "JT続落 「英インペリアル、買収提案拒否」報道で（16日の株式市場） - 日本経済新聞",
+        "source": "日本経済新聞",
+        "published_jst": "2026-12-16 16:30",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MQ05KVHRKN01fZXZGSFpvRkRRWlBIeC1KWWczcnhRUHh1RjM5OHhqeXU1X2wxTHROanVYVVZUeEEwY0Zjc09fSlo0ZzBfMlpqdlBCRXl2aGttWC0wSWZVcTBIeTlKVTBJdzk0Xw?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "話題株ピックアップ【夕刊】（3）：愛媛銀、ビジョナル、マツダ - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-16 15:46",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4clZqZ3FhaUxIdjlPZ3BJVzJWOGNKMjJ2d00yZFUzQ2xKZXNhWGxNcHZYbmpoMUJRUkRTdG9PdGdBd2doVTFuREhOZEVwN016dXFURzVTNU9jeW5nZDBkRg?oc=5",
+        "topic": "general"
+      },
+      {
+        "title": "マツダ株が一時3.9%安 SMBC日興証券が判断引き下げ - 日本経済新聞",
+        "source": "日本経済新聞",
+        "published_jst": "2026-12-16 15:32",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52RWZ5OFFiLVhGS1RhbTJTS2FacmNVbFU3VmhqYlE4bFMweTlXZjdLQnVyUmxDdUpER2VScDB0bGJ5UnBGeWl3ZVl2b0NwU1ExV20taS1CVk03eGh3TDd5S1hGaWkyVHJSNjZESA?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "マツダが続落、競争リスク警戒し国内大手証券は投資評価「２」へ引き下げ - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "published_jst": "2026-12-16 11:27",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JdDFQcmUxYzRtV0lNYXRWYkx1WXI2LWhtR0Itazg5WFh0SmFjeDZrc1dhRTJZRUZPT3pxbXNOM3NrNm5XVnd4dHIyX1p2M0dKWTItRlE5bml6UmFncXVv?oc=5",
+        "topic": "business_risk"
+      },
+      {
+        "title": "マツダ CX-30 2027年型｜米国価格437万円〜、運転支援を全車拡充 - トランスカー",
+        "source": "トランスカー",
+        "published_jst": "2026-12-16 09:27",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85WmJxbDJVX2lxc0Y1alQ5S2l6cGVwbFhmZ0ZKR2JOWk5mV3FLVC03OG4yVFNFLWhOLWg3dGEzVXl0RXBPUWdQdjB2V2FzcFFteTBCQ2JENV9mWmg5ZlhN?oc=5",
         "topic": "business_risk"
       }
     ],
@@ -2720,6 +3202,13 @@
         "topic": "business_risk"
       },
       {
+        "title": "画像18 / 19＞34年目の元祖“総選挙”!? 昭和から令和へ3時代で『サンリオキャラクター大賞』が担った役割とは？ - ウォーカープラス",
+        "source": "ウォーカープラス",
+        "published_jst": "2026-12-16 19:18",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HUHhkTDJjNWJXZTN5UkU5R2NUem9xeDZfVDlpbURFb1hCanE3bE43cHV1VE93dVNyODhPZ2xjeDkyemFNdUhIS2U3bW1EVzhHd0NWTjY1dzNheE1MYXNDeS15d2xrOVc2cE9V?oc=5",
+        "topic": "general"
+      },
+      {
         "title": "『伊藤潤二×サンリオキャラクターズ』 POP UP STOREのアンコール開催決定！ 12月26日より渋谷スクランブルスクエアにてスタート！ | 株式会社YTE - アットプレス",
         "source": "アットプレス",
         "published_jst": "2026-12-16 18:00",
@@ -2745,13 +3234,6 @@
         "source": "株探",
         "published_jst": "2026-12-16 12:59",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FOUpUZVN5VU5MdWp3TDNnX3lRWEE5NGQ2ZnFpX2dZX1pFTVdBZGZ6VlNDcS1ZYTNrRXdOV1NwbUxTbm1YaVZOVWZmVUdQMGZCMHp2SGRXcGduYUN5WDZ0a1R3?oc=5",
-        "topic": "general"
-      },
-      {
-        "title": "画像19 / 19＞34年目の元祖“総選挙”!? 昭和から令和へ3時代で『サンリオキャラクター大賞』が担った役割とは？ - ウォーカープラス",
-        "source": "ウォーカープラス",
-        "published_jst": "2026-12-16 12:12",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pdm1VenlPTEZoX25DRWlIUE5MTW0yT01mV2psNTFnV09CaUQzRlNMZnJ5TVJOMDhTLTIzLVpGd3VZRjdmQlB1R1VHY3c5cktzclRESGlLU3ZQU19oOVJhSmJuQjJuUjlQZ3FN?oc=5",
         "topic": "general"
       },
       {
@@ -2784,13 +3266,6 @@
       }
     ],
     "3436": [
-      {
-        "title": "信越化学工業(株)【4063】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 07:20",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oeVdad19TalZQMDljbHlyR0F6UmdCbDRlbnI3OVREMkhrS1BDamJJclYxbGxNSmw3bVA4M1FmNGtiSGVnbW0tWU5pZThldXh0TlE?oc=5",
-        "topic": "general"
-      },
       {
         "title": "【アナリスト予想】ＳＵＭＣＯ、26年12月期経常予想。対前週16.9%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
         "source": "Yahoo!ファイナンス",
@@ -2855,6 +3330,13 @@
         "topic": "general"
       },
       {
+        "title": "【アナリスト予想】レゾナックＨ、26年12月期経常予想。対前週2.1%下降。(アイフィス株予報) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-15 22:46",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDlONDdYNG9faGJTblpjYWdHWTFTcHlld0ZWcjJWWnNsZXQ2ZTQ1SC14SUI0bjFiSm5Rb1FVU0FNaFF6cVk2UkY1WGtTY2todmN3ckhLMzJ3NHdLOER2M19Da0hfZ09FczdwOTlIak1WVU8zM0FSQkdTZjdFdlFUek9mWFNsUHM?oc=5",
+        "topic": "general"
+      },
+      {
         "title": "【アナリスト予想】三菱ケミカルＧ、27年3月期経常予想。対前週0.1%上昇。(アイフィス株予報) - Yahoo!ファイナンス",
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-15 22:46",
@@ -2873,6 +3355,13 @@
         "source": "XenoSpectrum",
         "published_jst": "2026-12-15 08:50",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aMndZY0RnQlN5R0tCbnpFcXZJN2podkFtQ05vbmFYOUhMYmpJS0ZiS0RSUFJyeW4zVXVZVkh2Mk1RTWhUa0xfQmtpejdzTjlxQ0FQTnBkTklfcjhHTlJxV1NNVFlTZw?oc=5",
+        "topic": "analyst_earnings"
+      },
+      {
+        "title": "キオクシア+1.59％高、SUMCO+1.31％高など「半導体・AI関連株7選」10日の終値・騰落まとめ（12月10日） - LIMO | くらしとお金の経済メディア",
+        "source": "LIMO | くらしとお金の経済メディア",
+        "published_jst": "2026-12-10 16:20",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VbHhjdC0wZzcwaFVvUlFqQUdQUGNOeGZLNm9uMnp5S01qOWNLUVBxTjdOb05xemVIOWV6VXRWZWRUVEVjZHdEbDV0WWI?oc=5",
         "topic": "analyst_earnings"
       }
     ],
@@ -2985,14 +3474,21 @@
     ],
     "8316": [
       {
+        "title": "イノベーション・インデックス・AI【79314186】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:24",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsTjFmWVprSXpPYk8xaHdWazRUUWV5OUNoelNicDlPV1ZSaHoxOUdDUGJDOUZtNkl4ZlZUWnVXQjdoSzRfcmtybWp4Y1kyYWVMQUMwVw?oc=5",
+        "topic": "general"
+      },
+      {
         "title": "アマゾンと提携 発表 三井住友ＦＧ「Ｖポイント」 - 読売新聞",
         "source": "読売新聞",
         "published_jst": "2026-12-17 05:00",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pVVpRbmliMjNiU3dWZkFJc1MzUXFGMmxIQ2JlM0RTRktMWVdDOEI4enF5dUlhNkpNRm55b0UtVDM4TmwtS2RLQUpxQXlpNDFGejJFVVU4UU5ZTG9iMXJtTXg4cw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UNHlFekdObUw1cFpyQkluTWpIZHdGWGMtWERaOEdhaGwxTktoYUFLdk9oSXJDN2FmRndZMGJoYWZReXpKWDZvbDA3Mm1ldkNwamhUQmJvZTJmVE1Yc3E1QXU0WXY?oc=5",
         "topic": "business_risk"
       },
       {
-        "title": "野村・大和・三菱UFJ・三井住友トラスト…資産運用10社の「稼ぐ力」を徹底比較！新NISAと株高の追い風でも埋まらない、世界との“絶対格差” | アセットマネジメント 巨額マネー運用の新序列 - ダイヤモンド・オンライン",
+        "title": "野村・大和・三菱UFJ・三井住友トラスト…資産運用10社の「稼ぐ力」を徹底比較！新NISAと株高の追い風でも埋まらない、世界との“絶対格差” - ダイヤモンド・オンライン",
         "source": "ダイヤモンド・オンライン",
         "published_jst": "2026-12-17 04:53",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pMXRuakRtNUd4ZUx0M1pqbFE3ZVA0SUd2a3p2dGJZaUZEWVFNS0NsbDRmeGZZMGZNcHo2TkVOQTYzek16Tlltd21Ra1I?oc=5",
@@ -3024,13 +3520,6 @@
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-17 00:50",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lakpvODY5YUYtYUxnTlBOTUhzTmE2dEh3STlzNVZYVTdXTVBlaEdfT0VxVWY2dkpQbTBGYTVJTWtaNkFwOG4zZms0YU92QnJLaWphcw?oc=5",
-        "topic": "general"
-      },
-      {
-        "title": "イノベーション・インデックス・AI【79314186】：基準価格・投資信託情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-16 23:22",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsTjFmWVprSXpPYk8xaHdWazRUUWV5OUNoelNicDlPV1ZSaHoxOUdDUGJDOUZtNkl4ZlZUWnVXQjdoSzRfcmtybWp4Y1kyYWVMQUMwVw?oc=5",
         "topic": "general"
       },
       {
@@ -3201,55 +3690,73 @@
   "market_news": {
     "japan_market": [
       {
+        "title": "【本日の東京株式市場見通し】日経平均反発へ、米ＡＩ・半導体株高が追い風、日銀会合に注目 - https://kabu-ir.com/",
+        "source": "https://kabu-ir.com/",
+        "published_jst": "2026-12-17 08:16",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjYm9XNzI5NFg0OGkwSWpZQ1YwWkRYeXFUeXQ3MV9VaEJxcUswTE96NHR4TDc5cmdrQURPenhHVkNRYi1lanZlSDBKOXNUQzVjRHlrQw?oc=5"
+      },
+      {
+        "title": "１７日の株式相場見通し＝反発か、米ハイテク株高受け買い戻し - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-17 08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ09iV2tNZDZjN3ZCUHRyblZyeGVaNXZ3ZFlPMV9aZ1hveEd0UWtlLWFULUFnZHNuczYzVUxRTE45QTYtVWFRZWptQWEzLWxhWkFLcWRWc2hYR2JKZjJ4Yw?oc=5"
+      },
+      {
+        "title": "今日の株式見通し＝堅調、米ＡＩ・半導体株高の流れ引き継ぐ 参加者減り薄商いに - Reuters",
+        "source": "Reuters",
+        "published_jst": "2026-12-17 07:58",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3Z0V0phQ1lGMkFhd29VVHVERXFZRXFDXzU2MHpSLTZHOG11d3NXQWplVTlQa1kzTWdiRGhGcTJEVlNuNzljcGlkM0E1SkdBaXBtbzlXOXFSWjllS1BwbmhGc2VoYVlVM3pRX2x4T0RvdVgxSlJzQUVfRENpSlN0bTJNVmtEcktYYjk2MHFpdV8?oc=5"
+      },
+      {
+        "title": "株価指数先物【寄り前】 25日線を射程に入れた押し目拾いのロング対応 - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-17 07:53",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01TlJlaFBTN1FBeXktbUY5emRRQ25iS3ZjTHctMmg1NHRzLWN0YmYtOFlpdG4wMVlQd1AxNDgtNDdOWm1NcldPRUVfcjBTYU5fUzZpUGpPeHRVeWV5eHppSw?oc=5"
+      },
+      {
+        "title": "１７日の東京株式市場見通し＝日経平均は５万９０００円台うかがう(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:49",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHRXVUZOU1U4d1lVVTh3WGZZOVg2bHgyUnpNX3VGaVdidXpsNVdwU2Jaa0lGSzMxZkQ4VlpYS3BocHQ5SVBNWXJ0YU1oNkVYajh1bDVibGV5UFNtelM1dFZqc3NzbXFGcHAzZExEck40OGxtSlkyQUxfSXZQY21XZW1pWTVxMlk?oc=5"
+      },
+      {
+        "title": "シカゴ日経平均先物 大取終値比 695円高 （12月16日）(株探ニュース) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:43",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT1p5Q1dYUUNqV3ZLWXBpemFKeVFjeHd6MkJLWXR3ME5hWG9XUExCZUF1YTA1N01KYmNPNmdmMVVjalhfZS01S29DTzRlUGxNWS0zU2JHWk9aMEFEa3pScjBMMUFWTzExNXVRZ1BLZnFNbU04YXhmNEFmSjF2MXJrX0xPcEk2aEE?oc=5"
+      },
+      {
+        "title": "シカゴ日経平均先物 大取終値比 695円高 （12月16日） - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-17 07:42",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4c19VTl9XeGhEa0J3V0t6RjJTYzRiSHJxbzhWdlRCZmk5anJKbUlIVUpXQXNrT25jX2xETV9jdmxsNkFZVVI1ZDhEcHhMbnhFMVhaVDROR0ZWS2RUdy1NRg?oc=5"
+      },
+      {
         "title": "日経平均株価、米のAI・半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "source": "日本経済新聞",
         "published_jst": "2026-12-17 07:30",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbUUzcUItUkQxeDR1ZWt1UEZCaTgzb1EwV1lfVGZJcG9GYTFlNHhaV25jY1JOQlgxOG9ZQXdnTU15eFpBN0dTNjRuQ3hoOTAteXhiMVd3TUhVelF6S0QxZzllSTJKdVlVWVJHUA?oc=5"
-      },
-      {
-        "title": "〔株式・今日の見通し〕反発＝米半導体株高を好感（17日）(時事通信) - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 07:13",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2VfLXBNaVJJcVZLdHZvQ1VrRUhCNExOS3hEeWdKVlJxaHFGMGVibWxhZjFwWG5palJCdmp1cTZXQmEyRkdnNkQ1UUxRdlZpNHltVTh6eDBveGFDRVpKaTFHUGw3WVpjeUN4REZTZVB6UmdYM1lkRWRnSGh0XzM2MlNUTVJpd1k?oc=5"
-      },
-      {
-        "title": "日経225先物テクニカルポイント（17日夜間取引終了時点） - 株探",
-        "source": "株探",
-        "published_jst": "2026-12-17 07:10",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrWTZIZTJZVWppTWFrcDJVQTB2Vml5ZmxGV09UdzJGSGNaQkkxU1phWm5Jb29ZdzhqUGhINWFnZkFjR1JDVlNKMkQySmxwME5lU0FPVGhzSXV5a3pEU1NNM2x3?oc=5"
-      },
-      {
-        "title": "日経225先物：17日夜間取引終値＝690円高、5万8850円 - 株探",
-        "source": "株探",
-        "published_jst": "2026-12-17 06:03",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiTUVrSjljT1FsTDk5SmI4NWFnZW5IbS1CcFlTaHh2ZnQ0NlIzZ0JmRzhDeFdiNExKN0hSbHNTemhFRlByRTFSa1FDU0JmWWdDSnprNWtWdVVrcURRTnNTcEZB?oc=5"
-      },
-      {
-        "title": "ＩＮＰＥＸ[1605]の株価・株主優待など。 - 日本経済新聞",
-        "source": "日本経済新聞",
-        "published_jst": "2026-12-17 05:19",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZmhBN3p2cW9CSVgtVmJHOHdOMGlFbkZEeUdDWndBYzVPeThZNzYwbjdTTHg0aHo5RlpFeG45bDJKMTI2bVVqZGJ6eWlQYWlXaGlHWXpnQXp6UQ?oc=5"
-      },
-      {
-        "title": "NYダウの指数情報・推移 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 04:51",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RX1F0c3NoRW1WOGhKVzFzd0tzWTlBS0NtMVZFbUUyZm14Z1Y5VWhzMjctd201Y2RMTFhBSGx0Rmdqc0ZFY1R2VzZUUG9PVjdUaXc?oc=5"
-      },
-      {
-        "title": "27年の投資戦略 テーマはAI関連株の持ち直し、資産・業種分散も手 - 日本経済新聞",
-        "source": "日本経済新聞",
-        "published_jst": "2026-12-17 04:00",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TWDVnZ3JyWUczLVdOSDdqNUZNYzVaMmVCOGs0V0U5bGVaOUpZRmk4VlFhczVqaG1vWmQtSWJLdEZnaTRsRkhaUV9SZjR0anMwYXFZQkNoTXU2NVRTeC1vMUYxeWhOMmN1SVYxSQ?oc=5"
-      },
-      {
-        "title": "(NEXT FUNDS)日経平均高配当株50指数連動型ETF【1489】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 03:12",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QSENxNlJuMUI2TzlkUldaZ3JEc1Y4Vk9Zb2RPb1FNZnJQaXR4OFc3SVhRYS1FWDBHTFlidkhfd3YzVl9RZklERWhvajJfaVViQ3c?oc=5"
       }
     ],
     "us_market": [
+      {
+        "title": "１７日の株式相場見通し＝反発か、米ハイテク株高受け買い戻し - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-17 08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ09iV2tNZDZjN3ZCUHRyblZyeGVaNXZ3ZFlPMV9aZ1hveEd0UWtlLWFULUFnZHNuczYzVUxRTE45QTYtVWFRZWptQWEzLWxhWkFLcWRWc2hYR2JKZjJ4Yw?oc=5"
+      },
+      {
+        "title": "【米国株式】ＮＹダウ２０２ドル高で６日ぶり反発、半導体株急伸、マイクロンが大型提携 - https://kabu-ir.com/",
+        "source": "https://kabu-ir.com/",
+        "published_jst": "2026-12-17 07:50",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOcEk2Tmw0VDBZZFFUSGoxTzNOTE1vcGM5YnhlWXUyVEZmclBtbGJ6QkJTTTJUeVp2NUJRSXJoWDUxU1JVN196VVJ5cUtwVjNMaC1LOQ?oc=5"
+      },
+      {
+        "title": "米国株式市場、ＮＹダウ６日ぶり反発、ＳＯＸは急騰(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:47",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkxXVW16VnFwTFdmY04wM0R1Qk1fN2g0bktTQ0pvMHVzTDF6QVNsbnhmdDg2cE5ERnFnbm9naEFWTEdaTnp4R2VUWkd4dmVaQzE4ZXZEZURfOGxXSG1Dd0ltOHJBWUdOTi0wNm5BdDNpbW9kMkJVeHFfUzhIM0NkSV9sMm12QVk?oc=5"
+      },
       {
         "title": "NYマーケットダイジェスト・16日 株高・金利上昇・ドル高・ユーロ安（2）｜FX・為替ニュース - ザイFX！",
         "source": "ザイFX！",
@@ -3263,25 +3770,19 @@
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mbGNfS25qREhCNWgzWFBXai1IWXlGaTdjaTdWakRPUWdRTG04SlQyR2JwRXlPZ205bFJDbFFFV2lZamxDRml3NDctckJkVHdzQXhRNw?oc=5"
       },
       {
-        "title": "米国株相場、堅調 ダウ平均は329ドル高・ナスダックは1.63％高・SOX指数は5％超高 - TradingView",
-        "source": "TradingView",
-        "published_jst": "2026-12-17 03:53",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rQnB6bVVTOHBIMjlUcGdyWHNFVGtZZmhQd3FGdUxpOUhhTTBod2ozR0FHelhmNWsteUtCQ1FxZjBXVnliYXE4d0dwbDlGbXFiRUk4UVlGeUFKeFhyVkdZdGYwenZMWmR1OWtfR21tS04?oc=5"
-      },
-      {
         "title": "12/16 - ｄメニューニュース",
         "source": "ｄメニューニュース",
         "published_jst": "2026-12-16 08:55",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNTBQT3JPWEJROEMwa3BZdmpPWkFuaGVzdTRhRjFDdVFnYXdrVmNpUGt2eE55R3pzMDJuSTZkalQ2MG9YWGkzUUVBYWxsYThBclh0MnJLbFdKMjR5eU1QOHRVbHVEZ3ZsM09RNXZDc0tlcGJGOUw1RWFSTE5zMGdoOXRsM2tkdXVidDMycNIBjAFBVV95cUxPNTBQT3JPWEJROEMwa3BZdmpPWkFuaGVzdTRhRjFDdVFnYXdrVmNpUGt2eE55R3pzMDJuSTZkalQ2MG9YWGkzUUVBYWxsYThBclh0MnJLbFdKMjR5eU1QOHRVbHVEZ3ZsM09RNXZDc0tlcGJGOUw1RWFSTE5zMGdoOXRsM2tkdXVidDMycA?oc=5"
-      },
-      {
-        "title": "米国株式市場、ＮＹダウ５日続落、エヌビディアも軟調(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-16 07:46",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk4ekxrYS01OVZZeDl3clZQc01hYnpYTWRQS1lyT2tVNW9pWFFmQ0w2aDBtenU3R1VZWE4tNkdrbjhGeHZIM3NoYUQ2UThkVlFQbzdiUXloQlVBaW8tNzRSN2xodUYwTm1paDRLdGNYRkVhVEZfZjdhWldsV19GV2k2dHhqLXc?oc=5"
       }
     ],
     "economic_indicators": [
+      {
+        "title": "FX実践解説、ドル全面高「ドル円、山頂は近い？」（2026年12月16日） - 外為どっとコム",
+        "source": "外為どっとコム",
+        "published_jst": "2026-12-16 20:00",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YM3BiakNmTEZNVjRObV9McnEwcDVIT09MTG84eUJJdnFXSUVxQ3owa1JsQjZTQWdKN0Z0bmhvMzR0TUZrbHE3cnZXOS1rQjVMWWdicnA0b01DVWxBODFBT1AwWQ?oc=5"
+      },
       {
         "title": "ドル円、162円台の上値試すか 米小売売上高控え東京市場は様子見 - BigGo ファイナンス",
         "source": "BigGo ファイナンス",
@@ -3302,6 +3803,12 @@
       }
     ],
     "boj_fed": [
+      {
+        "title": "〔外為・今日の材料〕ドル円、もみ合いか＝日銀会合の結果公表控え様子見（17日）(時事通信) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 08:08",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTFxVTlRdjZxVzZ1bWpqWHY3OWkxNEt2Nm55RWQzUmN4T2F0Z3dOT2xKSE4xd25JY3VBeDc1Qk10bU5Ea2k5ajFJYVZrRnNoRHgxOUJlM3FoejdPcV94QXcxS0FBTlhLTE9BMFVlektJRzlQWnpETks1cDF3UmM2OEtOQ2p1dTA?oc=5"
+      },
       {
         "title": "日銀が金融政策決定会合 利上げを最終判断の見通し - NHKニュース",
         "source": "NHKニュース",
@@ -3327,6 +3834,12 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGRUV1hBTmZuWEprYk04Q09kMDVFOEY5TThsX0wwakpBVzVlMHRuLW94bERENDlLcUloaE52LU1tdVd6WjhCa0pfR0tHeFpQVFdDYjBZamx4UDJSamxZdndtNHh1YWRoOVJUTEZNZ0FQYjlrLUJhOXJfdEZIdFpub1J6c1RUOEk?oc=5"
       },
       {
+        "title": "NY為替見通し＝ドル円、複数指標とFRB副議長の講演を確認 日銀会合控え底堅さ続くか - ザイFX！",
+        "source": "ザイFX！",
+        "published_jst": "2026-12-16 19:36",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92R0s2RnlvUlIyejhZbS12djhrMzVUdVF3c0JqX0ZPejBTRjRuNGhDVlJFazI1cnBRZS0tZXJteUE5cURwOGNRWWtzRzdDUGp5eGc?oc=5"
+      },
+      {
         "title": "【日銀】 金融政策決定会合12月利上げへ 着地は2％？ カギはアメリカ？｜SPECIALコンテンツ - テレ東BIZ",
         "source": "テレ東BIZ",
         "published_jst": "2026-12-16 19:30",
@@ -3337,18 +3850,6 @@
         "source": "Howl.Link",
         "published_jst": "2026-12-16 19:21",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Vemx2VERING1DUjRDeTRqdlFwUHhBSWozbnlrWmJqcUUzRjlpWklRYXFzTHl5QUFRMEJv?oc=5"
-      },
-      {
-        "title": "日経平均続落、５万８０００円台維持 日銀会合控え商い低調もＰＥＲ１４倍台に割安感 - BigGo ファイナンス",
-        "source": "BigGo ファイナンス",
-        "published_jst": "2026-12-16 16:55",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yWmx4UFVSZExGUy1DZnZKR2RxMXpZTHFBWldINTRhS29jN2dQdDRGWTJpZlFIaVRmaVg1N0ZrWndYM3QtQ1BlOEJrNlM4MmxJbTl5U3B1bWpCYTlMTldfdW9EemNrS1pJbWt1a09BTHI4WnpL?oc=5"
-      },
-      {
-        "title": "12月の日銀金融政策決定会合で利上げは確実か？スケジュールなど関連情報まとめ【2026年12月】 - QUICK Money World",
-        "source": "QUICK Money World",
-        "published_jst": "2026-12-16 16:30",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRZkxDdnpFSFpfWTRkYmZUUU1vMFhmU2hkWF94S19Ec1JZWTlEU00xMzRRUTNBR0hpTnJNT0lMcWJRcGhSSllNYi1VVHVTZ2VYb0VDYVZn?oc=5"
       }
     ],
     "analyst_moves": [
@@ -3371,12 +3872,6 @@
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kaS1jbHBtdXpybHdJcGNKYlo4MUhvWndqWVBaOUZWNG5ySE43LVNqYWV6aldaQ3o0d0pqcm5lb3U3YXc0dHlHSy1nODVIazNPdFFlRDluSlZ3SVJ2Z05rNWlwV2NObWg2TkZKSUd3?oc=5"
       },
       {
-        "title": "オッペンハイマー、Ichor Holdingsを「マーケットパフォーム」から「アウトパフォーム」に格上げ、目標株価を80ドルから50ドルに引き下げ - TradingView",
-        "source": "TradingView",
-        "published_jst": "2026-12-17 02:26",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIX3RlTnBPaWFyWll4Wkl3YjA2OTkyOVU1dTRFMzhKQWx2TC1XWlF1XzVSQ1dyXzE1TWxFZXIxZVljQkRXZDU4N01GVlhCRTJSc2pEbjBSaG5tMElvVTFJLVFjWjBiOVlPMXZ2MkZR?oc=5"
-      },
-      {
         "title": "トゥルーイスト、Western Midstreamの投資判断「買い」を据え置き、目標株価を55ドルから48ドルに引き下げ - TradingView",
         "source": "TradingView",
         "published_jst": "2026-12-17 02:06",
@@ -3389,16 +3884,22 @@
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BVkRVNWpMTzZveUZBemdhUm9mdnU0Q0NPcFQtMkRWWWJDeFlKcElRSlBRN1BXVUFDdVZMZTZkZnQ3MExudG5ENFNSWWU2VW40RlA4bk5MTkw1NUVySVlSWXdacjlyUzlOWEx4dzVNb2RyV2hz?oc=5"
       },
       {
-        "title": "トゥルーイスト、Targa Resourcesの投資判断「買い」を据え置き、目標株価を361ドルから360ドルに引き下げ - TradingView",
+        "title": "トゥルーイスト、Viper Energyの投資判断「買い」を据え置き、目標株価を54ドルから52ドルに引き下げ - TradingView",
         "source": "TradingView",
-        "published_jst": "2026-12-17 02:04",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51NmVQQWlMWXoyWHA2NHo3WnNRVTJMaF9KeHlYVHRuLW9GcFJOQ3A5d0tncEZsVWVhMHBmMUtaOFFMV3Q3QUN4c2lCVFNfcDRIb0FzWVh2YVRiSkx4bU9UNEpGRXlQWnR3ajRzSQ?oc=5"
+        "published_jst": "2026-12-17 02:05",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoYzlOUUdkelFHdVU5R3JIcjY4cFJlcEI0YkNWRlJKbm9Tb0V2QzRsWVAxWXJySTVEUTFyelhTTmd4VjZXVGxXZjc5ZzdlZEpoTUpZdmVCMlRidDZTeW56cTB6cXNPcmFEc2diREhR?oc=5"
       },
       {
         "title": "トゥルーイスト、U.S. Bancorpの投資判断「買い」を据え置き、目標株価を67ドルから68ドルに引き上げ - TradingView",
         "source": "TradingView",
         "published_jst": "2026-12-17 02:04",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTc0tMRnJXM0IxRHdhdWxBRWNwRU9WRWJjbFZyWmFrUlpBQmN3SGtwN1E4ejc3MzZHb0FoY2JxLUFJLUhfeHpBV2hGVEZrcVR5dUpGNkxXMkp4MHJxQTJvbHBsRWpRdXRQbFByN1ln?oc=5"
+      },
+      {
+        "title": "トゥルーイスト、Targa Resourcesの投資判断「買い」を据え置き、目標株価を361ドルから360ドルに引き下げ - TradingView",
+        "source": "TradingView",
+        "published_jst": "2026-12-17 02:04",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3V294R0NKclNjajFSc0gxc1VxYWp0MUt6YzB3SExsQjlNb2VfWDdiOFFGMEFXYjNuS01SUTlsdDdpVnBuYXNCRFI0RlpKN2lBZnNsa1BLeFJnQjUyeVFCX19XTW1fS0xXSS1xVTBR?oc=5"
       }
     ],
     "semiconductor_ai": [
@@ -3415,10 +3916,22 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUdtcWZCdzFyaHlUeC1PdldfbTNQMnRSeHpFOVZpREpRTXNGQUtRcXIyRmZveFdTTU1pSE1YNS1hbzZrczg1ZFN2UnlnT2VkeW9pU25hX2c0Wjc4YXgtZjQyTGxVVU1oWENGT0hwYjNVQmNXY2FzQ3BtR1luMlZ1eVVjVmZfaG540gGcAUFVX3lxTE9QVzV5Rjluc3NDdENIdW9VSHNLZnpjWUN2WmlzLTIyRUdhalZ5Si1idFhqdFdOb19yaE1qSEUzWlpNZ3Y4QV8wdFBpczhPdDRmNUhJaFhwa1lLT21INjl1dFRDYkFQdS13ajVrekhaLWlWbHNjUExNTExyblduQ21nZTFXMWhqMUQzanVxaGl0aktWS2poV2FPUFQteQ?oc=5"
       },
       {
+        "title": "インデックスファンドSOX指数(米国上場半導体株式)【02313239】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:40",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mbGNfS25qREhCNWgzWFBXai1IWXlGaTdjaTdWakRPUWdRTG04SlQyR2JwRXlPZ205bFJDbFFFV2lZamxDRml3NDctckJkVHdzQXhRNw?oc=5"
+      },
+      {
         "title": "マイクロンとアップルの85億ドル契約が半導体株を急騰させる、S&P500は1.22%上昇 - BigGo ファイナンス",
         "source": "BigGo ファイナンス",
         "published_jst": "2026-12-17 05:25",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QY3VGWklqNUFIbTE2eGIzc2dCS0J1X2NmTnRHbzB3Ty1ETTNwTmhjYXNjWm9sNzBBcUYweXpMRW51cGROcjBTTjFtbU84eE1sa1JLWGdESXUteTlQaWdiUy14NWIybFE3U3Q0aGc0TE1RRWYz?oc=5"
+      },
+      {
+        "title": "iFreeNEXT 全世界半導体株インデックス【04312257】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:21",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Wc05hSlNBMkFlTFdsZkZNUC1pWGRCa0hBelc0UkhtcU81TzZZc1gwYjZXX0p3Q25hZjZjWWxPenlZRU9ZRjdObTFVRHBLT3gzV1VvMA?oc=5"
       },
       {
         "title": "台湾積体電路製造股分有限公司【TSM】：株価・株式情報 - Yahoo!ファイナンス",
@@ -3437,18 +3950,6 @@
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-17 03:21",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SWDhWeFZTSnJ6OGtuMDZkcHphazFuSkV2X2hOWDRYV1VVNDl6RzlwNThtSVF0Wm9Zc2FOcGRTN1Z3UEJLVXRXSEdtclhCZk42Vmc?oc=5"
-      },
-      {
-        "title": "Barclays Sees 18% Upside in Caterpillar, and the Reason Has Little to Do With Data Centers - TIKR.com",
-        "source": "TIKR.com",
-        "published_jst": "2026-12-17 03:11",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2R2V3ZLTS00WlpMSzVTWEFpYU03bHZRTVB6aWtYN1hZeFo2Q3hFdDB2M0QtVEw4R0JIbDJDTFBqMWdvc25jS0tHZE5kaEpqLS02eFh6VlZodWRBVHNRSzg5UG4xdG0tYWowMXNEWmxIMWxWQk1TYnhITnh3TDdWSFNyTVh3N3g0elBxeGhnNk5BdGRLSklkR0wxWHJKci1HeGJRMWRnTG84Z1lEckpkeXlWV2RsQlpZ?oc=5"
-      },
-      {
-        "title": "上場インデックスファンド日経半導体株【213A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 02:51",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oMktqQW01NHFYNTF4R1VCTUc5TUs2N2p3dndTTVQ5cmRaMmVielNUNFZvSTZHbWNHM1lWX2tqQ3NZSGVKU2RONWdMWUxXNzd2enc?oc=5"
       }
     ],
     "nonferrous_wire": [
@@ -3457,6 +3958,12 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "published_jst": "2026-12-17 06:03",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GVG4tWEJybE84SkxwUi1GZjdtY1IzcFo3aHVLdTJUS2FBb09XNWhBTnV5eng2ZFZSTzJUYXBuejhSdw?oc=5"
+      },
+      {
+        "title": "日本の固定無線アクセス市場見通し2026 - pando.life",
+        "source": "pando.life",
+        "published_jst": "2026-12-17 05:32",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVTV83dFFZY0JWd015M2E0dTlzTlBCYlZrOHpaZDNRX2k3VWJnaVJjdFNmTlBRdUJsQnVyOXNFOTBWRnpDd2Y3eGd3?oc=5"
       },
       {
         "title": "日本の防衛用慣性航法システム市場の最新動向 - pando.life",
@@ -3493,20 +4000,14 @@
         "source": "note",
         "published_jst": "2026-12-16 13:30",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iakpKMG9fUFJpQkdhNTJNNzl4RFhIS1dzMTdyTi1IajNpMDBwXzhCcGM1VWlpTUFFMkQzWkdGaWkyY1Zod2pCdVMxOEsyb3l4bUYyM2Z1aw?oc=5"
-      },
-      {
-        "title": "日本のニオブ酸リチウム変調器需要と主な用途 - pando.life",
-        "source": "pando.life",
-        "published_jst": "2026-12-16 13:07",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Kd09tUnpnRS04NG1NTHdLZTUzQm9VTFJHcE9TOVg2NFV0SkNvSEhiN3RSTkJmZkRmNlFjeVJPUUlHVWwxN2NvM2x3?oc=5"
       }
     ],
     "us_earnings": [
       {
-        "title": "日経平均株価、米のAI・半導体株高が追い風（先読み株式相場） - 日本経済新聞",
-        "source": "日本経済新聞",
-        "published_jst": "2026-12-17 07:30",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbUUzcUItUkQxeDR1ZWt1UEZCaTgzb1EwV1lfVGZJcG9GYTFlNHhaV25jY1JOQlgxOG9ZQXdnTU15eFpBN0dTNjRuQ3hoOTAteXhiMVd3TUhVelF6S0QxZzllSTJKdVlVWVJHUA?oc=5"
+        "title": "株価指数先物【寄り前】 25日線を射程に入れた押し目拾いのロング対応 - 株探",
+        "source": "株探",
+        "published_jst": "2026-12-17 07:53",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01TlJlaFBTN1FBeXktbUY5emRRQ25iS3ZjTHctMmg1NHRzLWN0YmYtOFlpdG4wMVlQd1AxNDgtNDdOWm1NcldPRUVfcjBTYU5fUzZpUGpPeHRVeWV5eHppSw?oc=5"
       },
       {
         "title": "楽天・米国成長株式・プレミアム・インカム・ファンド(毎月決算型)【9I311258】：基準価格・投資信託情報 - Yahoo!ファイナンス",
@@ -3519,6 +4020,18 @@
         "source": "日本経済新聞",
         "published_jst": "2026-12-17 06:18",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNRDV3T2FGa21zWnF4a1Q1a0x4bmhuNDM0elI2b3hNWEZUaHJDcGF2UE5vUWZEUnRsN2p2REFpWlh0S3llWkFKLVpVWjdhQnQzQTNYY0dfd0pjYWE0UktwRW84TFBCTGhkdldJSQ?oc=5"
+      },
+      {
+        "title": "フィデリティ･米国株式ファンドDコース(分配重視型･為替ヘッジなし)【32315185】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:40",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2UDZ1QjZ4bTBDbE5tRzBTcEpJVktPdWtXV3M1RWNDRXJhd2JRQnRoUXFWbXNwUUdjMWV2NjNCaE50RkRRT2hCN29jdjNyanJZQ0E5Qg?oc=5"
+      },
+      {
+        "title": "マイクロン・テクノロジー【MU】：株価・株式情報 - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 05:26",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BWGZRaUxVc1QtTUlxSzBRTXVrVlFPSlBBUEx6QVJSZG9nOXd2c3ktRHh4SjVtd2NESGRoT2JyX1IyQTRtZ3kzRVEybkg?oc=5"
       },
       {
         "title": "(株)スリー・ディー・マトリックス【7777】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -3537,68 +4050,56 @@
         "source": "Yahoo!ファイナンス",
         "published_jst": "2026-12-17 04:49",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGNXR3V0ZSZ3pxX0cyLUlrRUVPV0w2bEpCQUUzWXM4ck5xYVhOY1QwaW9sMHhpSVBqRUVoMmtTd05NMm9pT2hZZTZpZlZ2dms?oc=5"
-      },
-      {
-        "title": "アライアンス･バーンスタイン･米国成長株投信Dコース毎月決算型(為替ヘッジなし)予想分配金提示型の基準価額・投資信託情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 04:45",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zckZSdHVvbExXV2xBc3Qtdk51MGlVVU9UNHZWeVRPMnRTNFJ6RTlfMjByUlZ6UEc4WGhvVURYd2RIRW5Oa0hXeXVMd0xETDdqamdPZw?oc=5"
-      },
-      {
-        "title": "テスラ【TSLA】：株価・株式情報 - Yahoo!ファイナンス",
-        "source": "Yahoo!ファイナンス",
-        "published_jst": "2026-12-17 04:34",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vR2owRXJLX1dwYUtHY05wNjVKVmVrTHNXdm5yRGJ0NHJzSzZTaEgxWFo0WmNBOWUxV2tXcHljUWlYaG92bll2YUNIQzJlVE0?oc=5"
       }
     ],
     "forex_rates": [
       {
-        "title": "朝のドル円は１６２．１０円台での推移＝東京為替 - みんかぶ",
-        "source": "みんかぶ",
-        "published_jst": "2026-12-17 07:24",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fYl9VQWRRMWhmTFRqeWt2SWctdFZKZWFBOUN4TDNFSm5LZ0Qtdzg0MnFIYlU3Yzczd3lXRkp3cThta2o0WFFFVA?oc=5"
+        "title": "〔外為・今日の材料〕ドル円、もみ合いか＝日銀会合の結果公表控え様子見（17日）(時事通信) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 08:08",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTFxVTlRdjZxVzZ1bWpqWHY3OWkxNEt2Nm55RWQzUmN4T2F0Z3dOT2xKSE4xd25JY3VBeDc1Qk10bU5Ea2k5ajFJYVZrRnNoRHgxOUJlM3FoejdPcV94QXcxS0FBTlhLTE9BMFVlektJRzlQWnpETks1cDF3UmM2OEtOQ2p1dTA?oc=5"
       },
       {
-        "title": "１６日の為替市場の四本値（ドル円・ユーロドル・ユーロ円） - みんかぶ FX/為替",
+        "title": "東京外国為替市場概況・8時 ドル円、小高い(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 08:07",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0Y1azV5U2JCdU5jeV9TQXRxLWdQSUFkV2c5N2hBV1dDbVB5bHNiWW5rTXQ3VHF3TVpGSlRtbENaRk9VcTNnOTl6ZWNUbi1Hc203Z0RCSUZFWkdqWDdDWEdqbVFLZjVsUUZTSWcyOVkxOUhKZ3NKYlkzSlhQZmpyN09GVWVyS00?oc=5"
+      },
+      {
+        "title": "東京市場 ピボット分析（クロス円） - みんかぶ FX/為替",
         "source": "みんかぶ FX/為替",
-        "published_jst": "2026-12-17 07:10",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56VG5sYWNxVThxZmdfWXB4SXNvMVNGWm0yQlBDSktwUExseG13STk2RWlkcVJXak1wVXE5cnVHOUdiTDVwQVl4cw?oc=5"
+        "published_jst": "2026-12-17 08:02",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mU2MwVTkwalVQYTdfcXRVWUJjeHM5eDVLTlFJcW9PMHdRc1BHSk03VElZSElXSnhORUpIS0hCVHl6NGRuT2VvMw?oc=5"
       },
       {
-        "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「米1月利上げ観測で底堅い地合い、BOE・ECBの政策発表と米指標ラッシュが焦点」2026年12月17日 - 外為どっとコム",
+        "title": "東京為替見通し＝ドル円、162円の攻防に注目(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 08:00",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDA1OGdHWlZBWW9td0xGZy1Sa2JzTmY1ZDdNV2V2UnlPcEktOW5Za25GSzlieXJBcGZXRlY4a1dZS0tNVW5Bc3FGMmNidW5SLWpfSGFWQU1CTllaTG9vYkhYU1JrZGNybHlINXI1Nm5RaFJ1V05JeEVDS0NFQy1naGFucmtSS2M?oc=5"
+      },
+      {
+        "title": "ドル/円見通し(為替/FX ニュース )：米長期金利の上昇で7月30日以来の高値、0.34円上昇(2026年12月17日) - OANDA証券",
+        "source": "OANDA証券",
+        "published_jst": "2026-12-17 07:57",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KZXZLelpSSkpUZ3dFdnZYb21yRXlEU283dnFoM0dJQ3pJRzJETjBaNWx0dTd3OVFaUnNtMnlfWjJGdXpUVjBKdkczbElWNl9TSlRZdzRwYUtkX05jd2RHNlNmZW9zY0hhcEVPZUlUaVBHbXVoYUNWYURB?oc=5"
+      },
+      {
+        "title": "１７日の東京外国為替市場見通し＝ドル・円、１６２円台前半を中心に底堅い展開か(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "source": "Yahoo!ファイナンス",
+        "published_jst": "2026-12-17 07:51",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMVNCNXNGQmVzd3hpSjVBOXdVZDc4THVwZy01XzhId3ZBOFgxUFR4MXNFYWlEVXY4TlRRWVdVRC1Ic0VyX0Z5RjlMNFI1T01wREJSbU11ci1Iek1DblozRzREMzE3Si1EUXotN1FhSWlWbjljNm5EY2VzM0tzSThKeHRuVGxSN0E?oc=5"
+      },
+      {
+        "title": "ドル円午前の為替予想、163円視野 2026/12/17 - 外為どっとコム",
         "source": "外為どっとコム",
-        "published_jst": "2026-12-17 07:08",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OeEJkc3ZVUmlYYU1GYmRRYWE5TnZjRTVyTHQ5MlBfdWJodTdENFFNSnc4eWxyM2pqai00YzNnMTBNS2hlYlFFanhTYU5KemFvUndmVl9XXzJHdDl0MXN0THpwTQ?oc=5"
-      },
-      {
-        "title": "【きょう発売】三菱自動車、新型『パジェロ』発売 619.3万円から795万800円＜価格&グレード一覧＞ - オリコンニュース",
-        "source": "オリコンニュース",
-        "published_jst": "2026-12-17 06:45",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fY2hxV296Z3ctd0I5Q1lqSUdNM01vdFNUMzRDLUJZQllJYnQybk9FZGZXNjNVTDNxRHZJN2pCeGlJR0VyLUpub1BIamFMSlE?oc=5"
+        "published_jst": "2026-12-17 07:49",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EblpjRXo4WDZab0QxMzJyRWlpX0dRanhOVnFxMUkyWDZfc09hR0Z5ODdXQW4wWmRWcGR6X21vTGkta3JISE9LTEJadG1hUFpEQ25tNVpacXVPOVdadUhmaW9NVQ?oc=5"
       },
       {
         "title": "本日もドル高が優勢 ドル円は１６２円台に再び上昇＝ＮＹ為替概況 - みんかぶ FX/為替",
         "source": "みんかぶ FX/為替",
-        "published_jst": "2026-12-17 06:35",
+        "published_jst": "2026-12-17 07:49",
         "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11eUFaTFdCUUYxQ3Q3dExBOVFqZktucEJxeXg5emlUcjcyTkJrNUJpdVhPTEgwRkxWcFpyNnphcVFwdGpNU0ZSaw?oc=5"
-      },
-      {
-        "title": "ドル円、１６２円台前半での本日高値圏での推移＝ＮＹ為替 - みんかぶ FX/為替",
-        "source": "みんかぶ FX/為替",
-        "published_jst": "2026-12-17 05:42",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TcFBUWlhKY2d2VDFaN3QyMVpfMTB2NGJqNlMzQ19fSm1xNlpMMTNHR2JFUDQtN3duaHV4RlZpaFJhd3JuXzk3eg?oc=5"
-      },
-      {
-        "title": "【テクニカル】乖離ランク＝ドル円以外はマイナスに - 外為どっとコム",
-        "source": "外為どっとコム",
-        "published_jst": "2026-12-17 04:44",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWdjNHSkloY2RnSjJ1N0RpaGRJald1WE1JTWhydHctbEFjUml1cjZFUUlCSWtBZmw4U09fc28ySEJ4a01OdmFzTXNka2N1SVZQUVpSSTdJN1NYTTVOYkNJUlpwOA?oc=5"
-      },
-      {
-        "title": "NY外為：ドル高値探る、米長期金利上昇 - ｄメニューニュース",
-        "source": "ｄメニューニュース",
-        "published_jst": "2026-12-17 04:22",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdFZqM0RlS0RleDlxczlpT3FQeUc2R2FwV05CU19oNmc2MDBDUXhUMXh2akd0UjVoa3ZLdkNHNW5vb0pxMWZWdmtTOEd0MzU2UE5pUHV4blkwVmhOTldpdW5hY1FCQ1BXdmw5Uk1hb0Y0WUpyeko5RThfSHdYSmJMV1JXSDVDUm_SAYwBQVVfeXFMUC1Qc1laYWlRNFZ0UksybnR3RVNJcHhZWENTTHE4cTdud2VoN2kwSldldTdlQ1JHWDBTd0Jxd1dTQmdqZGNuS2dpZk9fTDJiWk9PQ01VLTJMek9USEd3LW1Qc0x0UzI3N0FXaEFOWFZmUnhOSXRBQkhfNTRBSU1YWXgwcnliTFVNQmZPV0k?oc=5"
       }
     ],
     "nhk_economy": [
@@ -3708,12 +4209,12 @@
       "未定 | 南ア・SACCI景況感指数 11月 | -6.6pips | --- | --- | ---",
       "00:00 | アメリカ・中古住宅販売成約指数 11月 [前月比] | -3.6pips | -4.7% | 0.4% | ---",
       "00:00 | アメリカ・中古住宅販売成約指数 11月 [前年比] | -3.6pips | -17.1% | -8.0% | ---",
-      "未定 | 日本・日銀政策金利 12月 | -31.8pips | 1.25% | 1.50% | ---",
       "06:45 | NZ・貿易収支 11月 | -3.1pips | -27.72億NZドル | --- | ---",
       "08:30 | 日本・消費者物価指数 11月 [前年比] | -3.5pips | 2.3% | 2.6% | ---",
       "08:30 | 日本・消費者物価指数 11月 [生鮮食料品除くコア・前年比] | -3.5pips | 2.2% | 2.6% | ---",
       "09:00 | NZ・ANZ企業信頼感 12月 | +6.2pips | 57.0 | --- | ---",
       "09:01 | 英国・GfK消費者信頼感調査 12月 | +6.1pips | -22.0 | -21.0 | ---",
+      "未定 | 日本・日銀政策金利 12月 | -31.8pips | 1.25% | 1.50% | ---",
       "16:00 | ドイツ・生産者物価指数 11月 [前月比] | -4.7pips | 1.4% | -0.2% | ---",
       "16:00 | ドイツ・生産者物価指数 11月 [前年比] | -4.7pips | 8.1% | 8.0% | ---",
       "16:00 | ドイツ・GfK消費者信頼感調査 01月 [Gfk消費者信頼感] | -3.7pips | -30.2 | -29.9 | ---",
@@ -3826,6 +4327,24 @@
         "text": "2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結)\n2026年11月13日\n上場会社名 株式会社 三菱ＵＦＪフィナンシャル・グループ 上場取引所 東・名\nコード番号 8306 URL https://www.mufg.jp/\n代表者 (役職名) 代表執行役社長 (氏名) 半沢 淳一\n問合せ先責任者 (役職名) 財務企画部主計室 室長 (氏名) 高橋 昌久 (TEL)050-3613-1179\n半期報告書提出予定日 2026年11月30日 配当支払開始予定日 2026年12月7日\n特定取引勘定設置の有無 ： 有\n決算補足説明資料作成の有無 ： 有\n決算説明会開催の有無 ： 有 （機関投資家・アナリスト向け）\n(百万円未満切捨て)\n１．2027年3月期第2四半期（中間期）の連結業績（2026年4月1日～2026年9月30日）\n（１）連結経営成績 (％表示は、対前年中間期増減率)\n親会社株主に帰属する\n経常収益 経常利益\n中間純利益\n百万円 ％ 百万円 ％ 百万円 ％\n2027年3月期中間期 7,995,095 16.0 2,260,957 29.4 1,630,897 26.1\n2026年3月期中間期 6,893,775 0.5 1,746,675 △0.6 1,292,955 2.8\n(注)包括利益 2027年3月期中間期 1,245,132百万円( 10.9 ％) 2026年3月期中間期 1,123,012百万円(△15.0％)\n１株当たり 潜在株式調整後\n中間純利益 １株当たり中間純利益\n円 銭 円 銭\n2027年3月期中間期 144.73 144.40\n2026年3月期中間期 113.07 112.77\n（２）連結財政状態\n総資産 純資産 自己資本比率\n百万円 百万円 ％\n2027年3月期中間期 425,775,404 24,273,237 5.4\n2026年3月期 431,731,548 23,744,152 5.2\n(参考) 自己資本 2027年3月期中間期 22,800,812百万円 2026年3月期 22,273,941百万円\n(注) 「自己資本比率」は、(期末純資産の部合計－期末新株予約権－期末非支配株主持分)を期末資産の部合計で除して算出しております。\n２．配当の状況\n年間配当金\n第１四半期末 第２四半期末 第３四半期末 期末 合計\n円 銭 円 銭 円 銭 円 銭 円 銭\n2026年3月期 ― 35.00 ― 51.00 86.00\n2027年3月期 ― 48.00\n2027年3月期(予想) ― 52.00 100.00\n(注) 直近に公表されている配当予想からの修正の有無 ：有\n３．2027年3月期の連結業績目標（2026年4月1日～2027年3月31日）\n2027年3月期の「親会社株主に帰属する当期純利益」は28,000億円を目標としております。(2026年5月15日公表の目標値から変更しております。)\n(当社グループは、銀行業、信託銀行業、証券業、クレジットカード・貸金業等の金融サービス業を展開しておりますが、これらの業務には、経済情勢、\n相場環境等に起因するさまざまな不確実性が存在するため、業績予想に代えて、親会社株主に帰属する当期純利益の目標値を記載しております。)\n※ 注記事項\n（１）当中間期における連結範囲の重要な変更 ： 無\n（２）会計方針の変更・会計上の見積りの変更・修正再表示\n① 会計基準等の改正に伴う会計方針の変更 ： 無\n② ①以外の会計方針の変更 ： 無\n③ 会計上の見積りの変更 ： 無\n④ 修正再表示 ： 無\n（３）発行済株式数（普通株式）\n① 期末発行済株式数（自己株式を含む) 2027年3月期中間期 11,867,710,920株 2026年3月期 11,867,710,920株\n② 期末自己株式数 2027年3月期中間期 609,166,329株 2026年3月期 580,104,991株\n③ 期中平均株式数（中間期） 2027年3月期中間期 11,268,223,988株 2026年3月期中間期 11,435,439,515株\n※第2四半期（中間期)決算短信は公認会計士又は監査法人の中間監査の対象外です\n※業績予想の適切な利用に関する説明、 その他特記事項\n本資料には、当社又は当社グループの業績、財政状態その他経営全般に関する予想、見通し、目標、計画等の将来に関する記述が含まれて\nいます。かかる記述は、現時点における予測、認識、評価等を基礎として記載されています。また、将来の予想、見通し、目標、計画等を策定\nするためには、一定の前提（仮定）を使用しています。これらの記述ないし前提（仮定）は、その性質上、将来その通りに実現するという保証\nはなく、客観的には不正確であったり、実際の結果と大きく乖離する可能性があります。そのような事態の原因となりうる不確実性やリスクの要因\nは多数あります。その内、現時点において想定しうる主な事項については、決算短信、有価証券報告書、ディスクロージャー誌、Annual Report\nをはじめとした当社の公表済みの各種資料の最新のものをご参照ください。\n(株)三菱UFJフィナンシャル・グループ(8306) 2027年3月期 第2四半期決算短信\n【添付資料】\n○添付資料の目次\n１．中間連結財務諸表及び主な注記 ……………………………………………………………………2\n（１）中間連結貸借対照表 ……………………………………………………………………………2\n（２）中間連結損益計算書及び中間連結包括利益計算書 …………………………………………4\n（３）中間連結株主資本等変動計算書 ………………………………………………………………6\n（４）継続企業の前提に関する注記 …………………………………………………………………8\n（５）追加情報 …………………………………………………………………………………………8\n(補足説明資料)\n2027年3月期 第2四半期(中間期)決算説明資料\n※ 当社は、以下のとおり、決算説明ネットコンファレンス及び機関投資家・アナリスト向け説明会を\n開催する予定です。これら説明会の模様はインターネットで聴くことができます。\n・ 2026年11月13日（金）・・・・・・決算説明ネットコンファレンス\n・ 2026年11月17日（火）・・・・・・機関投資家・アナリスト向け説明会\n1\n(株)三菱UFJフィナンシャル・グループ(8306) 2027年3月期 第2四半期決算短信\n１．中間連結財務諸表及び主な注記\n（１）中間連結貸借対照表\n(単位：百万円)\n前連結会計年度 当中間連結会計期間\n(2026年3月31日) (2026年9月30日)\n資産の部\n現金預け金 90,045,500 76,261,629\nコールローン及び買入手形 1,570,196 1,800,819\n買現先勘定 16,375,722 16,451,067\n債券貸借取引支払保証金 5,486,014 5,378,053\n買入金銭債権 7,560,410 8,026,104\n特定取引資産 39,995,337 48,635,150\n金銭の信託 1,159,280 1,192,815\n有価証券 85,714,795 80,137,914\n貸出金 133,799,490 133,960,700\n外国為替 2,248,944 2,427,534\nその他資産 28,407,448 31,063,128\n有形固定資産 1,417,304 1,431,473\n無形固定資産 1,955,987 1,995,271\n退職給付に係る資産 2,646,314 2,740,619\n繰延税金資産 147,478 210,158\n支払承諾見返 14,431,269 15,222,320\n貸倒引当金 △1,229,947 △1,159,357\n資産の部合計 431,731,548 425,775,404\n負債の部\n預金 239,439,246 233,363,665\n譲渡性預金 17,601,483 17,023,070\nコールマネー及び売渡手形 5,307,704 5,027,229\n売現先勘定 39,146,995 32,936,796\n債券貸借取引受入担保金 1,197,233 1,625,168\nコマーシャル・ペーパー 3,421,893 2,819,389\n特定取引負債 32,038,719 37,699,544\n借用金 9,359,997 6,123,518\n外国為替 2,715,051 2,291,304\n短期社債 1,217,464 754,485\n社債 15,790,570 17,302,986\n信託勘定借 2,903,438 3,082,100\nその他負債 22,285,686 25,160,290\n賞与引当金 293,548 202,278\n役員賞与引当金 3,978 2,921\n株式給付引当金 14,287 14,787\n退職給付に係る負債 107,274 106,521\n役員退職慰労引当金 1,548 884\nポイント引当金 8,877 10,554\n偶発損失引当金 144,184 120,136\n特別法上の引当金 6,179 7,164\n繰延税金負債 466,990 521,712\n再評価に係る繰延税金負債 83,769 83,333\n支払承諾 14,431,269 15,222,320\n負債の部合計 407,987,396 401,502,166\n2"
       }
     ],
+    "9519": [
+      {
+        "time": "2026-11-11 15:45:00",
+        "title": "2027年3月期第2四半期（中間期）決算短信〔IFRS〕（連結）",
+        "url": "https://www.release.tdnet.info/inbs/140120261110571861.pdf",
+        "older_than_14d": true,
+        "text": "2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）\n2026年11月11日\n上 場 会 社 名 株式会社レノバ 上場取引所 東\nコ ー ド 番 号 9519 URL https://www.renovainc.com/\n代 表 者 (役職名) 代表取締役社長CEO (氏名) 木南陽介\n問合せ先責任者 (役職名) 取締役執行役員CFO (氏名) 山口和志 (TEL)03-3516-6263\n半期報告書提出予定日 2026年11月11日 配当支払開始予定日 －\n決算補足説明資料作成の有無 ：有\n決算説明会開催の有無 ：有 ( 機関投資家及びアナリスト向け )\n(百万円未満四捨五入)\n1．2027年3月期第2四半期（中間期）の連結業績（2026年4月1日～2026年9月30日）\n（1）連結経営成績(累計) (％表示は、対前年中間期増減率)\n親会社の所有者\n売上収益 EBITDA※ 営業利益 税引前利益 に帰属する\n中間利益\n百万円 ％ 百万円 ％ 百万円 ％ 百万円 ％ 百万円 ％\n2027年3月期中間期 45,200 11.3 17,708 13.9 6,192 26.7 4,773 6.0 2,960 △10.9\n2026年3月期中間期 40,609 20.5 15,540 34.8 4,888 127.1 4,503 － 3,323 －\n(注)包括利益 2027年3月期中間期 △3,367百万円(－%) 2026年3月期中間期 7,052百万円(－%)\n基本的1株当たり 希薄化後1株当たり\n中間利益 中間利益\n円 銭 円 銭\n2027年3月期中間期 32.73 32.72\n2026年3月期中間期 36.74 36.71\n※EBITDA （売上収益－燃料費－外注費－人件費＋持分法による投資損益＋その他の収益・費用）\nEBITDAは、Non-GAAP指標です。\n燃料費は、要約中間損益計算書における燃料費より、下記の影響額を調整しています。なお、前中間連結会計期間\nにおける調整額は△2,032百万円、当中間連結会計期間における調整額は△2,414百万円です。\n・当社が企業結合したバイオマス発電事業が保有する為替予約について、企業結合時点の包括利益累計額が消去さ\nれた影響\n（2）連結財政状態\n親会社の所有者に 親会社所有者 1株当たり親会社\n資産合計 資本合計\n帰属する持分 帰属持分比率 所有者帰属持分\n百万円 百万円 百万円 ％ 円 銭\n2027年3月期中間期 587,844 181,954 122,402 20.8 1,352.48\n2026年3月期 611,464 185,879 122,850 20.1 1,359.04\n2．配当の状況\n年間配当金\n第1四半期末 第2四半期末 第3四半期末 期末 合計\n円 銭 円 銭 円 銭 円 銭 円 銭\n2026年3月期 － 0.00 － 0.00 0.00\n2027年3月期 － 0.00\n2027年3月期(予想) － 0.00 0.00\n(注)直近に公表されている配当予想からの修正の有無 ：無\n3．2027年3月期の連結業績予想（2026年4月1日～2027年3月31日）\n(％表示は、対前期増減率)\n親会社の所有者に 基本的1株当たり\n売上収益 EBITDA 営業利益\n帰属する当期利益 当期利益\n百万円 ％ 百万円 ％ 百万円 ％ 百万円 ％ 円 銭\n通期 95,700 9.2 33,800 10.7 11,300 36.5 3,400 2.8 37.61\n(注)直近に公表されている業績予想からの修正の有無 ：無\n※ 注記事項\n（1）当中間期における連結範囲の重要な変更 ： 無\n新規 －社（社名） － 、除外 －社（社名） －\n（2）会計方針の変更・会計上の見積りの変更\n① IFRSにより要求される会計方針の変更 ： 無\n② ①以外の会計方針の変更 ： 無\n③ 会計上の見積りの変更 ： 無\n（3）発行済株式数（普通株式）\n① 期末発行済株式数(自己株式を含む) 2027年3月期中間期 91,297,300株 2026年3月期 91,252,300株\n② 期末自己株式数 2027年3月期中間期 795,700株 2026年3月期 857,300株\n③ 期中平均株式数(中間期) 2027年3月期中間期 90,422,119株 2026年3月期中間期 90,428,916株\n※ 第2四半期（中間期）決算短信は公認会計士又は監査法人のレビューの対象外です\n※ 業績予想の適切な利用に関する説明、その他特記事項\n（将来に関する記述等についてのご注意）\n本資料に記載されている業績見通し等の将来に関する記述は、当社が現在入手している情報及び合理\n的であると判断する一定の前提に基づいており、その達成を当社として約束する趣旨のものではありま\nせん。また、実際の業績等は様々な要因により大きく異なる可能性があります。業績予想の前提となる\n条件及び予想のご利用にあたっての注意事項等については、添付資料10ページ「1．当中間決算に関す\nる定性的情報(3) 連結業績予想などの将来予測情報に関する説明」をご覧ください。\n株式会社レノバ(9519) 2027年3月期 第2四半期（中間期）決算短信\n○添付資料の目次\n1．当中間決算に関する定性的情報…………………………………………………………………………………２\n（1）経営成績に関する説明………………………………………………………………………………………２\n（2）財政状態に関する説明………………………………………………………………………………………８\n（3）連結業績予想などの将来予測情報に関する説明…………………………………………………………10\n2．要約中間連結財務諸表及び主な注記……………………………………………………………………………11\n（1）要約中間連結財政状態計算書………………………………………………………………………………11\n（2）要約中間連結損益計算書及び要約中間連結包括利益計算書……………………………………………13\n要約中間連結損益計算書 ………………………………………………………………………………………13\n要約中間連結包括利益計算書 …………………………………………………………………………………14\n（3）要約中間連結持分変動計算書………………………………………………………………………………15\n（4）要約中間連結キャッシュ・フロー計算書…………………………………………………………………16\n（5）要約中間連結財務諸表に関する注記事項…………………………………………………………………17\n（継続企業の前提に関する注記） ……………………………………………………………………………17\n（セグメント情報） ……………………………………………………………………………………………17\n（重要な後発事象） ……………………………………………………………………………………………18\n1\n株式会社レノバ(9519) 2027年3月期 第2四半期（中間期）決算短信\n1．当中間決算に関する定性的情報\n（1）経営成績に関する説明\n再生可能エネルギーの導入は世界的なエネルギー政策の潮流です。加えて地政学リスクの増大を背景とした\nエネルギー安全保障への意識の高まりにより、化石燃料から再生可能エネルギーへのエネルギーシフトはより\n一層加速する見通しです。近年のCOP（国連気候変動枠組条約締約国会議）においても、世界全体の再生可能エ\nネルギー及び蓄電池の大幅な拡大が継続して誓約されるなど、脱炭素化に向けた動きが活発化しています。一\n方で、米国においては、2025年1月の政権交代に伴い、自国内のエネルギー安全保障を最優先した化石燃料の増\n産や、前政権が進めた再生可能エネルギー導入推進に向けた政策の見直しを行うなどの動向も見られていま\nす。\n日本国内においては、日本政府が2025年2月に閣議決定した「第7次エネルギー基本計画」において、2040年\n度の総発電電力量に占める再生可能エネルギー比率を40～50%程度まで高める目標を設定するなど、再生可能エ\nネルギーの導入に向けた動きが加速しています。足元では、AIの急速な普及に伴うデータセンターや半導体工\n場の新増設を背景に、将来的な電力需要の増大が見込まれています。また、ホルムズ海峡等を始めとする地政\n学リスクの高まりを受け、エネルギー安全保障の観点からエネルギー自給率の重要度が増しています。現在、\n日本国内のエネルギー自給率は16.4％と他のOECD諸国と比べて極めて低い水準にあり、一次エネルギーの約8割\nを海外からの化石燃料に依存することによる国富の流出が大きな課題となっています。こうした中、CO2を排出\nせず、有事に左右されないエネルギーの自立化と国富流出の抑止に資する純国産エネルギーとして、再生可能\nエネルギーの導入拡大は一層重要性を増しています。現状、日本の自給率の約7割（12.2%）を支えているのが\n再生可能エネルギーです。\n国内の市場・制度環境としては、固定価格買取制度（FIT制度）や2022年度から導入されたFeed in Premium\n制度（FIP制度）による買い取りが継続する中、RE100に賛同する企業等を中心に、電力需要家が発電事業者と\n直接電力契約を締結するコーポレートPPAの実例も増加しています。さらに、長期脱炭素電源オークションの開\n始や需給調整市場での取引開始、GX実行会議の下で改定された「分野別投資戦略」において、2030年の系統用\n蓄電池の導入目標（累計14.1～23.8GWh）が設定されるなど、政府による各種支援制度の整備が進められていま\nす。加えて、国際的な温室効果ガス排出量算定基準であるGHGプロトコルの改定議論が進んでいます。市場では\n詳細ルールの確定を待つ姿勢があるものの、発電と消費の時間的・物理的な一致等が厳格化される方向にある\nことから、中長期的にはベースロード電源であるバイオマス発電や蓄電池併設型の再生可能エネルギーの重要\n性が一層高まると予想されます。また足元では、一部の不適切な開発事例を背景とした大規模太陽光発電に対\nする制度の見直し実施や、重要インフラの安全性を担保するサイバーセキュリティ認証（JC-STAR等）の確保と\nいった規制の導入が行われています。一方で、系統用蓄電池の領域において事業実現確度の高い案件を優先的\nに導入するための新制度の適用など、事業開発の適正化と導入促進に向けた政策も進められています。この一\n連の動きは、国内インフラとしてより適切で安全な開発を促進し、市場の健全化に寄与するものです。加えて、\n2026年9月には、脱炭素電源が豊富な地域にデータセンターや工場等の電力需要を集積させる「GX戦略地域」の\n第1弾として計18地域が認定されるなど、再生可能エネルギーの立地地域における新たな電力需要の創出を後押\nしする制度も動き始めています。これらの政府の支援姿勢の継続、電力需要家のニーズの高まり、及び市場の\n健全化により、国内再生可能エネルギー及び系統用蓄電池市場はより一層拡大していく見通しです。\n当中間連結会計期間における当社グループの「再生可能エネルギー発電等事業」においては、市場販売型蓄\n電事業である安来蓄電所（出力2MW/容量6.5MWh）が2026年4月に運転を開始、小規模・分散型太陽光発電所も順\n次運転を開始しました。なお、軽米西ソーラー発電所（出力48.0MW）は、受変電設備における不具合を確認し\nたため、2026年4月22日から運転を停止し、補修工事を進めておりましたが、当該補修工事が予定通り完了し、\n2026年7月1日に通常操業を再開しました。本停止の影響は当期の連結業績予想に織り込み済みです。また、徳\n島津田バイオマス発電所は、高圧タービンに接続する蒸気加減弁の損傷により2026年7月8日から運転を停止し\nていましたが、部品補修を経て、2026年7月25日に運転を再開しており、停止日数は期初見込んでいた計画外停\n止日数の範囲内であるため、今期の連結業績予想への影響はありません。\nなお、当中間連結会計期間においては、日照不足の影響により太陽光発電所の発電量が計画を下回ったもの\nの、バイオマス発電所が順調に稼働したこと等により、全体の発電量は概ね計画通りに推移し、当社の連結業\n績に対する影響は軽微です。\n「開発・運営事業」においては、引き続き、国内外の新たな発電所・蓄電所の建設及び開発が進捗していま\n2"
+      }
+    ],
+    "7261": [
+      {
+        "time": "2026-11-09 13:30:00",
+        "title": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
+        "url": "https://www.release.tdnet.info/inbs/140120261105565555.pdf",
+        "older_than_14d": true,
+        "text": "2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)\n2026年11月９日\n上 場 会 社 名 マツダ株式会社 上場取引所 東\nコ ー ド 番 号 7261 URL https://www.mazda.com/ja/\n代 表 者 (役職名) 代表取締役社長 (氏名) 毛籠 勝弘\n問合せ先責任者 (役職名) 財務本部経理部長 (氏名) 渡部 啓治 (TEL)082-282-1111\n半期報告書提出予定日 2026年11月12日 配当支払開始予定日 2026年12月４日\n決算補足説明資料作成の有無 ：有\n決算説明会開催の有無 ：有 (証券アナリスト・機関投資家・メディア向け)\n(百万円未満四捨五入)\n１．2027年３月期第２四半期（中間期）の連結業績（2026年４月１日～2026年９月30日）\n（１）連結経営成績(累計) (％表示は、対前年中間期増減率)\n親会社株主に帰属\n売上高 営業利益 経常利益\nする中間純利益\n百万円 ％ 百万円 ％ 百万円 ％ 百万円 ％\n2027年３月期中間期 2,688,128 20.1 59,124 － 72,835 － 44,225 －\n2026年３月期中間期 2,238,463 △6.5 △53,879 － △21,294 － △45,284 －\n(注) 包括利益 2027年３月期中間期 27,418百万円( －％) 2026年３月期中間期 △32,510百万円( －％)\n潜在株式調整後\n１株当たり\n１株当たり\n中間純利益\n中間純利益\n円 銭 円 銭\n2027年３月期中間期 70.10 70.06\n2026年３月期中間期 △71.82 －\n（２）連結財政状態\n総資産 純資産 自己資本比率\n百万円 百万円 ％\n2027年３月期中間期 4,388,478 1,933,591 43.6\n2026年３月期 4,479,493 1,924,950 42.5\n(参考) 自己資本 2027年３月期中間期 1,914,007百万円 2026年３月期 1,905,559百万円\n２．配当の状況\n年間配当金\n第１四半期末 第２四半期末 第３四半期末 期末 合計\n円 銭 円 銭 円 銭 円 銭 円 銭\n2026年３月期 － 25.00 － 30.00 55.00\n2027年３月期 － 25.00\n2027年３月期(予想) － 30.00 55.00\n(注) 直近に公表されている配当予想からの修正の有無 ： 無\n３．2027年３月期の連結業績予想（2026年４月１日～2027年３月31日）\n(％表示は、対前期増減率)\n親会社株主に帰属 １株当たり\n売上高 営業利益 経常利益\nする当期純利益 当期純利益\n百万円 ％ 百万円 ％ 百万円 ％ 百万円 ％ 円 銭\n通期 5,500,000 11.8 150,000 190.8 160,000 21.4 90,000 156.5 142.61\n(注) 直近に公表されている業績予想からの修正の有無 ： 有\n※ 注記事項\n（１）当中間期における連結範囲の重要な変更 ： 無\n新規 －社（社名） 、除外 －社（社名）\n（２）中間連結財務諸表の作成に特有の会計処理の適用 ： 無\n（３）会計方針の変更・会計上の見積りの変更・修正再表示\n① 会計基準等の改正に伴う会計方針の変更 ： 無\n② ①以外の会計方針の変更 ： 無\n③ 会計上の見積りの変更 ： 有\n④ 修正再表示 ： 無\n(注)詳細は、第２四半期（中間期）決算短信（添付資料）10ページ「2.中間連結財務諸表及び主な注記(4)中間連結財務諸表\nに関する注記事項」をご参照ください。\n（４）発行済株式数（普通株式）\n① 期末発行済株式数（自己株式を含む) 2027年３月期中間期 631,803,979株 2026年３月期 631,803,979株\n② 期末自己株式数 2027年３月期中間期 727,341株 2026年３月期 1,024,049株\n③ 期中平均株式数（中間期） 2027年３月期中間期 630,880,262株 2026年３月期中間期 630,494,195株\n※ 第２四半期（中間期）決算短信は公認会計士又は監査法人のレビューの対象外です\n※ 業績予想の適切な利用に関する説明、その他特記事項\n本資料に記載されている業績見通し等の将来に関する記述は、当社が現在入手している情報及び合理的であると判断する\n一定の前提に基づいており、その達成を当社として約束する趣旨のものではありません。また、実際の業績等は様々な要\n因により大きく異なる可能性があります。\n業績予想の前提となる条件等につきましては、第２四半期（中間期）決算短信（添付資料）3ページ「1.経営成績等の概\n況(3)連結業績予想などの将来予測情報に関する説明」をご参照ください。\nマツダ㈱(7261) 2027年３月期 第２四半期（中間期）決算短信\n添付資料の目次\n１．経営成績等の概況 …………………………………………………………………………２\n（１）当中間連結会計期間の経営成績の概況 ………………………………………………２\n（２）当中間連結会計期間の財政状態及びキャッシュ・フローの概況 …………………２\n（３）連結業績予想などの将来予測情報に関する説明 ……………………………………３\n２．中間連結財務諸表及び主な注記 …………………………………………………………４\n（１）中間連結貸借対照表 ……………………………………………………………………４\n（２）中間連結損益計算書及び中間連結包括利益計算書 …………………………………６\n中間連結損益計算書 ……………………………………………………………………６\n中間連結包括利益計算書 ………………………………………………………………７\n（３）中間連結キャッシュ・フロー計算書 …………………………………………………８\n（４）中間連結財務諸表に関する注記事項 …………………………………………………10\n(継続企業の前提に関する注記) …………………………………………………………10\n(株主資本の金額に著しい変動があった場合の注記) …………………………………10\n(表示方法の変更) …………………………………………………………………………10\n(会計上の見積りの変更) …………………………………………………………………10\n(セグメント情報等) ………………………………………………………………………11\n(重要な後発事象) …………………………………………………………………………11\n※ 参考資料 2027年３月期 第２四半期（中間期） 決算参考資料（連結）\n－ 1 －\nマツダ㈱(7261) 2027年３月期 第２四半期（中間期）決算短信\n１．経営成績等の概況\n（１）当中間連結会計期間の経営成績の概況\n[グローバル販売]\n当中間連結会計期間のグローバル販売台数は、前年同期比1.2％増の617千台となりました。\n（単位：千台）\n2026年３月期 2027年３月期 前年同期比\n中間期 中間期 増減 増減率\n日 本 68 72 +4 +6.1%\n北 米 306 312 +5 +1.7%\n欧 州 74 85 +12 +16.1%\n中 国 32 34 +2 +6.3%\nその他 129 113 △16 △12.3%\n計 609 617 +8 +1.2%\n＜内訳＞\n米 国 209 216 +6 +3.1%\n[経営成績]\n当中間連結会計期間における連結業績は、売上高は2兆6,881億円(前年同期比4,496億円増、20.1％増)、営業利益\nは591億円(前年同期は539億円の損失)、経常利益は728億円(前年同期は213億円の損失)となりました。親会社株主に\n帰属する中間純利益は、税金費用199億円等により、442億円(前年同期は453億円の損失)となりました。\n営業利益（前年同期比1,130億円増）の主な増減要因は、次のとおりです。\n台数・構成 +699億円\n為替 +721億円\n原材料・物流費等 △613億円\nコスト改善 +337億円\n成長投資・基盤強化 △171億円\n固定費他 +157億円\n計 +1,130億円\n（２）当中間連結会計期間の財政状態及びキャッシュ・フローの概況\n[資産、負債及び純資産]\n当中間連結会計期間末の総資産は、前連結会計年度末より910億円減少の4兆3,885億円となり、負債合計は、前連\n結会計年度末より997億円減少の2兆4,549億円となりました。\n純資産は、親会社株主に帰属する中間純利益442億円等により、前連結会計年度末より86億円増加の1兆9,336億円\nとなりました。自己資本比率は、前連結会計年度末より1.1ポイント増加の43.6％(劣後特約付ローンの資本性考慮後\n44.4％)となりました。\n[キャッシュ・フロー]\n当中間連結会計期間末において、現金及び現金同等物は、前連結会計年度末より873億円減少の1兆2,058億円とな\nり、有利子負債は424億円減少の8,077億円となりました。この結果、3,981億円のネット・キャッシュ・ポジション\nとなりました。\n当中間連結会計期間における各キャッシュ・フローの状況は次のとおりです。\n営業活動によるキャッシュ・フロー\n営業活動によるキャッシュ・フローは、税金等調整前中間純利益646億円の計上や売上債権の減少等があった一\n方、棚卸資産が増加したことなどにより、408億円の増加(前年同期は1,979億円の減少)となりました。\n－ 2 －"
+      }
+    ],
     "3436": [
       {
         "time": "2026-11-12 17:40:00",
@@ -3872,6 +4391,9 @@
         ],
         "7267": [
           "20261215 | 7267 | 本田技研工業（株） | 東証 | 678700 | 3.8 | 0.05"
+        ],
+        "5408": [
+          "20261215 | 5408 | （株）中山製鋼所 | 東証 | 0 | 1 | *****"
         ]
       }
     },
@@ -3915,6 +4437,7 @@
     "6723 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261028557610.pdf",
     "7011 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261102562991.pdf",
     "7011 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261102562996.pdf",
+    "5408 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261105564967.pdf",
     "8136 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261106567050.pdf",
     "9501 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261028558667.pdf",
     "6752 filing pdf: 404 Client Error: Not Found for url: https://www.release.tdnet.info/inbs/140120261030560586.pdf",
