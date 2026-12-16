@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-16 12:06",
+  "updated_at_jst": "2026-12-16 12:23",
   "stocks": {
     "5803": {
       "date": "2026-12-16",
@@ -11,46 +11,6 @@
       "prev_close": 2248.0,
       "source_list": "watch"
     },
-    "5801": {
-      "date": "2026-12-16",
-      "close": 1932.5,
-      "open": 1935.0,
-      "high": 1967.5,
-      "low": 1881.0,
-      "volume": 20522600.0,
-      "prev_close": 1975.0,
-      "source_list": "watch"
-    },
-    "5408": {
-      "date": "2026-12-16",
-      "close": 489.0,
-      "open": 493.0,
-      "high": 493.0,
-      "low": 487.0,
-      "volume": 73600.0,
-      "prev_close": 494.0,
-      "source_list": "watch"
-    },
-    "9519": {
-      "date": "2026-12-16",
-      "close": 617.0,
-      "open": 631.0,
-      "high": 633.0,
-      "low": 609.0,
-      "volume": 968200.0,
-      "prev_close": 635.0,
-      "source_list": "watch"
-    },
-    "7261": {
-      "date": "2026-12-16",
-      "close": 998.5,
-      "open": 1016.0,
-      "high": 1020.5,
-      "low": 995.3,
-      "volume": 4658300.0,
-      "prev_close": 1036.0,
-      "source_list": "watch"
-    },
     "9009": {
       "date": "2026-12-16",
       "close": 1571.5,
@@ -59,6 +19,16 @@
       "low": 1562.5,
       "volume": 321000.0,
       "prev_close": 1586.0,
+      "source_list": "watch"
+    },
+    "5801": {
+      "date": "2026-12-16",
+      "close": 1932.5,
+      "open": 1935.0,
+      "high": 1967.5,
+      "low": 1881.0,
+      "volume": 20522600.0,
+      "prev_close": 1975.0,
       "source_list": "watch"
     },
     "5802": {
@@ -306,7 +276,7 @@
       "date": "2026-12-16",
       "close": 161.91,
       "open": 161.76,
-      "high": 161.93,
+      "high": 161.96,
       "low": 161.68,
       "volume": 0.0,
       "prev_close": 161.76
@@ -340,65 +310,65 @@
     },
     "nikkei_futures": {
       "date": "2026-12-15",
-      "close": 57965.0,
+      "close": 58250.0,
       "open": 57855.0,
-      "high": 58035.0,
+      "high": 58280.0,
       "low": 56915.0,
-      "volume": 4229.0,
+      "volume": 4781.0,
       "prev_close": 57590.0
     },
     "asia_shanghai": {
       "date": "2026-12-16",
-      "close": 3623.19,
+      "close": 3628.41,
       "open": 3608.43,
-      "high": 3626.05,
+      "high": 3631.31,
       "low": 3606.47,
-      "volume": 3776949416.0,
+      "volume": 1927943720.0,
       "prev_close": 3632.58
     },
     "asia_hangseng": {
       "date": "2026-12-16",
-      "close": 21878.98,
+      "close": 21885.53,
       "open": 21807.98,
-      "high": 21882.57,
+      "high": 21903.04,
       "low": 21714.37,
       "volume": 0.0,
       "prev_close": 22332.37
     },
     "asia_kospi": {
       "date": "2026-12-16",
-      "close": 5007.22,
+      "close": 5027.19,
       "open": 4883.31,
-      "high": 5009.35,
+      "high": 5027.19,
       "low": 4862.12,
-      "volume": 119210.0,
+      "volume": 124634.0,
       "prev_close": 5131.24
     },
     "copper": {
       "date": "2026-12-15",
-      "close": 5.33,
+      "close": 5.36,
       "open": 5.32,
-      "high": 5.35,
+      "high": 5.37,
       "low": 5.27,
-      "volume": 4153.0,
+      "volume": 5133.0,
       "prev_close": 5.24
     },
     "wti": {
       "date": "2026-12-15",
-      "close": 76.65,
+      "close": 76.64,
       "open": 76.1,
       "high": 76.74,
       "low": 75.81,
-      "volume": 7368.0,
+      "volume": 7902.0,
       "prev_close": 77.52
     },
     "brent": {
       "date": "2026-12-15",
-      "close": 82.5,
+      "close": 82.51,
       "open": 81.96,
-      "high": 82.5,
+      "high": 82.53,
       "low": 81.68,
-      "volume": 1291.0,
+      "volume": 1321.0,
       "prev_close": 84.78
     },
     "topix_etf": {
@@ -782,20 +752,8 @@
     }
   ],
   "errors": [],
-  "hold_codes": [
-    "5803",
-    "5801",
-    "5408",
-    "9519",
-    "7261"
-  ],
-  "names": {
-    "5803": "フジクラ",
-    "5801": "古河電工",
-    "5408": "中山製鋼所",
-    "9519": "レノバ",
-    "7261": "マツダ"
-  },
+  "hold_codes": [],
+  "names": {},
   "daytrade_codes": [
     "3402",
     "2502",
