@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-19T07:12:00+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "約30年前の光ファイバで通信容量を5倍に、NTTが新たな光伝送技術を実証",
+          "summary": "NTTが既設DSFで75.6Tbps伝送を実証。既存光網の容量拡大技術で光通信業界関連。",
+          "published": "2026-12-18",
+          "source_name": "マイナビニュース TECH+",
+          "url": "https://news.mynavi.jp/techplus/article/20261218-5565434/",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "industry",
+          "headline": "日本の半導体関連産業で今後10年に4万人以上の人材需要",
+          "summary": "業界の人材減少を背景に、三井不動産が東北大と2027年に東京で研究・試作施設を設けると報じた。",
+          "published": "2026-12-17",
+          "source_name": "News On Japan（TBS報道を出典として掲載）",
+          "url": "https://newsonjapan.com/article/151766.php",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "株探（ルネサスの目標株価変更候補、本文・公開日を検証できず）: https://kabutan.jp/news/marketnews/?b=n202612150931"
+      ]
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "三菱重工業、強気継続・目標株価を5,000円に引下げ",
+          "summary": "日系大手証券が強気を維持し、目標株価を5,600円から5,000円へ引き下げ。",
+          "published": "2026-12-15",
+          "source_name": "Yahoo!ファイナンス（アイフィス株予報配信）",
+          "url": "https://finance.yahoo.co.jp/news/detail/407794aeed0da54fcfe4ecb765fbeea7407dc1cf",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "PPIHグループ商品が惣菜・べんとうグランプリ2027で全12品受賞",
+          "summary": "グループ商品12品が受賞。会社はグループ連携で2035年6月期の惣菜売上高2,000億円を目指す。",
+          "published": "2026-12-17",
+          "source_name": "河北新報オンライン（Digital PR Platform提供リリース）",
+          "url": "https://kahoku.news/release/dpr151242.html",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "法人向けデジタル金融サービス「BizMO」を2027年1月26日より開始",
+          "summary": "公式ニュース一覧は12月17日開始と記載。個人事業主向け等の申込・利用を支援する新サービス。",
+          "published": "2026-12-17",
+          "source_name": "三菱UFJフィナンシャル・グループ",
+          "url": "https://www.mufg.jp/pressrelease/2026/index.html",
+          "tone": "中立"
+        },
+        {
+          "type": "ir",
+          "headline": "MUFGトランジション白書2026を公表",
+          "summary": "公式ニュース一覧で12月15日公表を確認。本文PDFは取得できず、詳細の評価は行わない。",
+          "published": "2026-12-15",
+          "source_name": "三菱UFJフィナンシャル・グループ",
+          "url": "https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261215-001_ja.pdf",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "MUFG『BizMO』個別PDF（fetchで本文を抽出できず。公式一覧でタイトル・公開日を確認）: https://www.mufg.jp/pressrelease/2026/pdf/news-20261217-001_ja.pdf"
+      ]
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "当社子会社の業務改善計画の進捗および改善状況について",
+          "summary": "12月15日付で子会社の業務改善計画の進捗・改善状況を公表。発表ページで詳細PDFへのリンクを確認。",
+          "published": "2026-12-15",
+          "source_name": "東京海上ホールディングス",
+          "url": "https://www.tokiomarinehd.com/newsroom/release/",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": [
+        "対象期間内の候補情報について、公開日・URL・本文を確認できる項目を特定できず。"
+      ]
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "3社一体経営の新成長戦略、2029年度に調整後営業利益4,000億円以上を目標",
+          "summary": "2027年4月に3社を新セクター化し、2029年度に利益4,000億円以上・利益率10%以上を目指す。",
+          "published": "2026-12-15",
+          "source_name": "日本インタビュ新聞社・株式投資情報編集部（media-ir.com）",
+          "url": "https://www.media-ir.com/news/?p=191443",
+          "tone": "好材料"
+        },
+        {
+          "type": "industry",
+          "headline": "日本の半導体関連産業で今後10年に4万人以上の人材需要",
+          "summary": "業界の人材減少を背景に、三井不動産が東北大と2027年に東京で研究・試作施設を設けると報じた。",
+          "published": "2026-12-17",
+          "source_name": "News On Japan（TBS報道を出典として掲載）",
+          "url": "https://newsonjapan.com/article/151766.php",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日経平均、12月18日に6万円台を回復",
+      "summary": "日経平均は716.39円高の60,482.35円。米ハイテク株高が支援し、日銀は政策金利を1.5%へ引き上げた。",
+      "published": "2026-12-18",
+      "source_name": "News On Japan（記事内Source: CNBC）",
+      "url": "https://newsonjapan.com/article/151776.php"
+    },
+    {
+      "headline": "日経平均、12月17日に1,732円高",
+      "summary": "AI投資期待で半導体株が上昇し、日経平均は2.99%高の59,765.96円で終了。",
+      "published": "2026-12-17",
+      "source_name": "News On Japan",
+      "url": "https://newsonjapan.com/article/151764.php"
+    },
+    {
+      "headline": "日経平均、12月16日は小幅安",
+      "summary": "日経平均は165.10円安（0.28%）。一時の大幅安から持ち直し、ソフトバンクなどAI関連に買い。",
+      "published": "2026-12-16",
+      "source_name": "News On Japan",
+      "url": "https://newsonjapan.com/article/151753.php"
+    },
+    {
+      "headline": "日経平均、12月15日に485円安",
+      "summary": "AI・半導体株と銀行株の売りで、日経平均は485.35円安（0.83%）で終了。",
+      "published": "2026-12-15",
+      "source_name": "News On Japan",
+      "url": "https://newsonjapan.com/article/151740.php"
+    },
+    {
+      "headline": "米主要株価指数、12月17日に大幅反発",
+      "summary": "ダウは1,057.37ポイント高（2.21%）、S&P500は3.19%、NASDAQは4.14%上昇。半導体株が主導。",
+      "published": "2026-12-17",
+      "source_name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "headline": "NY連銀総裁、需要主導のインフレにより引き締め必要との見方",
+      "summary": "ウィリアムズ総裁はインフレ圧力が需要側へ移り、より制約的な政策が必要になり得ると発言。",
+      "published": "2026-12-18",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/feds-williams-says-demand-driven-inflation-calls-tighter-monetary-policy-cnbc-2026-12-18/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-21",
+      "event": "日銀「Statistics on Securities Financing Transactions in Japan (Nov.)」8:50 JST",
+      "source_name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "event": "FRB統計公表予定：H.10 Foreign Exchange Rates、Commercial Paper、H.15 Selected Interest Rates",
+      "source_name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "日銀当座預金残高（12月20日）10:00、コアCPI指標14:00 JSTほか",
+      "source_name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "FRB統計公表予定：H.6 Money Stock Measures 13:00 ET、Commercial Paper、H.15",
+      "source_name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "日銀、10月29–30日金融政策決定会合議事要旨 8:50 JST",
+      "source_name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "米GDP 2026年第3四半期3次推計・企業利益等、11月個人所得・支出（8:30 ET）",
+      "source_name": "U.S. Bureau of Economic Analysis",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "FRB統計公表予定：Commercial Paper、H.15",
+      "source_name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "日銀・植田総裁が経団連評議員会で講演（時刻未定）、日銀サービス価格指数11月分 8:50 JST",
+      "source_name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "米連邦政府休業日。FRBの当日予定統計は次の営業日（12月28日）公表予定",
+      "source_name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "日銀「Schedule for Releases of Statistical Data (From Jan. to Dec. 2027)」16:30 JST",
+      "source_name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "event": "米国クリスマス休場。FRBの日次・週次統計は12月28日公表予定",
+      "source_name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "errors": [
+    "対象期間の調査を複数の公式・報道ソースで実施したが、公開日・URL・本文を確認できた情報に限定したため、一部銘柄はitemsが空。空配列は該当情報が存在しないことを意味しない。",
+    "フジクラのデータセンター向け光製品受注・需要、業績予想修正、アナリスト評価について、期間内に検証できる資料を確認できず。11月の業績修正情報は対象期間外のため除外。",
+    "指定13銘柄の今後1週間の決算発表予定は、公式個社IRまたは取引所情報で確認できず掲載なし。JPX英語ページは日本語版参照の案内のみで個別日程を確認できなかった。",
+    "ルネサスのアナリスト候補は本文・公開日を検証できず、SUMCOは期間内の検証可能な候補を確認できず。MUFG BizMO個別PDFは本文を抽出できず、公式一覧ページ記載の情報に限定。",
+    "FRBの直近FOMC決定（12月9日）は指定期間外のためmarketには掲載せず。確認範囲では12月19日〜26日に日銀会合・FRBのFOMC決定予定なし。"
+  ]
+}
