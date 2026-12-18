@@ -296,6 +296,29 @@ def main() -> int:
                                    else "daytrade" if code in daytrade else "ranking")
             latest["stocks"][code] = info
 
+    # 一時的に取った銘柄（ランキングの銘柄・保有株・デイトレ監視など）の日足は、
+    # 最後の日付から14日間は日足だけ更新し続ける（latest.json には入れない）。
+    # 1万回シミュの答え合わせなどで、翌日以降の値が必要になるため（2026-12-18追加）。
+    done = set(codes + daytrade + picks)
+    cutoff = (now - timedelta(days=14)).strftime("%Y-%m-%d")
+    carry = []
+    for f in sorted(DAILY.glob("*.csv")):
+        code = f.stem
+        if code in done:
+            continue
+        try:
+            last_line = f.read_text(encoding="utf-8").strip().splitlines()[-1]
+            if last_line.split(",")[0] >= cutoff:
+                carry.append(code)
+        except Exception:  # noqa: BLE001
+            continue
+    for code in carry:
+        try:
+            save(fetch_stock(code), DAILY / f"{code}.csv")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{code}（続けて更新）: {e}")
+    latest["carry_codes"] = carry
+
     for name, symbol in MARKET_TICKERS.items():
         try:
             info = save(from_yahoo(symbol), MARKET / f"{name}.csv")
