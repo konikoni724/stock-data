@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-23T07:19:00+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {"code":"5803","name":"フジクラ","items":[],"fetch_failed":["IRニュース一覧は見出し以外の本文を取得できず。期間内の受注・需要、業績予想修正、アナリスト評価を公開日・URL付きで確認できず"]},
+    {"code":"5801","name":"古河電工","items":[
+      {"type":"news","headline":"古河電工、AI時代を支える新テレビCMを放映","summary":"AI時代のデータセンタと同社技術を描くCMを制作し、12月21日から放映・配信を開始。","published":"2026-12-21","source_name":"古河電気工業株式会社（公式ニュースリリース）","url":"https://www.furukawaelectric.com/release/2026/kei_20261221.html","tone":"中立"},
+      {"type":"news","headline":"古河電工参加の光格子時計開発が宇宙戦略基金に採択","summary":"古河電工など5機関の共同提案がJAXA基金に採択。狭線幅半導体レーザーモジュールを開発する。","published":"2026-12-22","source_name":"古河電気工業株式会社（公式ニュースリリース）","url":"https://www.furukawaelectric.com/release/2026/kenkai_20261222.html","tone":"好材料"}
+    ],"fetch_failed":[]},
+    {"code":"5802","name":"住友電工","items":[
+      {"type":"news","headline":"住友電工のHVDC海底ケーブル異常検知技術が国際賞を受賞","summary":"最大600kmを連続監視する異常検知技術が「Grid Innovation of the Year 2026」を受賞。","published":"2026-12-22","source_name":"住友電気工業株式会社（公式ニュース）","url":"https://sumitomoelectric.com/jp/press/2026/12/prs148","tone":"好材料"}
+    ],"fetch_failed":[]},
+    {"code":"5016","name":"JX金属","items":[
+      {"type":"analyst","headline":"JX金属、強気評価継続も目標株価を2,500円に引き下げ","summary":"日系中堅証券が強気（A）を継続し、目標株価を5,700円から2,500円へ引き下げた。","published":"2026-12-22","source_name":"IFIS株予報","url":"https://kabuyoho.ifis.co.jp/index.php?action=tp1&sa=consNewsDetail&nid=5016_20261222_rep_20261222_180006_15","tone":"悪材料"}
+    ],"fetch_failed":[]},
+    {"code":"6723","name":"ルネサスエレクトロニクス","items":[
+      {"type":"analyst","headline":"モルガンMUFGがルネサスをイコールウエイトに格下げ、目標株価を3200円に引き下げ","summary":"株主還元拡充が遠のくとの見方から、判断をOWからEWへ、目標株価を4900円から3200円へ下げた。","published":"2026-12-21","source_name":"Asset-Alive","url":"https://www.asset-alive.com/media/%E3%83%AB%E3%83%8D%E3%82%B5%E3%82%B9%E3%82%92%E6%A0%BC%E4%B8%8B%E3%81%92%E3%80%81%E7%9B%AE%E6%A8%99%E6%A0%AA%E4%BE%A14900%E5%86%86%E2%86%923200%E5%86%86%E3%80%803645%E5%84%84%E5%86%86%E8%B2%B7/","tone":"悪材料"},
+      {"type":"industry","headline":"半導体輸出規制法案を受け米半導体株が下落","summary":"米下院の輸出規制法案可決でAI投資懸念が再燃し、フィラデルフィア半導体株指数は4.6％下落した。","published":"2026-12-22","source_name":"ロイター","url":"https://www.reuters.com/jp/markets/world-indices/VJTHD4PU6FICNK2XJ4UWGNHJ4M-2026-12-22/","tone":"悪材料"}
+    ],"fetch_failed":[]},
+    {"code":"7011","name":"三菱重工業","items":[
+      {"type":"news","headline":"三菱重工が続伸、政府が初の防衛産業基盤戦略を決定","summary":"政府は装備品・部品の供給網75％国産化や輸出1兆円を掲げ、防衛予算拡充方針も意識された。","published":"2026-12-21","source_name":"みんかぶ（フィスコ配信）","url":"https://minkabu.jp/news/4689064","tone":"好材料"}
+    ],"fetch_failed":[]},
+    {"code":"7532","name":"パン・パシフィック・インターナショナルHD","items":[],"fetch_failed":[]},
+    {"code":"8306","name":"三菱UFJフィナンシャル・グループ","items":[
+      {"type":"industry","headline":"東証業種別ランキング：銀行業は小幅下落","summary":"12月22日の東証業種別で銀行業指数は前日比0.07%下落。","published":"2026-12-22","source_name":"FISCO（Investing.com掲載）","url":"https://jp.investing.com/news/forex-news/article-1796627","tone":"悪材料"}
+    ],"fetch_failed":["ダイヤモンド記事（会員限定）の本文は開かず除外：https://diamond.jp/articles/-/404896"]},
+    {"code":"8766","name":"東京海上ホールディングス","items":[
+      {"type":"industry","headline":"東証業種別ランキング：保険業は上昇","summary":"12月22日の東証業種別で保険業指数は前日比1.25%上昇。","published":"2026-12-22","source_name":"FISCO（Investing.com掲載）","url":"https://jp.investing.com/news/forex-news/article-1796627","tone":"好材料"}
+    ],"fetch_failed":[]},
+    {"code":"3436","name":"SUMCO","items":[],"fetch_failed":[]},
+    {"code":"6752","name":"パナソニックHD","items":[
+      {"type":"industry","headline":"東証業種別ランキング：電気機器は下落","summary":"12月22日の東証業種別で電気機器指数は前日比0.78%下落。","published":"2026-12-22","source_name":"FISCO（Investing.com掲載）","url":"https://jp.investing.com/news/forex-news/article-1796627","tone":"悪材料"}
+    ],"fetch_failed":[]},
+    {"code":"4755","name":"楽天グループ","items":[
+      {"type":"news","headline":"楽天、「楽天ポイント」利用時の消費行動に関する分析結果を発表","summary":"ポイントをまとめて使う際、楽天市場ではバッグ等、楽天トラベルでは高級宿や夕食付きプランを選ぶ比率が高い傾向。","published":"2026-12-22","source_name":"楽天グループ株式会社（公式プレスリリース）","url":"https://corp.rakuten.co.jp/news/press/2026/1222_01.html","tone":"中立"}
+    ],"fetch_failed":[]},
+    {"code":"5706","name":"三井金属","items":[
+      {"type":"industry","headline":"三井金属、電気亜鉛建値を655,000円/tに改定","summary":"12月22日付の電気亜鉛建値は655,000円/tで、前回改訂比4万5,000円上昇。","published":"2026-12-22","source_name":"三井金属株式会社（公式）","url":"https://www.mitsui-kinzoku.com/aen/","tone":"中立"},
+      {"type":"industry","headline":"東証業種別ランキング：非鉄金属が下落率トップ","summary":"12月22日の非鉄金属指数は前日比1.98%下落し、東証33業種で下落率トップ。","published":"2026-12-22","source_name":"FISCO（Investing.com掲載）","url":"https://jp.investing.com/news/forex-news/article-1796627","tone":"悪材料"}
+    ],"fetch_failed":[]}
+  ],
+  "market": [
+    {"headline":"日経平均は4日ぶり反落、半導体安が重荷もTOPIXは続伸","summary":"12月22日の日経平均は425円16銭安（0.69%）。半導体株が下げる一方、自動車などに買いが入りTOPIXは0.30%高。","published":"2026-12-22","source_name":"日本経済新聞（NQN）","url":"https://www.nikkei.com/article/DGXZQOFL225DC0S6A221C2000000/"},
+    {"headline":"米株は主力株買いで続伸、半導体輸出規制が上値を抑制","summary":"12月21日の米市場はダウが4日続伸、主要株価指数も堅調。対中半導体輸出規制強化法案の可決が上値を抑えた。","published":"2026-12-22","source_name":"株探（ストック・データバンク）","url":"https://s.kabutan.jp/news/n202612221180/"},
+    {"headline":"日銀会合後、ドル円は161円台半ばで方向感乏しい","summary":"日銀会合通過後で手掛かりに乏しく、ドル円は午後3時に161円台半ば。FRB追加利上げ観測がドルを支えた。","published":"2026-12-22","source_name":"ロイター","url":"https://www.reuters.com/jp/opinion/B4MEIED2CVI7ZPI6KGJSPPILXI-2026-12-22/"}
+  ],
+  "upcoming": [
+    {"date":"2026-12-23","event":"米国：2026年第3四半期GDP（3次推計）、産業別GDP・企業利益・州GDP/州個人所得（米東部時間8:30）","source_name":"米商務省 経済分析局（BEA）","url":"https://www.bea.gov/news/schedule/full"},
+    {"date":"2026-12-23","event":"米国：11月個人所得・支出（米東部時間8:30）","source_name":"米商務省 経済分析局（BEA）","url":"https://www.bea.gov/news/schedule/full"},
+    {"date":"2026-12-23","event":"日銀：2026年10月29・30日金融政策決定会合の議事要旨公表（8:50予定）","source_name":"日本銀行","url":"https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"},
+    {"date":"2026-12-28","event":"日銀：2026年12月17・18日金融政策決定会合の主な意見公表（8:50予定）","source_name":"日本銀行","url":"https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"},
+    {"date":"2026-12-28","event":"FRB：H.4.1（準備預金関連）・H.8（米商業銀行資産負債）統計リリース予定","source_name":"米連邦準備制度理事会（FRB）","url":"https://www.federalreserve.gov/newsevents/2026-december.htm"},
+    {"date":"2026-12-30","event":"FRB：2026年12月8〜9日FOMC会合議事要旨公表（米東部時間14:00）","source_name":"米連邦準備制度理事会（FRB）","url":"https://www.federalreserve.gov/newsevents/2026-december.htm"}
+  ],
+  "errors": ["実行時点（2026-12-23 07:19 JST）では当日公開分のニュース確認が限定的。対象期間は2026-12-20〜23とし、確認できた公開分のみ収録。対象13社の次回決算発表予定日は公式URLで確認できず空欄。"]
+}
