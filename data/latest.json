@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-23 18:07",
+  "updated_at_jst": "2026-12-23 23:21",
   "stocks": {
     "5803": {
       "date": "2026-12-23",
@@ -273,9 +273,9 @@
     },
     "usdjpy": {
       "date": "2026-12-23",
-      "close": 161.76,
+      "close": 161.83,
       "open": 161.59,
-      "high": 161.79,
+      "high": 161.88,
       "low": 161.5,
       "volume": 0.0,
       "prev_close": 161.69
@@ -290,13 +290,13 @@
       "prev_close": 10194.41
     },
     "us10y": {
-      "date": "2026-12-21",
-      "close": 5.01,
-      "open": 5.01,
+      "date": "2026-12-23",
+      "close": 5.03,
+      "open": 5.02,
       "high": 5.03,
-      "low": 5.0,
+      "low": 5.02,
       "volume": 0.0,
-      "prev_close": 4.98
+      "prev_close": 5.01
     },
     "growth250_etf": {
       "date": "2026-12-23",
@@ -305,15 +305,15 @@
       "high": 559.5,
       "low": 543.0,
       "volume": 407990.0,
-      "prev_close": 547.2
+      "prev_close": 552.7
     },
     "nikkei_futures": {
       "date": "2026-12-23",
-      "close": 60615.0,
+      "close": 60410.0,
       "open": 61000.0,
       "high": 61085.0,
       "low": 60240.0,
-      "volume": 5688.0,
+      "volume": 6989.0,
       "prev_close": 60660.0
     },
     "asia_shanghai": {
@@ -340,34 +340,34 @@
       "open": 5200.64,
       "high": 5312.77,
       "low": 5177.49,
-      "volume": 184027.0,
+      "volume": 207095.0,
       "prev_close": 5290.34
     },
     "copper": {
       "date": "2026-12-23",
-      "close": 5.46,
+      "close": 5.43,
       "open": 5.48,
       "high": 5.49,
-      "low": 5.43,
-      "volume": 7155.0,
+      "low": 5.42,
+      "volume": 13481.0,
       "prev_close": 5.39
     },
     "wti": {
       "date": "2026-12-23",
-      "close": 82.33,
+      "close": 81.67,
       "open": 84.38,
       "high": 84.49,
-      "low": 82.28,
-      "volume": 25450.0,
+      "low": 81.34,
+      "volume": 68282.0,
       "prev_close": 84.34
     },
     "brent": {
       "date": "2026-12-23",
-      "close": 89.06,
+      "close": 88.65,
       "open": 91.45,
       "high": 91.48,
-      "low": 89.01,
-      "volume": 4537.0,
+      "low": 88.24,
+      "volume": 12666.0,
       "prev_close": 93.9
     },
     "topix_etf": {
@@ -377,7 +377,7 @@
       "high": 413.0,
       "low": 409.1,
       "volume": 14718730.0,
-      "prev_close": 404.3
+      "prev_close": 412.3
     },
     "sector_1617_foods": {
       "date": "2026-12-23",
@@ -386,7 +386,7 @@
       "high": 47190.0,
       "low": 46810.0,
       "volume": 89.0,
-      "prev_close": 47090.0
+      "prev_close": 47000.0
     },
     "sector_1618_energy": {
       "date": "2026-12-23",
@@ -395,7 +395,7 @@
       "high": 31480.0,
       "low": 30870.0,
       "volume": 511.0,
-      "prev_close": 30040.0
+      "prev_close": 30800.0
     },
     "sector_1619_construction": {
       "date": "2026-12-23",
@@ -404,7 +404,7 @@
       "high": 44730.0,
       "low": 44150.0,
       "volume": 409.0,
-      "prev_close": 43500.0
+      "prev_close": 44600.0
     },
     "sector_1620_materials_chemicals": {
       "date": "2026-12-23",
@@ -413,7 +413,7 @@
       "high": 37890.0,
       "low": 37210.0,
       "volume": 116.0,
-      "prev_close": 37470.0
+      "prev_close": 37530.0
     },
     "sector_1621_pharma": {
       "date": "2026-12-23",
@@ -422,7 +422,7 @@
       "high": 34510.0,
       "low": 33810.0,
       "volume": 1246.0,
-      "prev_close": 33670.0
+      "prev_close": 34310.0
     },
     "sector_1622_autos": {
       "date": "2026-12-23",
@@ -431,7 +431,7 @@
       "high": 39000.0,
       "low": 38500.0,
       "volume": 160.0,
-      "prev_close": 36300.0
+      "prev_close": 38550.0
     },
     "sector_1623_steel_nonferrous": {
       "date": "2026-12-23",
@@ -440,7 +440,7 @@
       "high": 44390.0,
       "low": 43700.0,
       "volume": 416.0,
-      "prev_close": 43440.0
+      "prev_close": 44120.0
     },
     "sector_1624_machinery": {
       "date": "2026-12-23",
@@ -449,7 +449,7 @@
       "high": 76930.0,
       "low": 76250.0,
       "volume": 204.0,
-      "prev_close": 74020.0
+      "prev_close": 76250.0
     },
     "sector_1625_electronics": {
       "date": "2026-12-23",
@@ -458,7 +458,7 @@
       "high": 58600.0,
       "low": 57800.0,
       "volume": 491.0,
-      "prev_close": 57870.0
+      "prev_close": 58680.0
     },
     "sector_1626_it_services": {
       "date": "2026-12-23",
@@ -467,7 +467,7 @@
       "high": 49610.0,
       "low": 48970.0,
       "volume": 176.0,
-      "prev_close": 48830.0
+      "prev_close": 49380.0
     },
     "sector_1627_electric_gas": {
       "date": "2026-12-23",
@@ -476,7 +476,7 @@
       "high": 12755.0,
       "low": 12650.0,
       "volume": 1891.0,
-      "prev_close": 12370.0
+      "prev_close": 12720.0
     },
     "sector_1628_transport": {
       "date": "2026-12-23",
@@ -485,7 +485,7 @@
       "high": 23625.0,
       "low": 23310.0,
       "volume": 267.0,
-      "prev_close": 23010.0
+      "prev_close": 23360.0
     },
     "sector_1629_trading": {
       "date": "2026-12-23",
@@ -494,7 +494,7 @@
       "high": 277.2,
       "low": 272.2,
       "volume": 234420.0,
-      "prev_close": 266.9
+      "prev_close": 272.0
     },
     "sector_1630_retail": {
       "date": "2026-12-23",
@@ -503,7 +503,7 @@
       "high": 39000.0,
       "low": 38660.0,
       "volume": 40.0,
-      "prev_close": 38430.0
+      "prev_close": 38920.0
     },
     "sector_1631_banks": {
       "date": "2026-12-23",
@@ -512,7 +512,7 @@
       "high": 35100.0,
       "low": 34700.0,
       "volume": 9517.0,
-      "prev_close": 34540.0
+      "prev_close": 34950.0
     },
     "sector_1632_financials": {
       "date": "2026-12-23",
@@ -521,7 +521,7 @@
       "high": 43100.0,
       "low": 42890.0,
       "volume": 237.0,
-      "prev_close": 41900.0
+      "prev_close": 43040.0
     },
     "sector_1633_real_estate": {
       "date": "2026-12-23",
@@ -530,7 +530,7 @@
       "high": 53040.0,
       "low": 52390.0,
       "volume": 203.0,
-      "prev_close": 51190.0
+      "prev_close": 52820.0
     },
     "jgb10y": {
       "date": "2026-12-22",
