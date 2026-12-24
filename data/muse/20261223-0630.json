@@ -1,0 +1,273 @@
+{
+  "errors": [
+    "Reutersの米消費者信頼感、米データセンター、VLCC運賃、EU・MATCH法の各記事とThe Wall Street Journalのドル記事はページ上で公開時刻を確認できなかったため、publishedにはこの調査で確認した時刻を入れた",
+    "Business Standardの2記事は開いたページ上で元の配信機関名を確認できなかったため、source_nameはBusiness Standardとした",
+    "原油と銅の価格および米半導体株の騰落率は終値ではなく、出典に示された時刻のザラ場である",
+    "Yahoo Finance原典は開けず、米大手ITの設備投資まとめ記事を原典で確認できなかったため入れなかった"
+  ],
+  "generated_at": "2026-12-23T06:30:00+09:00",
+  "period": {
+    "from": "2026-12-22T06:30:00+09:00",
+    "to": "2026-12-23T06:30:00+09:00"
+  },
+  "source": "muse",
+  "topics": {
+    "ai_semis": [
+      {
+        "headline": "米下院が対中AIチップ輸出規制法案を331対0で可決、トランプ大統領へ送付",
+        "impact_view": "日本株にはマイナス材料（中国向け装置販売・保守の制限拡大と米中対立激化の懸念）",
+        "published": "2026-12-22T13:35:03+09:00",
+        "related_japan": [
+          "8035 東京エレクトロン",
+          "7731 ニコン",
+          "7751 キヤノン",
+          "6857 アドバンテスト",
+          "半導体製造装置株"
+        ],
+        "source_name": "Business Standard",
+        "summary": "米下院は現地12月21日、輸出管理近代化法案を331対0で可決し、前日に全会一致で可決した上院に続いてトランプ大統領へ送付した。成立すればBlackwell級AIチップの中国向け販売が少なくとも18カ月制限され、先端半導体の追跡措置や、ASML・東京エレクトロンなど同盟国企業の中国向け装置販売・保守への規制も強化されるが、大統領が署名するかは未表明である。",
+        "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html"
+      },
+      {
+        "headline": "中国商務部、米国のAIチップ輸出規制に「断固たる対抗措置」と警告",
+        "impact_view": "日本株にはマイナス材料（中国の報復やレアアースなど供給網への波及懸念）",
+        "published": "2026-12-22T17:30:14+09:00",
+        "related_japan": [
+          "半導体製造装置株",
+          "電子部品株",
+          "中国関連株"
+        ],
+        "source_name": "ANI（Asianet Newsable転載）",
+        "summary": "中国商務部の報道官は12月22日、米議会が可決した輸出管理近代化法案に強く反対し、米国が一方的措置を続ければ対抗措置を取ると表明した。同報道官は、規制が世界の半導体・AI産業の供給網を分断し、生産能力の不整合や企業コスト上昇を招くと主張した。",
+        "url": "https://newsable.asianetnews.com/business/china-vows-countermeasures-against-new-us-ai-chip-export-controls-articleshow-0w29xbt"
+      },
+      {
+        "headline": "ASML、米国の対中装置規制が世界の半導体不足を悪化させると警告",
+        "impact_view": "日本株にはマイナス材料（装置供給網の混乱と同盟国間交渉の長期化懸念）",
+        "published": "2026-12-22T17:25:56+09:00",
+        "related_japan": [
+          "8035 東京エレクトロン",
+          "7731 ニコン",
+          "7751 キヤノン",
+          "半導体製造装置株"
+        ],
+        "source_name": "Business Standard",
+        "summary": "ASMLは12月22日の声明で、MATCH法が世界の半導体供給網をさらに混乱させ、既存の不足を悪化させる恐れがあると警告した。EUも、米国が同盟国にまで域外適用型の輸出管理を求めることに反対し、適用除外を求める姿勢を示した。",
+        "url": "https://www.business-standard.com/world-news/asml-warns-new-us-ai-chip-export-curbs-may-worsen-global-chip-shortages-126122200513_1.html"
+      },
+      {
+        "headline": "米半導体株が大幅安、エヌビディア4.4％安・AMD7％安（ザラ場）",
+        "impact_view": "日本株にはマイナス材料（米半導体株安の波及と中国報復懸念）",
+        "published": "2026-12-23T01:59:00+09:00",
+        "related_japan": [
+          "6857 アドバンテスト",
+          "8035 東京エレクトロン",
+          "半導体関連株",
+          "AI関連株"
+        ],
+        "source_name": "Dow Jones Newswires（Morningstar転載）",
+        "summary": "12月22日の米国市場ザラ場では、輸出規制法案の可決を受けて半導体株が下落し、エヌビディアは4.4％安、AMDは7％安、マイクロンは3.9％安、ブロードコムは4.3％安となった。アナリストは主要AIチップ企業の業績見通しへの直接影響は限定的との見方を示す一方、中国の対抗措置がより大きなリスクだと指摘した。",
+        "url": "https://www.morningstar.com/news/dow-jones/202612223963/semiconductor-stocks-come-under-pressure-after-export-controls-bill-passes-update"
+      }
+    ],
+    "big_moves": [
+      {
+        "headline": "EUが米MATCH法に反発、日本とオランダにも輸出規制強化を要求",
+        "impact_view": "日本株にはマイナス材料（日本の半導体製造装置メーカーが米国の規制圧力とEUの対抗措置の板挟みになる恐れ）",
+        "published": "2026-12-23T06:30:00+09:00",
+        "related_japan": [
+          "8035 東京エレクトロン",
+          "6920 レーザーテック",
+          "6146 ディスコ",
+          "6857 アドバンテスト",
+          "半導体製造装置株"
+        ],
+        "source_name": "Reuters",
+        "summary": "米議会が対中半導体輸出規制を強化するMATCH法を承認したことを受け、EUは自らの利益を守るため必要な措置を取る用意があると表明した。同法は日本とオランダにも厳しい輸出規制の導入を求め、応じなければ米国が両国の半導体製造装置などに一方的制限を課す可能性がある。",
+        "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
+      },
+      {
+        "headline": "中国半導体業界団体、米規制への対抗措置と関税見直しを要求",
+        "impact_view": "日本株にはマイナス材料（米中対立の激化により、日本企業の中国向け販売やサプライチェーンに不透明感が高まる）",
+        "published": "2026-12-22T23:19:34+09:00",
+        "related_japan": [
+          "8035 東京エレクトロン",
+          "6920 レーザーテック",
+          "6146 ディスコ",
+          "6857 アドバンテスト",
+          "半導体製造装置株",
+          "電子部品株"
+        ],
+        "source_name": "Reuters",
+        "summary": "中国半導体業界団体は、米国の新たな輸出規制法が世界の半導体サプライチェーンに大きな衝撃を与えるとして、中国政府に強力な対抗措置を求めた。具体的には米国産半導体製品への輸入関税の再評価や、規制を推進する外国企業・機関への標的型制裁を提案した。",
+        "url": "https://www.reuters.com/world/china/chinese-semiconductor-body-calls-countermeasures-against-us-action-2026-12-22/"
+      }
+    ],
+    "bigtech_capex": [
+      {
+        "headline": "米データセンター業界、地域反対を受け税優遇返上と地域還元へ転換",
+        "impact_view": "どちらとも言えない（2027年投資拡大見通しは光ファイバー・電線・電力設備需要を支える一方、地域反対は建設遅延とコスト増のリスク）",
+        "published": "2026-12-23T06:30:00+09:00",
+        "related_japan": [
+          "5803 フジクラ",
+          "5801 古河電工",
+          "5802 住友電工",
+          "電線株",
+          "電力設備株"
+        ],
+        "source_name": "Reuters",
+        "summary": "米中間選挙でデータセンター規制を求める住民投票が相次いで可決されたことを受け、Google・Microsoft・Amazon・Metaなどは税優遇の申請取り下げ、自治体との秘密保持契約の廃止、学校への寄付など地域還元策を進めている。Goldman Sachsは米大手テック5社の2027年AIインフラ投資が2026年の約8,000億ドルから1.2兆ドルへ増えると予想しており、業界は建設加速のため地域の理解獲得を急いでいる。",
+        "url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/"
+      },
+      {
+        "headline": "Metaの500億ドル級データセンター向け送電線、土地収用めぐり地元住民と訴訟",
+        "impact_view": "どちらとも言えない（送電・電力設備需要の大きさを示す一方、用地・訴訟問題はデータセンター稼働時期の遅延リスク）",
+        "published": "2026-12-23T00:37:48+09:00",
+        "related_japan": [
+          "5803 フジクラ",
+          "5802 住友電工",
+          "電線株",
+          "電力設備株"
+        ],
+        "source_name": "Associated Press（Bastille Post転載）",
+        "summary": "米電力会社Entergyは、ルイジアナ州でMetaのHyperionデータセンター（約500億ドル）へ電力を送る約60マイル・500kVの送電線建設のため、地権者らを相手に土地収用訴訟を起こした。地元当局は昨年以降、Hyperion向けにガス火力発電所10基と数百マイルの送電線を承認しており、電力インフラ整備の規模と地域摩擦の大きさが示されている。",
+        "url": "https://www.bastillepost.com/global/article/6480659-fights-over-building-power-lines-to-data-centers-could-test-the-question-of-who-benefits-from-ai"
+      }
+    ],
+    "commodities": [
+      {
+        "headline": "原油約3％高、ホルムズ海峡とサウジ施設への攻撃で供給懸念（ザラ場）",
+        "impact_view": "日本株にはマイナス材料（原油輸入コストとインフレ圧力が高まる一方、資源開発株にはプラス材料）",
+        "published": "2026-12-23T02:28:17+09:00",
+        "related_japan": [
+          "1605 INPEX",
+          "1662 石油資源開発",
+          "5020 ENEOSホールディングス",
+          "5019 出光興産",
+          "石油関連株",
+          "空運株"
+        ],
+        "source_name": "Reuters（Dawn転載）",
+        "summary": "イエメンのフーシ派がサウジアラビアのエネルギー施設を攻撃したと主張し、イラン革命防衛隊はホルムズ海峡でタンカー4隻が爆発物により炎上したと発表した。これを受け、ブレント先物は1713GMT時点で2.92％高の1バレル93.26ドル、WTI先物は2.93％高の84.06ドルと、いずれもザラ場で上昇した。",
+        "url": "https://www.dawn.com/news/2053061"
+      },
+      {
+        "headline": "LME銅が12,000ドル割れ、米国の対中チップ規制でAI需要に懸念（ザラ場）",
+        "impact_view": "どちらとも言えない（銅価格下落は電線・非鉄株にマイナス材料だが、鉱山停止や中国在庫の逼迫が下支え要因）",
+        "published": "2026-12-22T20:12:10+09:00",
+        "related_japan": [
+          "5803 フジクラ",
+          "5801 古河電工",
+          "5802 住友電工",
+          "5713 住友金属鉱山",
+          "電線株",
+          "非鉄金属株"
+        ],
+        "source_name": "Reuters（Business Recorder転載）",
+        "summary": "米下院が対中半導体輸出規制法案を承認し、中国が対抗措置を示唆したことで、AIデータセンター向け需要への懸念が再燃した。LME銅3カ月物は1030GMT時点で0.9％安の1トン11,900ドルとザラ場で下落したが、チリのロス・ブロンセス銅鉱山の10日間操業停止や中国の輸入プレミアム上昇など、供給逼迫の材料も残った。",
+        "url": "https://www.brecorder.com/news/40454814"
+      },
+      {
+        "headline": "VLCC運賃は2025年平均の約10倍、ホルムズ情勢で2027年も高止まり見通し",
+        "impact_view": "どちらとも言えない（海運株にはプラス材料だが、日本のエネルギー輸入コスト上昇はマイナス材料）",
+        "published": "2026-12-23T06:30:00+09:00",
+        "related_japan": [
+          "9101 日本郵船",
+          "9104 商船三井",
+          "9107 川崎汽船",
+          "海運株",
+          "石油関連株"
+        ],
+        "source_name": "Reuters",
+        "summary": "中東から中国向けVLCC運賃は12月21日にWorldscaleで700と、2025年平均73の約10倍に達した。ホルムズ海峡周辺の攻撃と船間積み替えによる船腹拘束が続くため、運賃は2027年も戦前水準を上回り、原油の到着コストやインフレ圧力を押し上げる可能性があると報じられた。",
+        "url": "https://www.reuters.com/business/energy/supertanker-rates-likely-stay-elevated-after-soaring-2026-2026-12-22/"
+      }
+    ],
+    "us_rates_fed": [
+      {
+        "headline": "米消費者信頼感指数、12月は92.2へ大幅低下",
+        "impact_view": "どちらとも言えない（米消費・景気への懸念はマイナスだが、追加利上げ観測を和らげる面もある）",
+        "published": "2026-12-23T06:30:00+09:00",
+        "related_japan": [
+          "米国向け輸出関連株",
+          "自動車株",
+          "消費関連株"
+        ],
+        "source_name": "Reuters",
+        "summary": "コンファレンス・ボードの12月消費者信頼感指数は92.2と、11月の改定値102.4から低下し、Reuters調査の予想102.0も大きく下回った。株安、FRBが示した高金利、物価高、雇用情勢悪化への懸念が背景とされた。",
+        "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/"
+      },
+      {
+        "headline": "米10年金利は5.012％でほぼ横ばい、1月利上げ観測85％",
+        "impact_view": "どちらとも言えない（高金利・円安は輸出株や銀行株に追い風だが、成長株の評価には逆風）",
+        "published": "2026-12-22T18:16:00+09:00",
+        "related_japan": [
+          "銀行株",
+          "輸出関連株",
+          "高PERの成長株"
+        ],
+        "source_name": "Dow Jones Newswires（Morningstar転載）",
+        "summary": "12月22日朝の米10年債利回りは5.012％でほぼ横ばいだった。市場では2027年1月のFRB利上げ確率が85％、6月までに2回の利上げが織り込まれ、11月PCE物価指数が今後の金利経路を左右する材料として注目されていた。",
+        "url": "https://www.morningstar.com/news/dow-jones/20261222881/us-treasury-yields-little-changed-eurozone-bond-yields-edge-higher"
+      },
+      {
+        "headline": "ドル指数は106.121でほぼ横ばい、FRBの追加利上げ観測が下支え",
+        "impact_view": "日本株にはプラス材料（ドル高・円安方向は輸出企業の採算に追い風だが、輸入コスト上昇には注意）",
+        "published": "2026-12-23T06:30:00+09:00",
+        "related_japan": [
+          "自動車株",
+          "電機株",
+          "輸出関連株"
+        ],
+        "source_name": "The Wall Street Journal",
+        "summary": "ドル指数は12月22日米午前時点で106.121とほぼ横ばいだった。FRBが12月に利上げし2027年の追加引き締めを示したことや、1月の0.25ポイント利上げ確率が83％とみられていたことがドル高の背景とされた。",
+        "url": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9"
+      },
+      {
+        "headline": "リッチモンド連銀製造業指数、12月は4へ小幅上昇",
+        "impact_view": "どちらとも言えない（製造業は大きく崩れていないが、新規受注の弱さが残る）",
+        "published": "2026-12-23T00:45:00+09:00",
+        "related_japan": [
+          "機械株",
+          "電機株",
+          "米国向け輸出関連株"
+        ],
+        "source_name": "Dow Jones Newswires（Morningstar転載）",
+        "summary": "リッチモンド連銀管内の12月製造業総合指数は11月の3から4へ上昇し、WSJ調査予想と一致した。出荷と雇用は改善した一方、新規受注は2からマイナス3へ低下し、価格圧力はやや和らいだ。",
+        "url": "https://www.morningstar.com/news/dow-jones/202612223584/us-mid-atlantic-factory-activity-mostly-flat-in-december-richmond-fed"
+      }
+    ]
+  },
+  "upcoming": [
+    {
+      "date": "2026-12-23",
+      "event": "米個人所得・支出、11月PCE物価指数",
+      "time_jst": "22:30",
+      "why": "FRBが重視する物価指標で、2027年1月の利上げ観測と米金利・ドル円に影響"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "米第3四半期GDP第3次推計",
+      "time_jst": "22:30",
+      "why": "米景気の強さとFRBの追加引き締め観測に影響"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "米新規失業保険申請件数（12月19日終了週）",
+      "time_jst": "22:30",
+      "why": "米雇用情勢と利上げ観測に影響"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "米耐久財受注・速報値（11月）",
+      "time_jst": "22:30",
+      "why": "米製造業・設備投資の動向を示し、機械・電機など日本株にも波及しうる"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "米新築住宅販売件数（11月）",
+      "time_jst": "24:00",
+      "why": "高金利下の住宅需要と米景気見通しに影響"
+    }
+  ]
+}
