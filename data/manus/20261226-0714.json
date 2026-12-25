@@ -1,0 +1,238 @@
+{
+  "generated_at": "2026-12-26T07:14:00+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "岩井コスモが新規「A」、目標株価3,000円",
+          "summary": "12月24日付のレーティング日報で、岩井コスモが新規にAとし、目標株価を3,000円とした。",
+          "published": "2026-12-24",
+          "source_name": "株探",
+          "url": "https://s.kabutan.jp/news/n202612241057/",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "日刊鉄鋼新聞のフジクラ受注記事（2026-08-12公開）は対象期間外で会員限定部分があるため不採用。"
+      ]
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [
+        {
+          "type": "news",
+          "headline": "宇宙分散時刻基盤向け光格子時計開発が宇宙戦略基金に採択",
+          "summary": "古河電工はモードホップフリー狭線幅半導体レーザーモジュールの開発・提供を担う。",
+          "published": "2026-12-22",
+          "source_name": "古河電気工業",
+          "url": "https://www.furukawaelectric.com/release/2026/kenkai_20261222.html",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": [
+        "住友電工ニュースページ：本文抽出に失敗。対象期間の関連情報を確認できず。"
+      ]
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [
+        {
+          "type": "analyst",
+          "headline": "強気評価を維持、目標株価を5,700円から2,500円へ引き下げ",
+          "summary": "日系中堅証券は12月22日、レーティングAを維持し、目標株価を2,500円に引き下げた。",
+          "published": "2026-12-22",
+          "source_name": "マネックス証券 銘柄スカウターライト（IFIS提供）",
+          "url": "https://scouter.monex.co.jp/news/detail/5016_20261222_rep_20261222_180006_15",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [
+        {
+          "type": "news",
+          "headline": "アトムとヒューマノイドロボット向け半導体開発・製造現場活用で協業",
+          "summary": "両社がMOUを締結。ロボット向け半導体の開発・搭載検討と、製造拠点での搬送・設備点検への活用を検討する。",
+          "published": "2026-12-24",
+          "source_name": "ルネサス エレクトロニクス",
+          "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [
+        {
+          "type": "news",
+          "headline": "三菱重工と三菱造船、山口県・下関市と新工場建設協定",
+          "summary": "下関地区に船体ブロック製造工場を建設し、既存2工場と再編。2027年着工、2030年以降に順次稼働予定。",
+          "published": "2026-12-24",
+          "source_name": "三菱重工業",
+          "url": "https://www.mhi.com/jp/news/26122402.html",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": [
+        "https://www.mhi.com/jp/news/26122401.html — 記事本文を抽出できず。正しい公式ニュースURLは26122402.html。"
+      ]
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "PPIHグループ「2027年初売り」約720店舗で福袋を展開",
+          "summary": "国内約720店舗で1,000種類以上の福袋を用意し、2027年1月1日から初売りを実施すると発表。",
+          "published": "2026-12-23",
+          "source_name": "パン・パシフィック・インターナショナルHD",
+          "url": "https://ppih.co.jp/news/pdf/news_261223_newyearsale.pdf",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "2027年3月期中間期の連結経済価値ベースESRを開示",
+          "summary": "中間期ESRは206.9%。2026年3月末の207.8%から0.9ポイント低下した。",
+          "published": "2026-12-25",
+          "source_name": "東京海上ホールディングス",
+          "url": "https://www.tokiomarinehd.com/newsroom/topics/2026/pdf/261225_01.pdf",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [
+        {
+          "type": "news",
+          "headline": "マンション入居者向け電動アシスト自転車シェアサービスの実証実験",
+          "summary": "パナソニック サイクルテックが2027年2月から実証し、無人貸出や管理負荷、防災活用を検証。",
+          "published": "2026-12-22",
+          "source_name": "パナソニック ニュースルーム",
+          "url": "https://news.panasonic.com/jp/press/jn261222-1",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "Panasonic Holdings公式IR（半導体事業会社分割候補）：一覧ページから個別発表本文と公開日を確認できず、不採用。https://holdings.panasonic/global/corporate/investors/relevant.html"
+      ]
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "楽天ポイント利用時の消費行動に関する分析結果を発表",
+          "summary": "ポイントをまとめて使う時はバッグ・小物や高級宿などを選ぶ割合が高い傾向を公表。",
+          "published": "2026-12-22",
+          "source_name": "楽天グループ",
+          "url": "https://corp.rakuten.co.jp/news/press/2026/1222_01.html",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [
+        {
+          "type": "news",
+          "headline": "機能性液体iconosのパワー半導体向け共同開発を開始",
+          "summary": "FLOSFIAと機能膜を共同開発し、用途開拓や大口径化など技術課題への適用可能性を検証する。",
+          "published": "2026-12-24",
+          "source_name": "三井金属",
+          "url": "https://www.mitsui-kinzoku.com/news_a/?itemid=2028&dispmid=1073",
+          "tone": "好材料"
+        },
+        {
+          "type": "industry",
+          "headline": "電気亜鉛建値を4万5,000円引き上げ",
+          "summary": "12月22日付で建値を1トン65万5,000円に改定。LME亜鉛相場の反発を反映した。",
+          "published": "2026-12-22",
+          "source_name": "日刊産業新聞",
+          "url": "https://www.japanmetal.com/news-h20261222152094.html",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日経平均は3日ぶり反発、前日比0.70%高",
+      "summary": "12月24日の日経平均は418.76円高の60,615.39円。米株高などが支えとなった。",
+      "published": "2026-12-24",
+      "source_name": "株探",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612241033"
+    },
+    {
+      "headline": "米主要3指数はクリスマスイブの短縮取引で上昇",
+      "summary": "12月24日はダウ0.86%、S&P500 0.71%、ナスダック0.63%上昇。米中休戦延長が支えと報じられた。",
+      "published": "2026-12-24",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-28",
+      "event": "日銀「金融政策決定会合における主な意見」（12月17・18日会合分）公表予定",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-29",
+      "event": "日銀「貸出約定平均金利」（11月）公表予定",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/about/calendar/index.htm"
+    },
+    {
+      "date": "2026-12-30",
+      "event": "日銀「決済動向」（11月）公表予定",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/about/calendar/index.htm"
+    }
+  ],
+  "errors": []
+}
