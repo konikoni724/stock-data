@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-12-30T07:18:42+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [],
+      "fetch_failed": [
+        "日経（会員限定記事のため閲覧せず）: https://www.nikkei.com/article/DGXZQOUB232KG0T21C26A2000000/"
+      ]
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [
+        {
+          "type": "news",
+          "headline": "＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」４位にＪＸ金属",
+          "summary": "12月29日午前10時時点で個人投資家の買い予想数上昇4位。記事は株価続伸とInP基板増産投資も紹介。",
+          "published": "2026-12-29",
+          "source_name": "みんかぶ（MINKABU PRESS）",
+          "url": "https://s.minkabu.jp/news/4694465",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [
+        {
+          "type": "news",
+          "headline": "三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識◇",
+          "summary": "米軍のキューバ軍事施設攻撃で地政学リスクが意識され、三菱重工を含む防衛関連株に買いが入ったと報じた。",
+          "published": "2026-12-29",
+          "source_name": "みんかぶ（Livedoor掲載）",
+          "url": "https://news.livedoor.com/article/detail/33179072/",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "majica ポイントの不正利用に関する報道について",
+          "summary": "外部委託先システムを使ったアプリキャンペーンでのポイント不正利用を説明。顧客残高減少や本件の個人情報漏えいは確認せず。",
+          "published": "2026-12-28",
+          "source_name": "パン・パシフィック・インターナショナルHD（公式）",
+          "url": "https://ppih.co.jp/pdf/20261228_release.pdf",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [
+        {
+          "type": "ir",
+          "headline": "2027年3月期 中間決算短信（連結）＜米国会計基準＞",
+          "summary": "2026年4～9月期の当社株主帰属中間純利益は1兆3,241億円、前年同期比13.9%増。総収益は6兆4,184億円。",
+          "published": "2026-12-29",
+          "source_name": "三菱UFJフィナンシャル・グループ（公式IR）",
+          "url": "https://www.mufg.jp/dam/ir/fs/2026_us/pdf/mufg2027half_ja.pdf",
+          "tone": "好材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [],
+      "fetch_failed": [
+        "朝日新聞（会員限定記事のため閲覧せず）: https://www.asahi.com/articles/ASVDT0FRSVDTPLFA00GM.html"
+      ]
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "「楽天経済圏」に開いた“穴”…楽天証券の情報流出で見えた“顧客囲い込み”の死角",
+          "summary": "楽天証券の情報流出を楽天経済圏の顧客情報管理や顧客離れの懸念と関連付けて論考。グループ他サービスで漏えいは確認されず。",
+          "published": "2026-12-30",
+          "source_name": "ビジネス+IT",
+          "url": "https://www.sbbit.jp/article/cont1/189593",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [
+        {
+          "type": "news",
+          "headline": "三井金属とFLOSFIA、パワー半導体用機能膜の共同開発を開始…EVなどで需要拡大",
+          "summary": "三井金属の「iconos」とFLOSFIAの成膜技術等を組み合わせ、パワー半導体用の新機能膜を共同開発。",
+          "published": "2026-12-29",
+          "source_name": "レスポンス",
+          "url": "https://response.jp/article/2026/12/29/420822.html",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "日経平均は3日ぶり反発、808円高で取引終了",
+      "summary": "12月29日の日経平均は前日比1.35%高の60,755円81銭。TOPIXは1.02%高、年末で商いは低水準だった。",
+      "published": "2026-12-29",
+      "source_name": "ロイター",
+      "url": "https://www.reuters.com/jp/markets/japan/SUWWGA2O2NJW7D5Y3DD7CQQEGA-2026-12-29/"
+    },
+    {
+      "headline": "米株3指数が下落、米長期金利上昇と大型テック株安が重荷",
+      "summary": "12月29日はS&P500が0.34%、ナスダックが0.61%下落。AI関連株への警戒と米10年債利回り上昇が報じられた。",
+      "published": "2026-12-29",
+      "source_name": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    },
+    {
+      "headline": "米主要株価指数は小幅安、ビッグテックの下落が相殺",
+      "summary": "12月29日の米市場でS&P500は0.3%、ダウは0.1%、ナスダックは0.6%下落。国債利回りは上昇した。",
+      "published": "2026-12-29",
+      "source_name": "Associated Press",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531"
+    },
+    {
+      "headline": "日銀12月会合の主な意見、円安の物価波及を警戒する見方",
+      "summary": "12月会合の意見要旨で、円安の物価への影響や追加利上げをめぐる見解が示された。日銀は12月28日に公表。",
+      "published": "2026-12-28",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-31",
+      "event": "FRB・FOMC議事要旨公表（米東部12月30日14時）",
+      "source_name": "米連邦準備制度理事会（Federal Reserve）",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "米国 新規失業保険申請件数公表（米東部8時30分）",
+      "source_name": "ニューヨーク連邦準備銀行",
+      "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal"
+    },
+    {
+      "date": "2027-01-04",
+      "event": "日銀 資金需給・金融調節統計（2026年12月分）公表（13時）",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2027-01-05",
+      "event": "日銀 マネタリーベース（2026年12月分）公表（8時50分）",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "日銀 GDPギャップ・潜在成長率・労働市場関連指標公表（14時）",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    }
+  ],
+  "errors": [
+    "実行時点は2026-12-30 07:18 JST。12月30日後刻に公表される情報は未反映。",
+    "今後1週間の対象銘柄の決算発表予定日は、確認可能な公開ソースで特定できず掲載なし。"
+  ]
+}
