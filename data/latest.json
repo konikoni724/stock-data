@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2027-01-01 11:36",
+  "updated_at_jst": "2027-01-01 19:14",
   "stocks": {
     "5803": {
       "date": "2026-12-30",
@@ -272,13 +272,13 @@
       "prev_close": 60755.81
     },
     "usdjpy": {
-      "date": "2026-12-31",
-      "close": 162.43,
-      "open": 162.41,
-      "high": 162.88,
-      "low": 162.22,
+      "date": "2027-01-01",
+      "close": 162.55,
+      "open": 162.86,
+      "high": 162.86,
+      "low": 162.55,
       "volume": 0.0,
-      "prev_close": 162.74
+      "prev_close": 162.43
     },
     "sox": {
       "date": "2026-12-31",
@@ -309,11 +309,11 @@
     },
     "nikkei_futures": {
       "date": "2026-12-31",
-      "close": 60170.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0,
+      "close": 60035.0,
+      "open": 60035.0,
+      "high": 60035.0,
+      "low": 60035.0,
+      "volume": 1.0,
       "prev_close": 60560.0
     },
     "asia_shanghai": {
@@ -345,29 +345,29 @@
     },
     "copper": {
       "date": "2026-12-31",
-      "close": 6.03,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0,
+      "close": 5.98,
+      "open": 5.59,
+      "high": 6.3,
+      "low": 5.59,
+      "volume": 3995.0,
       "prev_close": 5.43
     },
     "wti": {
       "date": "2026-12-31",
-      "close": 80.64,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0,
+      "close": 80.87,
+      "open": 77.43,
+      "high": 81.64,
+      "low": 77.19,
+      "volume": 175447.0,
       "prev_close": 76.36
     },
     "brent": {
       "date": "2026-12-31",
-      "close": 90.26,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0,
-      "volume": 0.0,
+      "close": 90.33,
+      "open": 85.47,
+      "high": 90.41,
+      "low": 85.24,
+      "volume": 25036.0,
       "prev_close": 87.03
     },
     "topix_etf": {
