@@ -1,0 +1,199 @@
+{
+  "generated_at": "2027-01-02T07:03:00+09:00",
+  "run_type": "scheduled",
+  "stocks": [
+    {
+      "code": "5803",
+      "name": "フジクラ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "フジクラなど電線株はそろって3日ぶり反落",
+          "summary": "12月30日、フジクラ・古河電工・住友電工の電線3社がそろって3日ぶりに反落。米半導体輸出規制強化法案の成立見通しでAI・データセンター懸念が再燃した。",
+          "published": "2026-12-30",
+          "source_name": "株探（MINKABU PRESS）",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612300294",
+          "tone": "悪材料"
+        },
+        {
+          "type": "other",
+          "headline": "フジクラ 12月30日終値2553.5円、年間配当予想80円",
+          "summary": "12月30日終値は2553.5円。年間配当予想は38円から80円へ見直され、中間40円・期末40円予想。純利益予想3260億円、営業利益予想は4290億円に下方修正された。",
+          "published": "2026-12-31",
+          "source_name": "Yahoo!ニュース（LIMO）",
+          "url": "https://news.yahoo.co.jp/articles/120a3515b4175b405e7d41bf242354012a719ab5",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "items": [
+        {
+          "type": "news",
+          "headline": "フジクラなど電線株はそろって3日ぶり反落",
+          "summary": "12月30日、フジクラ・古河電工・住友電工の電線3社がそろって3日ぶりに反落。米半導体輸出規制強化法案の成立見通しでAI・データセンター懸念が再燃した。",
+          "published": "2026-12-30",
+          "source_name": "株探（MINKABU PRESS）",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612300294",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5802",
+      "name": "住友電工",
+      "items": [
+        {
+          "type": "news",
+          "headline": "フジクラなど電線株はそろって3日ぶり反落",
+          "summary": "12月30日、フジクラ・古河電工・住友電工の電線3社がそろって3日ぶりに反落。米半導体輸出規制強化法案の成立見通しでAI・データセンター懸念が再燃した。",
+          "published": "2026-12-30",
+          "source_name": "株探（MINKABU PRESS）",
+          "url": "https://kabutan.jp/news/marketnews/?b=n202612300294",
+          "tone": "悪材料"
+        },
+        {
+          "type": "news",
+          "headline": "非鉄金属製品の時価総額トップ、住友電工がフジクラを抜く",
+          "summary": "2026年12月25日時点で非鉄金属製品の時価総額トップは住友電工となり、フジクラを抜いた。AIデータセンター向け光ファイバー事業などを手がける両社で順位が入れ替わった。",
+          "published": "2026-12-28",
+          "source_name": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB232KG0T21C26A2000000/",
+          "tone": "中立"
+        }
+      ],
+      "fetch_failed": [
+        "日本経済新聞（会員限定記事のため全文は未確認）"
+      ]
+    },
+    {
+      "code": "5016",
+      "name": "JX金属",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6723",
+      "name": "ルネサスエレクトロニクス",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "7011",
+      "name": "三菱重工業",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "7532",
+      "name": "パン・パシフィック・インターナショナルHD",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8306",
+      "name": "三菱UFJフィナンシャル・グループ",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "8766",
+      "name": "東京海上ホールディングス",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "3436",
+      "name": "SUMCO",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "6752",
+      "name": "パナソニックHD",
+      "items": [],
+      "fetch_failed": []
+    },
+    {
+      "code": "4755",
+      "name": "楽天グループ",
+      "items": [
+        {
+          "type": "news",
+          "headline": "日本郵政、楽天グループ株下落で有価証券評価損718億円",
+          "summary": "日本郵政は保有する楽天グループ株の下落を受け、2027年3月期第3四半期累計で718億円の有価証券評価損を計上すると発表。現時点で業績予想の修正はないとした。",
+          "published": "2026-12-30",
+          "source_name": "ロイター",
+          "url": "https://www.reuters.com/jp/markets/japan/NMZBLKSB6NKXVIKQWPCNETXT7Q-2026-12-30/",
+          "tone": "悪材料"
+        }
+      ],
+      "fetch_failed": []
+    },
+    {
+      "code": "5706",
+      "name": "三井金属",
+      "items": [],
+      "fetch_failed": []
+    }
+  ],
+  "market": [
+    {
+      "headline": "大納会の日経平均終値6万1060円、3年連続で年末最高値更新",
+      "summary": "12月30日の日経平均終値は前日比304円65銭高の6万1060円46銭。年末終値として初めて6万円を上回り、3年連続で最高値を更新した。年間上げ幅は1万0720円だった。",
+      "published": "2026-12-30",
+      "source_name": "読売新聞",
+      "url": "https://www.yomiuri.co.jp/economy/20261230-GYT1T00160/"
+    },
+    {
+      "headline": "米国株式市場は続落、AI相場の持続性に疑念",
+      "summary": "12月30日の米国株は続落。ダウは493ドル安の49962ドル、ナスダックは206ポイント安の24729。FOMC議事要旨で追加利上げが適切との見方が示されたことも注目された。",
+      "published": "2026-12-30",
+      "source_name": "ロイター",
+      "url": "https://www.reuters.com/jp/markets/world-indices/XI3K3W35N5K5HLM6ASHP7MHFCY-2026-12-30/"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-05",
+      "event": "米 求人動態調査（JOLTS、11月分）公表",
+      "source_name": "米労働省労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "米 雇用統計（12月分）公表",
+      "source_name": "米労働省労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "date": "2027-01-13",
+      "event": "米 消費者物価指数（CPI、12月分）公表",
+      "source_name": "米労働省労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "date": "2027-01-14",
+      "event": "米 生産者物価指数（PPI、12月分）公表",
+      "source_name": "米労働省労働統計局（BLS）",
+      "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+    },
+    {
+      "date": "2027-01-22",
+      "event": "日銀 金融政策決定会合（1月21〜22日）結果公表・総裁会見予定",
+      "source_name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "date": "2027-01-27",
+      "event": "米 FOMC（1月26〜27日）政策決定公表予定",
+      "source_name": "米連邦準備制度理事会（Federal Reserve）",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "errors": []
+}
